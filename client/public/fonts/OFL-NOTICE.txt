@@ -1,0 +1,3 @@
+Inter (c) The Inter Project Authors — SIL Open Font License 1.1 (https://openfontlicense.org)
+Montserrat (c) The Montserrat Project Authors — SIL Open Font License 1.1
+Files here are subsets (Latin + Cyrillic).

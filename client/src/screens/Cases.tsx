@@ -1,0 +1,130 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { CaseDef, ItemDef, OpenResult, PlayerState } from '../../../shared/domain.ts';
+import { haptic, request, requestId, retrying } from '../api.ts';
+import { CaseBox, Icon, ItemCard, ItemImage, ItemSheet, rarityVar } from '../components/ui.tsx';
+import { lave, percent, rarityRank, rate } from '../format.ts';
+import { useLiveBalance, useStore } from '../store.tsx';
+
+const WIN_INDEX = 42;
+
+/** Анимация только показывает результат, который сервер уже принял и записал. */
+function Opening({ box, result, onClose, onAgain }: { box: CaseDef; result: OpenResult; onClose: () => void; onAgain: (() => void) | null }) {
+  const { items, catalog, act, busy, toast } = useStore();
+  const won = items.get(result.itemId)!;
+  const rarity = catalog.rarities[won.rarity];
+  const [revealed, setRevealed] = useState(false);
+  const strip = useRef<HTMLDivElement>(null);
+  const reel = useMemo(() => {
+    // Декоративная лента: вещи берутся по настоящим шансам кейса, выигрыш стоит на позиции WIN_INDEX.
+    const pick = () => { let r = Math.random(); for (const d of box.drops) { r -= d.chance; if (r <= 0) return items.get(d.itemId)!; } return items.get(box.drops[0]!.itemId)!; };
+    return Array.from({ length: WIN_INDEX + 6 }, (_, i) => (i === WIN_INDEX ? won : pick())).filter(Boolean) as ItemDef[];
+  }, []);
+
+  useEffect(() => {
+    const el = strip.current!;
+    const cell = (el.children[0] as HTMLElement).offsetWidth + 8;
+    const target = WIN_INDEX * cell + (cell - 8) / 2 + (Math.random() - 0.5) * cell * 0.6;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const anim = el.animate([{ transform: 'translateX(0)' }, { transform: `translateX(${-target}px)` }],
+      { duration: reduced ? 300 : 5200 + rarityRank(won.rarity) * 180, easing: 'cubic-bezier(.08,.72,.12,1)', fill: 'forwards' });
+    let last = -1, frame = 0;
+    const ticks = () => { const i = Math.floor(-new DOMMatrix(getComputedStyle(el).transform).m41 / cell); if (i !== last) { last = i; haptic('light'); } frame = requestAnimationFrame(ticks); };
+    frame = requestAnimationFrame(ticks);
+    anim.onfinish = () => { cancelAnimationFrame(frame); setTimeout(() => { setRevealed(true); haptic('success'); }, 250); };
+    return () => { cancelAnimationFrame(frame); anim.onfinish = null; anim.cancel(); };
+  }, []);
+
+  const particles = [0, 0, 8, 14, 24, 36, 48][rarityRank(won.rarity)]!;
+  return (
+    <div className="opening" style={rarityVar(rarity.color)} role="dialog" aria-modal="true" aria-label="Открытие кейса">
+      {!revealed ? <>
+        <h2>{box.name}</h2>
+        <div className="reel"><div className="reel-marker" /><div className="reel-strip" ref={strip}>
+          {reel.map((it, i) => <div key={i} className="reel-cell" style={rarityVar(catalog.rarities[it.rarity].color)}><ItemImage item={it} /></div>)}
+        </div></div>
+        <button type="button" className="btn ghost" onClick={() => setRevealed(true)}>Пропустить</button>
+      </> : <div className={`reveal fx-${won.rarity}`} data-test="reveal">
+        <div className="flash" /><div className="rays" />
+        {Array.from({ length: particles }, (_, i) => <i key={i} className="spark" style={{ '--a': `${(360 / particles) * i}deg`, '--d': `${90 + (i % 5) * 28}px`, animationDelay: `${(i % 7) * 40}ms` } as React.CSSProperties} />)}
+        <span className="badge">{rarity.label}</span>
+        <div className="reveal-art"><ItemImage item={won} /></div>
+        <small>{won.brand}</small>
+        <h3>{won.name}</h3>
+        <p>+{rate(won.income)} LAVE/сек · {lave(won.baseValue)} LAVE{result.isNew ? ' · Новинка в коллекции' : ' · Дубликат'}</p>
+        <div className="actions column">
+          <button type="button" className="btn primary" disabled={busy} onClick={async () => { if (await act('POST', '/api/equip', { category: won.category, userItemId: result.userItemId })) { toast('Надето'); onClose(); } }}>Надеть сейчас</button>
+          {onAgain && <button type="button" className="btn" disabled={busy} onClick={onAgain}>Открыть ещё · {lave(box.price)}</button>}
+          <button type="button" className="btn ghost" onClick={onClose}>В коллекцию</button>
+        </div>
+      </div>}
+    </div>
+  );
+}
+
+export function Cases() {
+  const { catalog, state, items, apply, toast, refresh, reloadCatalog } = useStore();
+  const balance = useLiveBalance();
+  const [selected, setSelected] = useState<number | null>(null);
+  const [detail, setDetail] = useState<number | null>(null);
+  const [opening, setOpening] = useState<{ box: CaseDef; result: OpenResult; state: PlayerState; key: string } | null>(null);
+  const [loading, setLoading] = useState(false);
+  const box = catalog.cases.find((c) => c.id === selected);
+  useEffect(() => { void reloadCatalog(); }, []);
+
+  const open = async (c: CaseDef, free: boolean) => {
+    if (loading) return;
+    setLoading(true); setOpening(null);
+    const id = requestId();
+    try {
+      const r = await retrying(() => request<{ result: OpenResult; state: PlayerState }>('POST', `/api/cases/${c.id}/open`, { requestId: id, free, expectedPrice: c.price }));
+      if (!items.has(r.result.itemId)) await reloadCatalog();
+      setOpening({ box: c, result: r.result, state: r.state, key: id });
+      // Состояние применяется под анимацией: баланс уже списан сервером.
+      apply(r.state);
+    } catch (e) { toast((e as Error).message, 'error'); await reloadCatalog(); await refresh(); }
+    finally { setLoading(false); }
+  };
+
+  const overlay = opening && <Opening key={opening.key} box={opening.box} result={opening.result} onClose={() => setOpening(null)}
+    onAgain={balance >= opening.box.price ? () => open(opening.box, false) : null} />;
+
+  if (!box) return (
+    <div className="page">
+      <h1>Кейсы</h1>
+      <p className="lead">Шансы каждой вещи видны до открытия. Результат определяет сервер.</p>
+      <div className="case-grid">
+        {catalog.cases.map((c) => <button type="button" key={c.id} className="case-card" onClick={() => setSelected(c.id)} data-case={c.slug}>
+          {state.profile.freeCases > 0 && c.slug === catalog.freeCaseSlug && <span className="badge solid free">Бесплатно ×{state.profile.freeCases}</span>}
+          <CaseBox c={c} />
+          <b>{c.name}</b><small>{c.theme}</small>
+          <span className="price">{lave(c.price)} LAVE</span>
+        </button>)}
+      </div>
+      {overlay}
+    </div>
+  );
+
+  const free = state.profile.freeCases > 0 && box.slug === catalog.freeCaseSlug;
+  const drops = box.drops.map((d) => ({ ...d, item: items.get(d.itemId)! })).filter((d) => d.item)
+    .sort((a, b) => rarityRank(b.item.rarity) - rarityRank(a.item.rarity));
+  return (
+    <div className="page has-footer">
+      <button type="button" className="back" onClick={() => setSelected(null)}>← Все кейсы</button>
+      <div className="case-hero"><CaseBox c={box} size="lg" /><h1>{box.name}</h1><p className="lead">{box.theme}. {box.description}</p></div>
+      <h2>Шансы по редкости</h2>
+      <div className="odds">{Object.entries(box.rarityChances).reverse().map(([r, chance]) => {
+        const s = catalog.rarities[r as keyof typeof catalog.rarities];
+        return <div key={r} style={rarityVar(s.color)}><span>{s.label}</span><i><em style={{ width: `${Math.max(1.5, chance! * 100)}%` }} /></i><b>{percent(chance!)}</b></div>;
+      })}</div>
+      <h2>Содержимое · {drops.length}</h2>
+      <div className="grid">{drops.map((d) => <ItemCard key={d.itemId} item={d.item} note={percent(d.chance)} onClick={() => setDetail(d.itemId)} />)}</div>
+      <footer className="sticky">
+        <button type="button" className="btn primary wide" data-test="open-case" disabled={loading || !drops.length || (!free && balance < box.price)} onClick={() => open(box, free)}>
+          {loading ? 'Открываем…' : free ? <><Icon name="gift" size={18} /> Открыть бесплатно</> : balance < box.price ? `Не хватает ${lave(box.price - balance + 999)} LAVE` : `Открыть · ${lave(box.price)} LAVE`}
+        </button>
+      </footer>
+      {detail !== null && <ItemSheet itemId={detail} onClose={() => setDetail(null)} />}
+      {overlay}
+    </div>
+  );
+}

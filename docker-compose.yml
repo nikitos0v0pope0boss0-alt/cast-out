@@ -1,0 +1,28 @@
+# docker compose up -d --build
+# Перед запуском создай .env по образцу .env.example (DATABASE_URL здесь переопределяется).
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: castoutfit
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?задай DB_PASSWORD в окружении или .env}
+      POSTGRES_DB: castoutfit
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U castoutfit"]
+      interval: 5s
+      retries: 10
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://castoutfit:${DB_PASSWORD}@db:5432/castoutfit
+    ports: ["127.0.0.1:3000:3000"]
+    volumes: [uploads:/app/uploads]
+volumes:
+  dbdata:
+  uploads:
