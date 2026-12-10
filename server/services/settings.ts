@@ -37,7 +37,7 @@ const style = (label: string, color: string, defaultWeight: number): RarityStyle
 
 export const DEFAULT_CONFIG: GameConfig = {
   economy: {
-    startBalance: 100 * UNIT, starterFreeCases: 1, freeCaseSlug: '2k22',
+    startBalance: 100 * UNIT, starterFreeCases: 1, freeCaseSlug: 'c25',
     bonusAmount: 100 * UNIT, bonusIntervalSec: 3 * 3600, offlineCapSec: 12 * 3600,
     sellRate: 0.3, maxOutfits: 12,
   },

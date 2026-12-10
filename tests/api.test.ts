@@ -122,8 +122,8 @@ test('кейсы: шансы, бесплатное открытие, списа�
     const ev = c.drops.reduce((s, d) => s + d.chance * p.catalog.items.find((i) => i.id === d.itemId)!.baseValue, 0);
     assert.ok(ev * p.catalog.sellRate < c.price, `${c.slug}: продажа дропа не должна окупать кейс`);
   }
-  const cheap = p.catalog.cases.find((c) => c.slug === '2k22')!;
-  const dear = p.catalog.cases.find((c) => c.slug === '2k17')!;
+  const cheap = p.catalog.cases.find((c) => c.slug === 'c25')!;
+  const dear = p.catalog.cases.find((c) => c.slug === 'c34')!;
   assert.equal((await open(p, dear.id, { free: true })).status, 400);
   const first = await open(p, cheap.id, { free: true });
   assert.equal(first.status, 200);
@@ -131,7 +131,7 @@ test('кейсы: шансы, бесплатное открытие, списа�
   assert.equal((await open(p, cheap.id, { free: true })).status, 409);
   assert.equal((await open(p, cheap.id)).status, 402);
 
-  await rich(p.id, 900); // 100 стартовых + 900 = ровно один кейс
+  await rich(p.id, cheap.price / UNIT - 100); // 100 стартовых + остаток = ровно цена одного кейса
   const raced = await Promise.all(Array.from({ length: 6 }, () => open(p, cheap.id)));
   assert.equal(raced.filter((r) => r.status === 200).length, 1);
   let s = await state(p);
@@ -143,7 +143,7 @@ test('кейсы: шансы, бесплатное открытие, списа�
   const twice = await Promise.all([1, 2].map(() => ok('POST', `/api/cases/${cheap.id}/open`, { token: p.token, body: { requestId } })));
   assert.equal(twice[0].result.userItemId, twice[1].result.userItemId);
   s = await state(p);
-  assert.equal(s.profile.balance, 4000 * UNIT);
+  assert.equal(s.profile.balance, (5000 - cheap.price / UNIT) * UNIT);
   assert.equal(s.profile.casesOpened, 3);
 });
 
@@ -272,7 +272,7 @@ test('рефералы: условия, защита от самоприглаш
   assert.equal(sum.list.filter((r: any) => r.reason === 'same_network').length, 1);
 
   await rich(friend.id);
-  const cheap = friend.catalog.cases.find((c) => c.slug === '2k22')!;
+  const cheap = friend.catalog.cases.find((c) => c.slug === 'c25')!;
   for (let i = 0; i < 3; i++) assert.equal((await open(friend, cheap.id)).status, 200);
   assert.equal((await ok('GET', '/api/referrals', { token: boss.token })).rewarded, 0, 'аккаунт ещё моложе суток');
   await db.query("UPDATE users SET created_at = now() - interval '2 days' WHERE id = $1", [friend.id]);

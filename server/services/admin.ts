@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { randomBytes } from 'node:crypto';
 import { resolve } from 'node:path';
 import { z } from 'zod';
-import { ART_MODELS, CATEGORIES, PATTERNS, RARITIES } from '../../shared/domain.ts';
+import { ART_MODELS, CATEGORIES, MATERIALS, PATTERNS, RARITIES } from '../../shared/domain.ts';
 import type { Db, Queryable } from '../db/index.ts';
 import { bad, conflict, notFound } from '../lib/util.ts';
 import { changeBalance, grantItem, lockUser, recompute, removeItem } from './account.ts';
@@ -15,7 +15,7 @@ const money = z.number().int().min(0).max(1e13);
 export const itemSchema = z.object({
   slug, name: z.string().trim().min(2).max(60), brand: z.string().trim().min(1).max(40),
   category: z.enum(CATEGORIES), rarity: z.enum(RARITIES), baseValue: money.positive(), income: money,
-  art: z.object({ model: z.string(), color: hex, accent: hex, pattern: z.enum(PATTERNS) }),
+  art: z.object({ model: z.string(), color: hex, accent: hex, pattern: z.enum(PATTERNS), material: z.enum(MATERIALS).optional() }),
   enabled: z.boolean().default(true), shopOnly: z.boolean().default(false),
 }).refine((i) => ART_MODELS[i.category].includes(i.art.model), { message: 'Модель не подходит категории', path: ['art', 'model'] });
 

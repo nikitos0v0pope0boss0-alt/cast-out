@@ -1,0 +1,6422 @@
+{
+ "cases": [
+  {
+   "slug": "c01",
+   "name": "Кейс 2015",
+   "theme": "Годы · Кейс 2015",
+   "group": "Годы",
+   "description": "Мода и обувь конкретного года.",
+   "sort": 1,
+   "design": {
+    "from": "#9990df",
+    "to": "#4a1957",
+    "ink": "#0d0f14",
+    "tag": "ГОДЫ"
+   },
+   "items": [
+    "puma-suede-classic",
+    "converse-chuck-taylor-all-star-hi",
+    "vans-old-skool",
+    "champion-reverse-weave-hoodie",
+    "fila-disruptor-ii",
+    "new-balance-574",
+    "adidas-gazelle",
+    "adidas-superstar"
+   ],
+   "price": 1600,
+   "ev": 949
+  },
+  {
+   "slug": "c02",
+   "name": "Кейс 2017",
+   "theme": "Годы · Кейс 2017",
+   "group": "Годы",
+   "description": "Мода и обувь конкретного года.",
+   "sort": 2,
+   "design": {
+    "from": "#9098df",
+    "to": "#3c1957",
+    "ink": "#0d0f14",
+    "tag": "ГОДЫ"
+   },
+   "items": [
+    "puma-clyde",
+    "converse-chuck-70-hi",
+    "vans-sk8-hi",
+    "vans-era",
+    "champion-powerblend-hoodie",
+    "fila-original-fitness",
+    "tommy-hilfiger-hoodie",
+    "tommy-hilfiger-tee",
+    "tommy-hilfiger-jeans"
+   ],
+   "price": 1600,
+   "ev": 880
+  },
+  {
+   "slug": "c03",
+   "name": "Кейс 2019",
+   "theme": "Годы · Кейс 2019",
+   "group": "Годы",
+   "description": "Мода и обувь конкретного года.",
+   "sort": 3,
+   "design": {
+    "from": "#90a9df",
+    "to": "#2f1957",
+    "ink": "#0d0f14",
+    "tag": "ГОДЫ"
+   },
+   "items": [
+    "jordan-air-jordan-1-high",
+    "new-balance-990v5",
+    "asics-gel-lyte-iii",
+    "vans-checkerboard-slip-on",
+    "champion-x-supreme-hoodie",
+    "fila-ray-tracer"
+   ],
+   "price": 7100,
+   "ev": 1300
+  },
+  {
+   "slug": "c04",
+   "name": "Кейс 2022",
+   "theme": "Годы · Кейс 2022",
+   "group": "Годы",
+   "description": "Мода и обувь конкретного года.",
+   "sort": 4,
+   "design": {
+    "from": "#a890df",
+    "to": "#551957",
+    "ink": "#0d0f14",
+    "tag": "ГОДЫ"
+   },
+   "items": [
+    "jordan-1-chicago",
+    "new-balance-550",
+    "asics-gel-kayano-14",
+    "salomon-xt-6",
+    "new-balance-2002r",
+    "converse-run-star-hike",
+    "nike-air-force-1",
+    "max-maskov-beanie"
+   ],
+   "price": 4450,
+   "ev": 3422
+  },
+  {
+   "slug": "c05",
+   "name": "Кейс 2024",
+   "theme": "Годы · Кейс 2024",
+   "group": "Годы",
+   "description": "Мода и обувь конкретного года.",
+   "sort": 5,
+   "design": {
+    "from": "#9790df",
+    "to": "#481957",
+    "ink": "#0d0f14",
+    "tag": "ГОДЫ"
+   },
+   "items": [
+    "new-balance-9060",
+    "asics-gt-2160",
+    "salomon-acs-pro",
+    "jordan-4-military-black",
+    "vans-knu-skool",
+    "puma-palermo",
+    "cdg-play-chuck-70",
+    "vans-half-cab"
+   ],
+   "price": 6500,
+   "ev": 2167
+  },
+  {
+   "slug": "c06",
+   "name": "Кейс Casual",
+   "theme": "Стили · Кейс Casual",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 6,
+   "design": {
+    "from": "#dfdb90",
+    "to": "#455719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-t7-track-jacket",
+    "new-balance-990v3",
+    "new-balance-990v4",
+    "new-balance-991",
+    "new-balance-993",
+    "new-balance-327",
+    "converse-chuck-70-low",
+    "champion-powerblend-joggers",
+    "champion-rochester-tee",
+    "champion-ribbed-beanie",
+    "fila-venom-low",
+    "fila-mindblower",
+    "fila-d-formation",
+    "fila-targa",
+    "asics-gel-1090",
+    "vans-vault-og-old-skool-lx",
+    "vans-vault-og-sk8-hi-lx",
+    "vans-authentic-44-dx",
+    "vans-old-skool-36-dx",
+    "vans-anaheim-factory-era-95-dx"
+   ],
+   "price": 1450,
+   "ev": 879
+  },
+  {
+   "slug": "c07",
+   "name": "Кейс Sport",
+   "theme": "Стили · Кейс Sport",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 7,
+   "design": {
+    "from": "#dfca90",
+    "to": "#535719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-speedcat",
+    "puma-deviate-nitro",
+    "new-balance-992",
+    "new-balance-860v2",
+    "new-balance-fresh-foam-1080",
+    "asics-gel-quantum-360",
+    "asics-gel-nimbus-9",
+    "under-armour-curry-1",
+    "under-armour-curry-2",
+    "under-armour-curry-4",
+    "under-armour-curry-flow-8",
+    "under-armour-hovr-phantom",
+    "under-armour-charged-assert",
+    "under-armour-project-rock-1",
+    "champion-mesh-basketball-shorts",
+    "mizuno-wave-rider-10",
+    "mizuno-wave-rider-24",
+    "mizuno-wave-prophecy-8",
+    "mizuno-wave-prophecy-ls",
+    "mizuno-wave-creation",
+    "mizuno-wave-inspire",
+    "mizuno-wave-enforce-tour",
+    "mizuno-morelia-neo",
+    "mizuno-wave-horizon"
+   ],
+   "price": 3250,
+   "ev": 1051
+  },
+  {
+   "slug": "c08",
+   "name": "Кейс Retro",
+   "theme": "Стили · Кейс Retro",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 8,
+   "design": {
+    "from": "#c3df90",
+    "to": "#2d5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-trinomic-xt2",
+    "puma-king-indoor",
+    "puma-easy-rider",
+    "new-balance-580",
+    "asics-ex89",
+    "asics-gel-mc-plus",
+    "vans-style-36",
+    "asics-tiger-gel-lyte-iii-og",
+    "asics-tiger-gel-lyte-v",
+    "asics-tiger-gel-saga",
+    "asics-tiger-gel-diablo",
+    "asics-tiger-gel-respector",
+    "asics-tiger-gel-mai",
+    "asics-tiger-gel-ds-trainer-og",
+    "asics-tiger-gel-kayano-trainer",
+    "fila-fila-96",
+    "fila-bb1-classic",
+    "jordan-3-black-cement",
+    "mizuno-contender",
+    "mizuno-mxr",
+    "adidas-superstar"
+   ],
+   "price": 3250,
+   "ev": 1979
+  },
+  {
+   "slug": "c09",
+   "name": "Кейс Streetwear",
+   "theme": "Стили · Кейс Streetwear",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 9,
+   "design": {
+    "from": "#d4df90",
+    "to": "#3a5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-mihara-yasuhiro-my-1",
+    "puma-x-rhude-cell-king",
+    "asics-kiko-kostadinov-gel-kiril",
+    "asics-andersson-bell-gel-1090",
+    "asics-cecilie-bahnsen-gt-2160",
+    "asics-tiger-gel-spotlyte",
+    "asics-tiger-gel-quantum-360",
+    "asics-tiger-gel-lyte-mt",
+    "asics-tiger-gel-lyte-komachi",
+    "converse-rick-owens-drkshdw-turbodrk",
+    "mizuno-gv-87",
+    "mizuno-wave-rider-beta",
+    "mizuno-wave-sky",
+    "mizuno-wave-rider-neo",
+    "mizuno-wave-ibuki",
+    "mizuno-wave-duel",
+    "mizuno-morelia-sala",
+    "mizuno-wave-lightning",
+    "mizuno-wave-medal",
+    "mizuno-wave-kaiserburg",
+    "mizuno-wave-tenjin"
+   ],
+   "price": 13050,
+   "ev": 3265
+  },
+  {
+   "slug": "c10",
+   "name": "Кейс Techwear",
+   "theme": "Стили · Кейс Techwear",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 10,
+   "design": {
+    "from": "#dfd890",
+    "to": "#485719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-cell-endura",
+    "asics-gel-sonoma-15-50",
+    "asics-c-p-company-gel-quantum",
+    "asics-affix-gel-kinsei",
+    "converse-a-cold-wall-sponge-crater",
+    "salomon-xt-6",
+    "salomon-xt-wings-2",
+    "salomon-acs-pro-advanced",
+    "salomon-xa-pro-3d",
+    "salomon-speedcross-3",
+    "salomon-speedcross-6",
+    "salomon-snowcross",
+    "salomon-s-lab-xt-4",
+    "salomon-quest-4d-gtx",
+    "salomon-cross-hike-2",
+    "salomon-x-ultra-4",
+    "salomon-odyssey-1-advanced",
+    "under-armour-unstoppable-jacket",
+    "c-p-company-goggle-jacket",
+    "c-p-company-lens-hoodie"
+   ],
+   "price": 6500,
+   "ev": 2200
+  },
+  {
+   "slug": "c11",
+   "name": "Кейс Basketball",
+   "theme": "Стили · Кейс Basketball",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 11,
+   "design": {
+    "from": "#dfc790",
+    "to": "#555719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-slipstream",
+    "converse-pro-leather",
+    "converse-weapon-mid",
+    "jordan-air-jordan-1-high",
+    "jordan-air-jordan-3",
+    "jordan-air-jordan-4",
+    "jordan-air-jordan-5",
+    "jordan-air-jordan-6",
+    "jordan-air-jordan-11",
+    "jordan-air-jordan-12",
+    "jordan-air-jordan-13",
+    "jordan-air-jordan-14",
+    "jordan-12-flu-game",
+    "fila-grant-hill-2"
+   ],
+   "price": 3250,
+   "ev": 1610
+  },
+  {
+   "slug": "c12",
+   "name": "Кейс Skate",
+   "theme": "Стили · Кейс Skate",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 12,
+   "design": {
+    "from": "#c6df90",
+    "to": "#2f5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "vans-half-cab",
+    "vans-rowley-xlt",
+    "vans-chukka-low",
+    "vans-x-wtaps",
+    "converse-cons-one-star-pro",
+    "converse-fastbreak"
+   ],
+   "price": 6500,
+   "ev": 1372
+  },
+  {
+   "slug": "c13",
+   "name": "Кейс Y2K",
+   "theme": "Стили · Кейс Y2K",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 13,
+   "design": {
+    "from": "#d7df90",
+    "to": "#3c5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-velophasis",
+    "new-balance-9060",
+    "jordan-11-space-jam",
+    "fila-f-13",
+    "salomon-rx-slide-3-0"
+   ],
+   "price": 3250,
+   "ev": 1979
+  },
+  {
+   "slug": "c14",
+   "name": "Кейс Minimal",
+   "theme": "Стили · Кейс Minimal",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 14,
+   "design": {
+    "from": "#dfd690",
+    "to": "#4a5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-basket-classic",
+    "converse-one-star",
+    "converse-jack-purcell",
+    "asics-japan-s",
+    "champion-classic-logo-tee"
+   ],
+   "price": 600,
+   "ev": 479
+  },
+  {
+   "slug": "c15",
+   "name": "Кейс Grunge",
+   "theme": "Стили · Кейс Grunge",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 15,
+   "design": {
+    "from": "#dfc590",
+    "to": "#575719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-disc-blaze",
+    "converse-chuck-taylor-1970s-vintage",
+    "fila-fila-vintage-tee",
+    "champion-vintage-90s-reverse-weave"
+   ],
+   "price": 1450,
+   "ev": 860
+  },
+  {
+   "slug": "c16",
+   "name": "Кейс Preppy",
+   "theme": "Стили · Кейс Preppy",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 16,
+   "design": {
+    "from": "#c9df90",
+    "to": "#315719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "new-balance-j-crew-997",
+    "converse-weapon-mid",
+    "asics-tiger-gel-classic",
+    "champion-x-todd-snyder-hoodie",
+    "champion-x-kith-crewneck",
+    "fila-fila-tennis-polo",
+    "puma-basket-classic"
+   ],
+   "price": 5650,
+   "ev": 747
+  },
+  {
+   "slug": "c17",
+   "name": "Кейс Workwear",
+   "theme": "Стили · Кейс Workwear",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 17,
+   "design": {
+    "from": "#dadf90",
+    "to": "#3e5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "champion-coach-jacket",
+    "salomon-x-ultra-4",
+    "salomon-odyssey-1-advanced",
+    "mizuno-wave-mujin-tl"
+   ],
+   "price": 2450,
+   "ev": 1880
+  },
+  {
+   "slug": "c18",
+   "name": "Кейс Rave",
+   "theme": "Стили · Кейс Rave",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 18,
+   "design": {
+    "from": "#dfd390",
+    "to": "#4c5719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-mostro",
+    "asics-gel-preleus",
+    "asics-tiger-gel-epirus",
+    "salomon-s-lab-xt-6",
+    "under-armour-ua-slipspeed",
+    "fila-fx-100",
+    "new-balance-1906r"
+   ],
+   "price": 3250,
+   "ev": 1979
+  },
+  {
+   "slug": "c19",
+   "name": "Кейс Archive",
+   "theme": "Стили · Кейс Archive",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 19,
+   "design": {
+    "from": "#dfc290",
+    "to": "#575519",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "puma-x-hussein-chalayan",
+    "new-balance-salehe-bembury-990v2",
+    "jordan-fragment-jordan-1",
+    "asics-tiger-gel-lyte-iii-afew",
+    "champion-vintage-90s-reverse-weave",
+    "c-p-company-goggle-jacket",
+    "mizuno-sky-medal"
+   ],
+   "price": 13050,
+   "ev": 6605
+  },
+  {
+   "slug": "c20",
+   "name": "Кейс Monochrome",
+   "theme": "Стили · Кейс Monochrome",
+   "group": "Стили",
+   "description": "Подборка по стилю: от повседневного до техвира.",
+   "sort": 20,
+   "design": {
+    "from": "#cbdf90",
+    "to": "#335719",
+    "ink": "#17130c",
+    "tag": "СТИЛИ"
+   },
+   "items": [
+    "new-balance-990v6",
+    "asics-gel-1130",
+    "jordan-1-bred",
+    "jordan-4-bred",
+    "vans-old-skool",
+    "converse-chuck-70-hi",
+    "puma-rs-x"
+   ],
+   "price": 3250,
+   "ev": 1079
+  },
+  {
+   "slug": "c21",
+   "name": "Кейс Бомж",
+   "theme": "Прикольные · Кейс Бомж",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 21,
+   "design": {
+    "from": "#dfce90",
+    "to": "#573519",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-t7-track-pants",
+    "converse-chuck-taylor-all-star-hi",
+    "vans-slip-on",
+    "champion-reverse-weave-hoodie",
+    "champion-reverse-weave-sweatpants",
+    "champion-x-supreme-hoodie",
+    "under-armour-rival-fleece-hoodie",
+    "fila-fila-vintage-tee",
+    "fila-fila-velour-track-jacket",
+    "adidas-vintage-track-jacket"
+   ],
+   "price": 7100,
+   "ev": 1094
+  },
+  {
+   "slug": "c22",
+   "name": "Кейс Офисник",
+   "theme": "Прикольные · Кейс Офисник",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 22,
+   "design": {
+    "from": "#dfbd90",
+    "to": "#572819",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-basket-classic",
+    "new-balance-550",
+    "converse-chuck-70-low",
+    "converse-jack-purcell",
+    "asics-japan-s",
+    "champion-classic-logo-tee",
+    "fila-fila-tennis-polo",
+    "tommy-hilfiger-jeans"
+   ],
+   "price": 1450,
+   "ev": 857
+  },
+  {
+   "slug": "c23",
+   "name": "Кейс Богатый",
+   "theme": "Прикольные · Кейс Богатый",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 23,
+   "design": {
+    "from": "#dfac90",
+    "to": "#571a19",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-x-mcqueen",
+    "puma-x-alexander-mcqueen-2006",
+    "new-balance-teddy-santis-990v6",
+    "jordan-dior-jordan-1",
+    "jordan-eminem-jordan-4",
+    "converse-x-off-white",
+    "burberry-trench-coat",
+    "burberry-scarf"
+   ],
+   "price": 14150,
+   "ev": 10888
+  },
+  {
+   "slug": "c24",
+   "name": "Кейс Барбер",
+   "theme": "Прикольные · Кейс Барбер",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 24,
+   "design": {
+    "from": "#dfdc90",
+    "to": "#574019",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-suede-classic",
+    "new-balance-574",
+    "vans-authentic",
+    "champion-script-logo-sweatshirt",
+    "fila-original-fitness"
+   ],
+   "price": 600,
+   "ev": 459
+  },
+  {
+   "slug": "c25",
+   "name": "Кейс Турист",
+   "theme": "Прикольные · Кейс Турист",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 25,
+   "design": {
+    "from": "#dfcb90",
+    "to": "#573319",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "asics-gel-sonoma-15-50",
+    "under-armour-unstoppable-jacket",
+    "under-armour-launch-shorts",
+    "champion-coach-jacket",
+    "champion-terry-shorts",
+    "salomon-xt-4-og",
+    "salomon-quest-4d-gtx",
+    "salomon-cross-hike-2"
+   ],
+   "price": 750,
+   "ev": 585
+  },
+  {
+   "slug": "c26",
+   "name": "Кейс Дачник",
+   "theme": "Прикольные · Кейс Дачник",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 26,
+   "design": {
+    "from": "#dfba90",
+    "to": "#572619",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "champion-reverse-weave-hoodie",
+    "fila-heritage-track-jacket",
+    "fila-settanta-track-top",
+    "mizuno-wave-rider-10",
+    "vans-slip-on"
+   ],
+   "price": 1600,
+   "ev": 909
+  },
+  {
+   "slug": "c27",
+   "name": "Кейс Айтишник",
+   "theme": "Прикольные · Кейс Айтишник",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 27,
+   "design": {
+    "from": "#d3df90",
+    "to": "#574c19",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-rs-x",
+    "new-balance-990v6",
+    "asics-gel-nyc",
+    "converse-chuck-70-low",
+    "champion-powerblend-hoodie",
+    "under-armour-hovr-sonic",
+    "nike-air-force-1"
+   ],
+   "price": 1450,
+   "ev": 905
+  },
+  {
+   "slug": "c28",
+   "name": "Кейс Качок",
+   "theme": "Прикольные · Кейс Качок",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 28,
+   "design": {
+    "from": "#dfda90",
+    "to": "#573e19",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "under-armour-project-rock-1",
+    "under-armour-project-rock-bsr",
+    "under-armour-spawn-5",
+    "under-armour-anatomix-spawn",
+    "under-armour-drive-4",
+    "under-armour-highlight-mc",
+    "under-armour-clone-magnetico",
+    "under-armour-rush-leggings",
+    "under-armour-tech-2-0-tee",
+    "under-armour-project-rock-6",
+    "champion-mesh-basketball-shorts"
+   ],
+   "price": 1450,
+   "ev": 881
+  },
+  {
+   "slug": "c29",
+   "name": "Кейс Музыкант",
+   "theme": "Прикольные · Кейс Музыкант",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 29,
+   "design": {
+    "from": "#dfc990",
+    "to": "#573119",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "converse-golf-wang-one-star",
+    "converse-tyler-the-creator-chuck-70",
+    "vans-x-metallica",
+    "vans-x-gallery-dept",
+    "fila-f-13",
+    "thrasher-hoodie",
+    "thrasher-tee"
+   ],
+   "price": 6500,
+   "ev": 755
+  },
+  {
+   "slug": "c30",
+   "name": "Кейс Школьник",
+   "theme": "Прикольные · Кейс Школьник",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 30,
+   "design": {
+    "from": "#dfb890",
+    "to": "#572419",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-suede-classic",
+    "new-balance-574",
+    "new-balance-550",
+    "jordan-air-jordan-1-low",
+    "vans-old-skool",
+    "converse-chuck-taylor-all-star-hi",
+    "champion-classic-logo-tee",
+    "fila-disruptor-ii",
+    "fila-original-fitness"
+   ],
+   "price": 3250,
+   "ev": 1166
+  },
+  {
+   "slug": "c31",
+   "name": "Кейс Студент",
+   "theme": "Прикольные · Кейс Студент",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 31,
+   "design": {
+    "from": "#d6df90",
+    "to": "#574a19",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-550",
+    "jordan-air-jordan-1-low",
+    "asics-gel-lyte-iii",
+    "converse-chuck-70-hi",
+    "champion-reverse-weave-crewneck"
+   ],
+   "price": 4450,
+   "ev": 3442
+  },
+  {
+   "slug": "c32",
+   "name": "Кейс Рыбак",
+   "theme": "Прикольные · Кейс Рыбак",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 32,
+   "design": {
+    "from": "#dfd790",
+    "to": "#573c19",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "salomon-x-ultra-4",
+    "salomon-shelter-cswp",
+    "salomon-advanced-skin-12",
+    "mizuno-wave-daichi",
+    "vans-half-cab"
+   ],
+   "price": 1500,
+   "ev": 1137
+  },
+  {
+   "slug": "c33",
+   "name": "Кейс Курьер",
+   "theme": "Прикольные · Кейс Курьер",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 33,
+   "design": {
+    "from": "#dfc690",
+    "to": "#572f19",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-rs-x",
+    "new-balance-530",
+    "asics-gel-nyc",
+    "converse-chuck-70-low",
+    "champion-powerblend-joggers",
+    "under-armour-hovr-phantom"
+   ],
+   "price": 850,
+   "ev": 652
+  },
+  {
+   "slug": "c34",
+   "name": "Кейс Блогер",
+   "theme": "Прикольные · Кейс Блогер",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 34,
+   "design": {
+    "from": "#dfb590",
+    "to": "#572119",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-x-fenty-creeper",
+    "new-balance-joe-freshgoods-9060",
+    "asics-jjjjound-gel-kayano-14",
+    "jordan-travis-scott-jordan-1",
+    "converse-jw-anderson-run-star-hike",
+    "salomon-palace-speedcross"
+   ],
+   "price": 29600,
+   "ev": 22770
+  },
+  {
+   "slug": "c35",
+   "name": "Кейс Рейвер",
+   "theme": "Прикольные · Кейс Рейвер",
+   "group": "Прикольные",
+   "description": "Тематический кейс про образ или профессию.",
+   "sort": 35,
+   "design": {
+    "from": "#d8df90",
+    "to": "#574819",
+    "ink": "#1a0d08",
+    "tag": "ПРИКОЛЬНЫЕ"
+   },
+   "items": [
+    "puma-mostro",
+    "asics-gel-preleus",
+    "salomon-s-lab-xt-6",
+    "under-armour-ua-slipspeed",
+    "fila-fx-100",
+    "converse-rick-owens-drkshdw-turbodrk",
+    "new-balance-1906r"
+   ],
+   "price": 6500,
+   "ev": 2167
+  },
+  {
+   "slug": "c36",
+   "name": "Кейс Коллаборации",
+   "theme": "Дополнительные · Кейс Коллаборации",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 36,
+   "design": {
+    "from": "#db90df",
+    "to": "#191c57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-x-ami",
+    "new-balance-kith-990v3",
+    "asics-hal-studios-gel-1130",
+    "converse-cdg-play-chuck-70",
+    "converse-fear-of-god-essentials-chuck-70",
+    "converse-x-stussy-one-star",
+    "converse-x-fragment",
+    "converse-x-off-white",
+    "converse-x-undercover",
+    "jordan-off-white-jordan-1-chicago",
+    "vans-x-supreme-half-cab",
+    "vans-x-wtaps",
+    "vans-x-fear-of-god",
+    "vans-x-palm-angels",
+    "vans-x-comme-des-garcons",
+    "vans-x-opening-ceremony",
+    "vans-x-our-legacy",
+    "champion-x-supreme-hoodie",
+    "fila-x-pepsi",
+    "fila-x-staple-disruptor",
+    "salomon-cdg-xt-6",
+    "tommy-hilfiger-hoodie",
+    "tommy-hilfiger-tee",
+    "tommy-hilfiger-jeans",
+    "thrasher-hoodie",
+    "thrasher-tee",
+    "nike-air-force-1",
+    "adidas-gazelle",
+    "adidas-superstar",
+    "burberry-trench-coat",
+    "burberry-scarf",
+    "c-p-company-goggle-jacket",
+    "c-p-company-lens-hoodie",
+    "y-3-qasa",
+    "y-3-track-jacket",
+    "max-maskov-beanie",
+    "adidas-vintage-track-jacket",
+    "nike-air-max-90",
+    "stone-island-badge-hoodie"
+   ],
+   "price": 13050,
+   "ev": 1287
+  },
+  {
+   "slug": "c37",
+   "name": "Кейс Лимитки",
+   "theme": "Дополнительные · Кейс Лимитки",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 37,
+   "design": {
+    "from": "#ca90df",
+    "to": "#192a57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-x-maison-kitsun",
+    "new-balance-1906u",
+    "asics-kiko-kostadinov-ub1-s",
+    "asics-vivienne-westwood-gel-kayano-26",
+    "asics-a-p-c-gel-sonoma",
+    "jordan-dior-jordan-1",
+    "asics-tiger-gel-lyte-iii-x-ronnie-fieg",
+    "asics-tiger-gel-lyte-iii-kithstrike",
+    "asics-tiger-gel-lyte-iii-coca-cola",
+    "asics-tiger-gel-lyte-iii-nice-kicks",
+    "asics-tiger-gel-lyte-iii-super-green",
+    "asics-tiger-gel-lyte-iii-x-concepts",
+    "asics-tiger-gel-lyte-v-x-ronnie-fieg",
+    "asics-tiger-gel-lyte-iii-x-patta",
+    "champion-x-beams",
+    "champion-x-n-hoolywood",
+    "champion-japan-reverse-weave",
+    "fila-x-fendi",
+    "fila-x-haider-ackermann",
+    "fila-x-msgm",
+    "salomon-mm6-acs-pro",
+    "salomon-the-broken-arm-xt-quest",
+    "salomon-11-by-boris-bidjan-saberi-bamba",
+    "salomon-s-lab-genesis",
+    "salomon-xa-alpine-2",
+    "under-armour-curry-10-sour-patch",
+    "under-armour-curry-11",
+    "under-armour-curry-4-flotro",
+    "y-3-qasa",
+    "y-3-track-jacket",
+    "stone-island-badge-hoodie"
+   ],
+   "price": 13050,
+   "ev": 4003
+  },
+  {
+   "slug": "c38",
+   "name": "Кейс Архив",
+   "theme": "Дополнительные · Кейс Архив",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 38,
+   "design": {
+    "from": "#b990df",
+    "to": "#193757",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-x-hussein-chalayan",
+    "puma-x-alexander-mcqueen-2006",
+    "new-balance-salehe-bembury-990v2",
+    "new-balance-teddy-santis-990v6",
+    "jordan-fragment-jordan-1",
+    "jordan-eminem-jordan-4",
+    "converse-converse-addict",
+    "converse-chuck-taylor-1970s-vintage",
+    "asics-tiger-gel-lyte-iii-afew",
+    "asics-tiger-gel-lyte-iii-x-mita",
+    "asics-tiger-gel-lyte-iii-25th-anniversary",
+    "champion-made-in-usa-hoodie",
+    "champion-big-c-hoodie",
+    "champion-rochester-varsity-jacket",
+    "mizuno-sky-medal"
+   ],
+   "price": 14200,
+   "ev": 2086
+  },
+  {
+   "slug": "c39",
+   "name": "Кейс Монохром",
+   "theme": "Дополнительные · Кейс Монохром",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 39,
+   "design": {
+    "from": "#df90d4",
+    "to": "#211957",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-990v6",
+    "asics-gel-1130",
+    "jordan-1-bred",
+    "jordan-4-bred",
+    "vans-old-skool",
+    "converse-chuck-70-hi",
+    "puma-rs-x"
+   ],
+   "price": 3250,
+   "ev": 1079
+  },
+  {
+   "slug": "c40",
+   "name": "Кейс Яркие",
+   "theme": "Дополнительные · Кейс Яркие",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 40,
+   "design": {
+    "from": "#d890df",
+    "to": "#191e57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-9060",
+    "converse-run-star-motion",
+    "jordan-5-grape",
+    "jordan-6-infrared",
+    "vans-checkerboard-slip-on",
+    "puma-mostro",
+    "asics-gel-preleus"
+   ],
+   "price": 3250,
+   "ev": 1172
+  },
+  {
+   "slug": "c41",
+   "name": "Кейс Чёрные",
+   "theme": "Дополнительные · Кейс Чёрные",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 41,
+   "design": {
+    "from": "#c790df",
+    "to": "#192c57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-1906r",
+    "asics-gel-kayano-5-og",
+    "jordan-1-bred",
+    "vans-old-skool"
+   ],
+   "price": 3250,
+   "ev": 1044
+  },
+  {
+   "slug": "c42",
+   "name": "Кейс Белые",
+   "theme": "Дополнительные · Кейс Белые",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 42,
+   "design": {
+    "from": "#b690df",
+    "to": "#193957",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-basket-classic",
+    "new-balance-550",
+    "converse-jack-purcell",
+    "asics-japan-s",
+    "vans-authentic",
+    "fila-original-fitness"
+   ],
+   "price": 1450,
+   "ev": 755
+  },
+  {
+   "slug": "c43",
+   "name": "Кейс Земляные",
+   "theme": "Дополнительные · Кейс Земляные",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 43,
+   "design": {
+    "from": "#df90d7",
+    "to": "#1f1957",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-palermo",
+    "new-balance-650r",
+    "new-balance-mt580",
+    "asics-gt-2160",
+    "vans-era",
+    "mizuno-wave-rider-10",
+    "mizuno-wave-mujin-tl"
+   ],
+   "price": 1450,
+   "ev": 919
+  },
+  {
+   "slug": "c44",
+   "name": "Кейс Синие",
+   "theme": "Дополнительные · Кейс Синие",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 44,
+   "design": {
+    "from": "#d690df",
+    "to": "#192057",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-clyde",
+    "new-balance-574",
+    "asics-gel-nyc",
+    "converse-chuck-70-hi",
+    "vans-sk8-hi",
+    "jordan-11-concord"
+   ],
+   "price": 3250,
+   "ev": 873
+  },
+  {
+   "slug": "c45",
+   "name": "Кейс Красные",
+   "theme": "Дополнительные · Кейс Красные",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 45,
+   "design": {
+    "from": "#c590df",
+    "to": "#192e57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-suede-classic",
+    "new-balance-550",
+    "asics-gel-lyte-v",
+    "converse-chuck-taylor-all-star-hi",
+    "jordan-1-chicago",
+    "fila-disruptor-ii"
+   ],
+   "price": 3250,
+   "ev": 1172
+  },
+  {
+   "slug": "c46",
+   "name": "Кейс Летние",
+   "theme": "Дополнительные · Кейс Летние",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 46,
+   "design": {
+    "from": "#b490df",
+    "to": "#193b57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-530",
+    "asics-gel-nyc",
+    "converse-chuck-70-low",
+    "vans-slip-on",
+    "salomon-rx-slide-3-0",
+    "fila-fila-tennis-polo"
+   ],
+   "price": 800,
+   "ev": 603
+  },
+  {
+   "slug": "c47",
+   "name": "Кейс Зимние",
+   "theme": "Дополнительные · Кейс Зимние",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 47,
+   "design": {
+    "from": "#df90da",
+    "to": "#1d1957",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "puma-t7-track-jacket",
+    "champion-reverse-weave-hoodie",
+    "under-armour-unstoppable-jacket",
+    "salomon-quest-4d-gtx",
+    "salomon-shelter-cswp",
+    "fila-fila-white-line-jacket",
+    "fila-fila-90s-ski-jacket"
+   ],
+   "price": 1600,
+   "ev": 988
+  },
+  {
+   "slug": "c48",
+   "name": "Кейс Дождь",
+   "theme": "Дополнительные · Кейс Дождь",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 48,
+   "design": {
+    "from": "#d390df",
+    "to": "#192357",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-fresh-foam-1080",
+    "converse-chuck-taylor-lugged",
+    "salomon-xt-6",
+    "salomon-cross-hike-2",
+    "mizuno-wave-daichi"
+   ],
+   "price": 2050,
+   "ev": 1585
+  },
+  {
+   "slug": "c49",
+   "name": "Кейс Город",
+   "theme": "Дополнительные · Кейс Город",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 49,
+   "design": {
+    "from": "#c290df",
+    "to": "#193057",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-2002r",
+    "asics-gel-nyc",
+    "salomon-xt-6",
+    "vans-old-skool",
+    "nike-air-max-90"
+   ],
+   "price": 1450,
+   "ev": 919
+  },
+  {
+   "slug": "c50",
+   "name": "Кейс Тренировка",
+   "theme": "Дополнительные · Кейс Тренировка",
+   "group": "Дополнительные",
+   "description": "Коллаборации, лимитки, цветовые и сезонные подборки.",
+   "sort": 50,
+   "design": {
+    "from": "#b190df",
+    "to": "#193d57",
+    "ink": "#f5f2ff",
+    "tag": "ДОПОЛНИТЕЛЬНЫЕ"
+   },
+   "items": [
+    "new-balance-fresh-foam-1080",
+    "asics-gel-nimbus-9",
+    "under-armour-curry-flow-8",
+    "under-armour-curry-flow-9",
+    "under-armour-rush-leggings",
+    "under-armour-launch-shorts",
+    "champion-mesh-basketball-shorts"
+   ],
+   "price": 1450,
+   "ev": 881
+  }
+ ],
+ "items": [
+  {
+   "slug": "puma-suede-classic",
+   "name": "Suede Classic",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "suede"
+   }
+  },
+  {
+   "slug": "converse-chuck-taylor-all-star-hi",
+   "name": "Chuck Taylor All Star Hi",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-old-skool",
+   "name": "Old Skool",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "champion-reverse-weave-hoodie",
+   "name": "Reverse Weave Hoodie",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "epic",
+   "baseValue": 5000,
+   "income": 0.69,
+   "art": {
+    "model": "hoodie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "fila-disruptor-ii",
+   "name": "Disruptor II",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-574",
+   "name": "574",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "adidas-gazelle",
+   "name": "Gazelle",
+   "brand": "Adidas",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f4f1",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "suede"
+   }
+  },
+  {
+   "slug": "adidas-superstar",
+   "name": "Superstar",
+   "brand": "Adidas",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f4f1",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "puma-clyde",
+   "name": "Clyde",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "suede"
+   }
+  },
+  {
+   "slug": "converse-chuck-70-hi",
+   "name": "Chuck 70 Hi",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-sk8-hi",
+   "name": "Sk8-Hi",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-era",
+   "name": "Era",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "champion-powerblend-hoodie",
+   "name": "Powerblend Hoodie",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "common",
+   "baseValue": 380,
+   "income": 0.13,
+   "art": {
+    "model": "hoodie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "fila-original-fitness",
+   "name": "Original Fitness",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "tommy-hilfiger-hoodie",
+   "name": "Hoodie",
+   "brand": "Tommy Hilfiger",
+   "category": "outer",
+   "rarity": "epic",
+   "baseValue": 5000,
+   "income": 0.69,
+   "art": {
+    "model": "hoodie",
+    "color": "#17284f",
+    "accent": "#d6232a",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "tommy-hilfiger-tee",
+   "name": "Tee",
+   "brand": "Tommy Hilfiger",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#17284f",
+    "accent": "#d6232a",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "tommy-hilfiger-jeans",
+   "name": "Jeans",
+   "brand": "Tommy Hilfiger",
+   "category": "legs",
+   "rarity": "epic",
+   "baseValue": 4000,
+   "income": 0.55,
+   "art": {
+    "model": "jeans",
+    "color": "#17284f",
+    "accent": "#d6232a",
+    "pattern": "denim",
+    "material": "denim"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-1-high",
+   "name": "Air Jordan 1 High",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "new-balance-990v5",
+   "name": "990v5",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-lyte-iii",
+   "name": "GEL-Lyte III",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "vans-checkerboard-slip-on",
+   "name": "Checkerboard Slip-On",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#17171b",
+    "accent": "#f5f5f5",
+    "pattern": "check",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "champion-x-supreme-hoodie",
+   "name": "Champion x Supreme Hoodie",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "mythic",
+   "baseValue": 22500,
+   "income": 2.5,
+   "art": {
+    "model": "hoodie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "fila-ray-tracer",
+   "name": "Ray Tracer",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-1-chicago",
+   "name": "Air Jordan 1 Chicago",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f2ee",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "new-balance-550",
+   "name": "550",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "asics-gel-kayano-14",
+   "name": "GEL-Kayano 14",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-xt-6",
+   "name": "XT-6",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-2002r",
+   "name": "2002R",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-run-star-hike",
+   "name": "Run Star Hike",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "nike-air-force-1",
+   "name": "Air Force 1",
+   "brand": "Nike",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f6f6f3",
+    "accent": "#191919",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "max-maskov-beanie",
+   "name": "Beanie",
+   "brand": "Max Maskov",
+   "category": "head",
+   "rarity": "legendary",
+   "baseValue": 9000,
+   "income": 1,
+   "art": {
+    "model": "beanie",
+    "color": "#7a2e2e",
+    "accent": "#eadfc8",
+    "pattern": "solid",
+    "material": "knit"
+   }
+  },
+  {
+   "slug": "new-balance-9060",
+   "name": "9060",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gt-2160",
+   "name": "GT-2160",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-acs-pro",
+   "name": "ACS Pro",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-4-military-black",
+   "name": "Air Jordan 4 Military Black",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1f1ee",
+    "accent": "#1f1f23",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "vans-knu-skool",
+   "name": "Knu Skool",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "puma-palermo",
+   "name": "Palermo",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "suede"
+   }
+  },
+  {
+   "slug": "cdg-play-chuck-70",
+   "name": "CDG PLAY Chuck 70",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#26354f",
+    "accent": "#c4502f",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-half-cab",
+   "name": "Half Cab",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "puma-t7-track-jacket",
+   "name": "T7 Track Jacket",
+   "brand": "Puma",
+   "category": "outer",
+   "rarity": "common",
+   "baseValue": 380,
+   "income": 0.13,
+   "art": {
+    "model": "jacket",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "band",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "new-balance-990v3",
+   "name": "990v3",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-990v4",
+   "name": "990v4",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-991",
+   "name": "991",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-993",
+   "name": "993",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-327",
+   "name": "327",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-chuck-70-low",
+   "name": "Chuck 70 Low",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "champion-powerblend-joggers",
+   "name": "Powerblend Joggers",
+   "brand": "Champion",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "wide",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "champion-rochester-tee",
+   "name": "Rochester Tee",
+   "brand": "Champion",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "champion-ribbed-beanie",
+   "name": "Ribbed Beanie",
+   "brand": "Champion",
+   "category": "head",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "beanie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "knit"
+   }
+  },
+  {
+   "slug": "fila-venom-low",
+   "name": "Venom Low",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-mindblower",
+   "name": "Mindblower",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-d-formation",
+   "name": "D-Formation",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-targa",
+   "name": "Targa",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-1090",
+   "name": "GEL-1090",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "vans-vault-og-old-skool-lx",
+   "name": "Vault OG Old Skool LX",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-vault-og-sk8-hi-lx",
+   "name": "Vault OG Sk8-Hi LX",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-authentic-44-dx",
+   "name": "Authentic 44 DX",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-old-skool-36-dx",
+   "name": "Old Skool 36 DX",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-anaheim-factory-era-95-dx",
+   "name": "Anaheim Factory Era 95 DX",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "puma-speedcat",
+   "name": "Speedcat",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "suede"
+   }
+  },
+  {
+   "slug": "puma-deviate-nitro",
+   "name": "Deviate Nitro",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-992",
+   "name": "992",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-860v2",
+   "name": "860v2",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-fresh-foam-1080",
+   "name": "Fresh Foam 1080",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-quantum-360",
+   "name": "GEL-Quantum 360",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-nimbus-9",
+   "name": "GEL-Nimbus 9",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-1",
+   "name": "Curry 1",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-2",
+   "name": "Curry 2",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-4",
+   "name": "Curry 4",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-flow-8",
+   "name": "Curry Flow 8",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-hovr-phantom",
+   "name": "HOVR Phantom",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-charged-assert",
+   "name": "Charged Assert",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-project-rock-1",
+   "name": "Project Rock 1",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-mesh-basketball-shorts",
+   "name": "Mesh Basketball Shorts",
+   "brand": "Champion",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "shorts",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-rider-10",
+   "name": "Wave Rider 10",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-rider-24",
+   "name": "Wave Rider 24",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-prophecy-8",
+   "name": "Wave Prophecy 8",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-prophecy-ls",
+   "name": "Wave Prophecy LS",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-creation",
+   "name": "Wave Creation",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-inspire",
+   "name": "Wave Inspire",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-enforce-tour",
+   "name": "Wave Enforce Tour",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-morelia-neo",
+   "name": "Morelia Neo",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-horizon",
+   "name": "Wave Horizon",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-trinomic-xt2",
+   "name": "Trinomic XT2",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-king-indoor",
+   "name": "King Indoor",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-easy-rider",
+   "name": "Easy Rider",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-580",
+   "name": "580",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "asics-ex89",
+   "name": "EX89",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-mc-plus",
+   "name": "GEL-MC Plus",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "vans-style-36",
+   "name": "Style 36",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-og",
+   "name": "Tiger GEL-Lyte III OG",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-v",
+   "name": "Tiger GEL-Lyte V",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-saga",
+   "name": "Tiger GEL-Saga",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-diablo",
+   "name": "Tiger GEL-Diablo",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-respector",
+   "name": "Tiger GEL-Respector",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-mai",
+   "name": "Tiger GEL-Mai",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-ds-trainer-og",
+   "name": "Tiger GEL-DS Trainer OG",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-kayano-trainer",
+   "name": "Tiger GEL-Kayano Trainer",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "fila-fila-96",
+   "name": "Fila 96",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "fila-bb1-classic",
+   "name": "BB1 Classic",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-3-black-cement",
+   "name": "Air Jordan 3 Black Cement",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f2ee",
+    "accent": "#222226",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "mizuno-contender",
+   "name": "Contender",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-mxr",
+   "name": "MXR",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-mihara-yasuhiro-my-1",
+   "name": "Mihara Yasuhiro MY-1",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-x-rhude-cell-king",
+   "name": "Puma x RHUDE Cell King",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-kiko-kostadinov-gel-kiril",
+   "name": "Kiko Kostadinov Gel-Kiril",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-andersson-bell-gel-1090",
+   "name": "Andersson Bell Gel-1090",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-cecilie-bahnsen-gt-2160",
+   "name": "Cecilie Bahnsen GT-2160",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-spotlyte",
+   "name": "Tiger GEL-Spotlyte",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-quantum-360",
+   "name": "Tiger GEL-Quantum 360",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-mt",
+   "name": "Tiger GEL-Lyte MT",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-komachi",
+   "name": "Tiger GEL-Lyte Komachi",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-rick-owens-drkshdw-turbodrk",
+   "name": "Rick Owens DRKSHDW TURBODRK",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "mizuno-gv-87",
+   "name": "GV 87",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-rider-beta",
+   "name": "Wave Rider Beta",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-sky",
+   "name": "Wave Sky",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-rider-neo",
+   "name": "Wave Rider Neo",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-ibuki",
+   "name": "Wave Ibuki",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-duel",
+   "name": "Wave Duel",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-morelia-sala",
+   "name": "Morelia Sala",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-lightning",
+   "name": "Wave Lightning",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-medal",
+   "name": "Wave Medal",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-kaiserburg",
+   "name": "Wave Kaiserburg",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-tenjin",
+   "name": "Wave Tenjin",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-cell-endura",
+   "name": "Cell Endura",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "chunky",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-sonoma-15-50",
+   "name": "Gel-Sonoma 15-50",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-c-p-company-gel-quantum",
+   "name": "C.P. Company Gel-Quantum",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-affix-gel-kinsei",
+   "name": "Affix Gel-Kinsei",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-a-cold-wall-sponge-crater",
+   "name": "A-COLD-WALL Sponge Crater",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "salomon-xt-wings-2",
+   "name": "XT-Wings 2",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-acs-pro-advanced",
+   "name": "ACS Pro Advanced",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-xa-pro-3d",
+   "name": "XA Pro 3D",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-speedcross-3",
+   "name": "Speedcross 3",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-speedcross-6",
+   "name": "Speedcross 6",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-snowcross",
+   "name": "Snowcross",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-s-lab-xt-4",
+   "name": "S/Lab XT-4",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-quest-4d-gtx",
+   "name": "Quest 4D GTX",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-cross-hike-2",
+   "name": "Cross Hike 2",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-x-ultra-4",
+   "name": "Salomon X Ultra 4",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-odyssey-1-advanced",
+   "name": "Odyssey 1 Advanced",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-unstoppable-jacket",
+   "name": "Unstoppable Jacket",
+   "brand": "Under Armour",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "puffer",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "down"
+   }
+  },
+  {
+   "slug": "c-p-company-goggle-jacket",
+   "name": "Goggle Jacket",
+   "brand": "C.P. Company",
+   "category": "outer",
+   "rarity": "legendary",
+   "baseValue": 11250,
+   "income": 1.25,
+   "art": {
+    "model": "jacket",
+    "color": "#e8e6df",
+    "accent": "#15151a",
+    "pattern": "solid",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "c-p-company-lens-hoodie",
+   "name": "Lens Hoodie",
+   "brand": "C.P. Company",
+   "category": "outer",
+   "rarity": "legendary",
+   "baseValue": 11250,
+   "income": 1.25,
+   "art": {
+    "model": "hoodie",
+    "color": "#e8e6df",
+    "accent": "#15151a",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "puma-slipstream",
+   "name": "Slipstream",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-pro-leather",
+   "name": "Pro Leather",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "converse-weapon-mid",
+   "name": "Weapon Mid",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-3",
+   "name": "Air Jordan 3",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-4",
+   "name": "Air Jordan 4",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-5",
+   "name": "Air Jordan 5",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-6",
+   "name": "Air Jordan 6",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-11",
+   "name": "Air Jordan 11",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-12",
+   "name": "Air Jordan 12",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-13",
+   "name": "Air Jordan 13",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-14",
+   "name": "Air Jordan 14",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-12-flu-game",
+   "name": "Air Jordan 12 Flu Game",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f2ee",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "fila-grant-hill-2",
+   "name": "Grant Hill 2",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "vans-rowley-xlt",
+   "name": "Rowley XLT",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-chukka-low",
+   "name": "Chukka Low",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "boots",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-wtaps",
+   "name": "Vans x WTAPS",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-cons-one-star-pro",
+   "name": "Cons One Star Pro",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-fastbreak",
+   "name": "Fastbreak",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "puma-velophasis",
+   "name": "Velophasis",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-11-space-jam",
+   "name": "Air Jordan 11 Space Jam",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#0f1020",
+    "accent": "#2145c4",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "fila-f-13",
+   "name": "F-13",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-rx-slide-3-0",
+   "name": "RX Slide 3.0",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-basket-classic",
+   "name": "Basket Classic",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "converse-one-star",
+   "name": "One Star",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-jack-purcell",
+   "name": "Jack Purcell",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "chunky",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "asics-japan-s",
+   "name": "Japan S",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "champion-classic-logo-tee",
+   "name": "Classic Logo Tee",
+   "brand": "Champion",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "puma-disc-blaze",
+   "name": "Disc Blaze",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-chuck-taylor-1970s-vintage",
+   "name": "Chuck Taylor 1970s vintage",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "fila-fila-vintage-tee",
+   "name": "Vintage Tee",
+   "brand": "FILA",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "champion-vintage-90s-reverse-weave",
+   "name": "Vintage 90s Reverse Weave",
+   "brand": "Champion",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "sneakers",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-j-crew-997",
+   "name": "J.Crew 997",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-classic",
+   "name": "Tiger GEL-Classic",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-x-todd-snyder-hoodie",
+   "name": "Champion x Todd Snyder Hoodie",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "uncommon",
+   "baseValue": 880,
+   "income": 0.22,
+   "art": {
+    "model": "hoodie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "champion-x-kith-crewneck",
+   "name": "Champion x Kith Crewneck",
+   "brand": "Champion",
+   "category": "top",
+   "rarity": "mythic",
+   "baseValue": 18000,
+   "income": 2,
+   "art": {
+    "model": "sweater",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "fila-fila-tennis-polo",
+   "name": "Tennis Polo",
+   "brand": "FILA",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "champion-coach-jacket",
+   "name": "Coach Jacket",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "jacket",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "mizuno-wave-mujin-tl",
+   "name": "Wave Mujin TL",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-mostro",
+   "name": "Mostro",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-preleus",
+   "name": "Gel-Preleus",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-epirus",
+   "name": "Tiger GEL-Epirus",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-s-lab-xt-6",
+   "name": "S/Lab XT-6",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-ua-slipspeed",
+   "name": "UA SlipSpeed",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-fx-100",
+   "name": "FX-100",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-1906r",
+   "name": "1906R",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-x-hussein-chalayan",
+   "name": "Puma x Hussein Chalayan",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#17171a",
+    "accent": "#c9c2b0",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-salehe-bembury-990v2",
+   "name": "Salehe Bembury 990v2",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-fragment-jordan-1",
+   "name": "Fragment Jordan 1",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-afew",
+   "name": "Tiger GEL-Lyte III Afew",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-sky-medal",
+   "name": "Sky Medal",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-990v6",
+   "name": "990v6",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-gel-1130",
+   "name": "GEL-1130",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-1-bred",
+   "name": "Air Jordan 1 Bred",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#14141a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-4-bred",
+   "name": "Air Jordan 4 Bred",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#14141a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "puma-rs-x",
+   "name": "RS-X",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-t7-track-pants",
+   "name": "T7 Track Pants",
+   "brand": "Puma",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "wide",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "vans-slip-on",
+   "name": "Slip-On",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "champion-reverse-weave-sweatpants",
+   "name": "Reverse Weave Sweatpants",
+   "brand": "Champion",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "wide",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "under-armour-rival-fleece-hoodie",
+   "name": "Rival Fleece Hoodie",
+   "brand": "Under Armour",
+   "category": "outer",
+   "rarity": "common",
+   "baseValue": 380,
+   "income": 0.13,
+   "art": {
+    "model": "hoodie",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "fila-fila-velour-track-jacket",
+   "name": "Velour Track Jacket",
+   "brand": "FILA",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "jacket",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "band",
+    "material": "velour"
+   }
+  },
+  {
+   "slug": "adidas-vintage-track-jacket",
+   "name": "Vintage Track Jacket",
+   "brand": "Adidas",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "jacket",
+    "color": "#f4f4f1",
+    "accent": "#141417",
+    "pattern": "band",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "puma-x-mcqueen",
+   "name": "Puma x McQueen",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#17171a",
+    "accent": "#c9c2b0",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-x-alexander-mcqueen-2006",
+   "name": "Puma x Alexander McQueen 2006",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#17171a",
+    "accent": "#c9c2b0",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-teddy-santis-990v6",
+   "name": "Teddy Santis 990v6",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-dior-jordan-1",
+   "name": "Dior Jordan 1",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-eminem-jordan-4",
+   "name": "Eminem Jordan 4",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "converse-x-off-white",
+   "name": "Converse x Off-White",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "burberry-trench-coat",
+   "name": "Trench Coat",
+   "brand": "Burberry",
+   "category": "outer",
+   "rarity": "legendary",
+   "baseValue": 11250,
+   "income": 1.25,
+   "art": {
+    "model": "coat",
+    "color": "#c9a66b",
+    "accent": "#7a1f1f",
+    "pattern": "check",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "burberry-scarf",
+   "name": "Scarf",
+   "brand": "Burberry",
+   "category": "accessory",
+   "rarity": "legendary",
+   "baseValue": 9000,
+   "income": 1,
+   "art": {
+    "model": "scarf",
+    "color": "#c9a66b",
+    "accent": "#7a1f1f",
+    "pattern": "check",
+    "material": "wool"
+   }
+  },
+  {
+   "slug": "vans-authentic",
+   "name": "Authentic",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "champion-script-logo-sweatshirt",
+   "name": "Script Logo Sweatshirt",
+   "brand": "Champion",
+   "category": "top",
+   "rarity": "uncommon",
+   "baseValue": 700,
+   "income": 0.18,
+   "art": {
+    "model": "sweater",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "under-armour-launch-shorts",
+   "name": "Launch Shorts",
+   "brand": "Under Armour",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "shorts",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-terry-shorts",
+   "name": "Terry Shorts",
+   "brand": "Champion",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "shorts",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-xt-4-og",
+   "name": "XT-4 OG",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-heritage-track-jacket",
+   "name": "Heritage Track Jacket",
+   "brand": "FILA",
+   "category": "outer",
+   "rarity": "uncommon",
+   "baseValue": 880,
+   "income": 0.22,
+   "art": {
+    "model": "jacket",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "band",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "fila-settanta-track-top",
+   "name": "Settanta Track Top",
+   "brand": "FILA",
+   "category": "top",
+   "rarity": "uncommon",
+   "baseValue": 700,
+   "income": 0.18,
+   "art": {
+    "model": "longsleeve",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "band",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "asics-gel-nyc",
+   "name": "GEL-NYC",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-hovr-sonic",
+   "name": "HOVR Sonic",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-project-rock-bsr",
+   "name": "Project Rock BSR",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-spawn-5",
+   "name": "Spawn 5",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-anatomix-spawn",
+   "name": "Anatomix Spawn",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-drive-4",
+   "name": "Drive 4",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-highlight-mc",
+   "name": "Highlight MC",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-clone-magnetico",
+   "name": "Clone Magnetico",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-rush-leggings",
+   "name": "Rush Leggings",
+   "brand": "Under Armour",
+   "category": "legs",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "jeans",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "knit"
+   }
+  },
+  {
+   "slug": "under-armour-tech-2-0-tee",
+   "name": "Tech 2.0 Tee",
+   "brand": "Under Armour",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "under-armour-project-rock-6",
+   "name": "Project Rock 6",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-golf-wang-one-star",
+   "name": "Golf Wang One Star",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-tyler-the-creator-chuck-70",
+   "name": "Tyler The Creator Chuck 70",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-metallica",
+   "name": "Vans x Metallica",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-gallery-dept",
+   "name": "Vans x Gallery Dept.",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "thrasher-hoodie",
+   "name": "Hoodie",
+   "brand": "Thrasher",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "hoodie",
+    "color": "#101012",
+    "accent": "#ff6a1f",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "thrasher-tee",
+   "name": "Tee",
+   "brand": "Thrasher",
+   "category": "top",
+   "rarity": "common",
+   "baseValue": 300,
+   "income": 0.1,
+   "art": {
+    "model": "tee",
+    "color": "#101012",
+    "accent": "#ff6a1f",
+    "pattern": "solid",
+    "material": "cotton"
+   }
+  },
+  {
+   "slug": "jordan-air-jordan-1-low",
+   "name": "Air Jordan 1 Low",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "champion-reverse-weave-crewneck",
+   "name": "Reverse Weave Crewneck",
+   "brand": "Champion",
+   "category": "top",
+   "rarity": "rare",
+   "baseValue": 1600,
+   "income": 0.3,
+   "art": {
+    "model": "sweater",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "salomon-shelter-cswp",
+   "name": "Shelter CSWP",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-advanced-skin-12",
+   "name": "Advanced Skin 12",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "mizuno-wave-daichi",
+   "name": "Wave Daichi",
+   "brand": "Mizuno",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#e9ecf2",
+    "accent": "#1c4fa3",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-530",
+   "name": "530",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "common",
+   "baseValue": 350,
+   "income": 0.12,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-x-fenty-creeper",
+   "name": "Puma x FENTY Creeper",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-joe-freshgoods-9060",
+   "name": "Joe Freshgoods 9060",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-jjjjound-gel-kayano-14",
+   "name": "JJJJound Gel-Kayano 14",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "jordan-travis-scott-jordan-1",
+   "name": "Travis Scott Jordan 1",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2f2f0",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "converse-jw-anderson-run-star-hike",
+   "name": "JW Anderson Run Star Hike",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "salomon-palace-speedcross",
+   "name": "Palace Speedcross",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "puma-x-ami",
+   "name": "Puma x AMI",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-kith-990v3",
+   "name": "Kith 990v3",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-hal-studios-gel-1130",
+   "name": "HAL Studios Gel-1130",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-cdg-play-chuck-70",
+   "name": "CDG PLAY Chuck 70",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-fear-of-god-essentials-chuck-70",
+   "name": "Fear of God Essentials Chuck 70",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-x-stussy-one-star",
+   "name": "Converse x Stüssy One Star",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-x-fragment",
+   "name": "Converse x Fragment",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "converse-x-undercover",
+   "name": "Converse x Undercover",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "jordan-off-white-jordan-1-chicago",
+   "name": "Off-White Jordan 1 Chicago",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f2ee",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "vans-x-supreme-half-cab",
+   "name": "Vans x Supreme Half Cab",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-fear-of-god",
+   "name": "Vans x Fear of God",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-palm-angels",
+   "name": "Vans x Palm Angels",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-comme-des-garcons",
+   "name": "Vans x Comme des Garçons",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-opening-ceremony",
+   "name": "Vans x Opening Ceremony",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "vans-x-our-legacy",
+   "name": "Vans x Our Legacy",
+   "brand": "Vans",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1b1b1f",
+    "accent": "#f0eee8",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "fila-x-pepsi",
+   "name": "FILA x Pepsi",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1e4fc2",
+    "accent": "#e5232b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-x-staple-disruptor",
+   "name": "FILA x Staple Disruptor",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-cdg-xt-6",
+   "name": "CDG XT-6",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "y-3-qasa",
+   "name": "Qasa",
+   "brand": "Y-3",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#26354f",
+    "accent": "#c4502f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "y-3-track-jacket",
+   "name": "Track Jacket",
+   "brand": "Y-3",
+   "category": "outer",
+   "rarity": "legendary",
+   "baseValue": 11250,
+   "income": 1.25,
+   "art": {
+    "model": "jacket",
+    "color": "#1d1d22",
+    "accent": "#f4f4f0",
+    "pattern": "band",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "nike-air-max-90",
+   "name": "Air Max 90",
+   "brand": "Nike",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#f6f6f3",
+    "accent": "#191919",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "stone-island-badge-hoodie",
+   "name": "Badge Hoodie",
+   "brand": "Stone Island",
+   "category": "outer",
+   "rarity": "legendary",
+   "baseValue": 11250,
+   "income": 1.25,
+   "art": {
+    "model": "hoodie",
+    "color": "#3d4333",
+    "accent": "#d0a31c",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "puma-x-maison-kitsun",
+   "name": "Puma x Maison Kitsuné",
+   "brand": "Puma",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#e8e6df",
+    "accent": "#14141a",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-1906u",
+   "name": "1906U",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-kiko-kostadinov-ub1-s",
+   "name": "Kiko Kostadinov UB1-S",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-vivienne-westwood-gel-kayano-26",
+   "name": "Vivienne Westwood Gel-Kayano 26",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-a-p-c-gel-sonoma",
+   "name": "A.P.C. Gel-Sonoma",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-x-ronnie-fieg",
+   "name": "Tiger GEL-Lyte III x Ronnie Fieg",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-kithstrike",
+   "name": "Tiger GEL-Lyte III Kithstrike",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-coca-cola",
+   "name": "Tiger GEL-Lyte III Coca-Cola",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#d81f26",
+    "accent": "#f6f6f6",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-nice-kicks",
+   "name": "Tiger GEL-Lyte III Nice Kicks",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-super-green",
+   "name": "Tiger GEL-Lyte III Super Green",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#1f8a4c",
+    "accent": "#f4f4f4",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-x-concepts",
+   "name": "Tiger GEL-Lyte III x Concepts",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-v-x-ronnie-fieg",
+   "name": "Tiger GEL-Lyte V x Ronnie Fieg",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-x-patta",
+   "name": "Tiger GEL-Lyte III x Patta",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-x-beams",
+   "name": "Champion x Beams",
+   "brand": "Champion",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-x-n-hoolywood",
+   "name": "Champion x N.Hoolywood",
+   "brand": "Champion",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-japan-reverse-weave",
+   "name": "Japan Reverse Weave",
+   "brand": "Champion",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-x-fendi",
+   "name": "FILA x Fendi",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-x-haider-ackermann",
+   "name": "FILA x Haider Ackermann",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-x-msgm",
+   "name": "FILA x MSGM",
+   "brand": "FILA",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "sneakers",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-mm6-acs-pro",
+   "name": "MM6 ACS Pro",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-the-broken-arm-xt-quest",
+   "name": "The Broken Arm XT-Quest",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-11-by-boris-bidjan-saberi-bamba",
+   "name": "11 by Boris Bidjan Saberi Bamba",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-s-lab-genesis",
+   "name": "S/Lab Genesis",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "chunky",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "salomon-xa-alpine-2",
+   "name": "XA Alpine 2",
+   "brand": "Salomon",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "boots",
+    "color": "#2b2d31",
+    "accent": "#ff5a1f",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-10-sour-patch",
+   "name": "Curry 10 Sour Patch",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "mythic",
+   "baseValue": 20700,
+   "income": 2.3,
+   "art": {
+    "model": "chunky",
+    "color": "#ffd400",
+    "accent": "#7ed321",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-11",
+   "name": "Curry 11",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "under-armour-curry-4-flotro",
+   "name": "Curry 4 Flotro",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "converse-converse-addict",
+   "name": "Addict",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-x-mita",
+   "name": "Tiger GEL-Lyte III x mita",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "asics-tiger-gel-lyte-iii-25th-anniversary",
+   "name": "Tiger GEL-Lyte III 25th Anniversary",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "archive",
+   "baseValue": 41400,
+   "income": 4.6,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "champion-made-in-usa-hoodie",
+   "name": "Made in USA Hoodie",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "archive",
+   "baseValue": 45000,
+   "income": 5,
+   "art": {
+    "model": "hoodie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "champion-big-c-hoodie",
+   "name": "Big C Hoodie",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "archive",
+   "baseValue": 45000,
+   "income": 5,
+   "art": {
+    "model": "hoodie",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "fleece"
+   }
+  },
+  {
+   "slug": "champion-rochester-varsity-jacket",
+   "name": "Rochester Varsity Jacket",
+   "brand": "Champion",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "jacket",
+    "color": "#8f949d",
+    "accent": "#d9dce2",
+    "pattern": "solid",
+    "material": "wool"
+   }
+  },
+  {
+   "slug": "converse-run-star-motion",
+   "name": "Run Star Motion",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "jordan-5-grape",
+   "name": "Air Jordan 5 Grape",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f4f4f4",
+    "accent": "#5b2d8e",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-6-infrared",
+   "name": "Air Jordan 6 Infrared",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#17171b",
+    "accent": "#ff3b2f",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "asics-gel-kayano-5-og",
+   "name": "GEL-Kayano 5 OG",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-650r",
+   "name": "650R",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "new-balance-mt580",
+   "name": "MT580",
+   "brand": "New Balance",
+   "category": "shoes",
+   "rarity": "rare",
+   "baseValue": 1840,
+   "income": 0.35,
+   "art": {
+    "model": "sneakers",
+    "color": "#a7a9ad",
+    "accent": "#1a1a1d",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "jordan-11-concord",
+   "name": "Air Jordan 11 Concord",
+   "brand": "Jordan",
+   "category": "shoes",
+   "rarity": "legendary",
+   "baseValue": 10350,
+   "income": 1.15,
+   "art": {
+    "model": "sneakers",
+    "color": "#f7f7f7",
+    "accent": "#1b2a6b",
+    "pattern": "solid",
+    "material": "leather"
+   }
+  },
+  {
+   "slug": "asics-gel-lyte-v",
+   "name": "GEL-Lyte V",
+   "brand": "ASICS",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "sneakers",
+    "color": "#dfe3ea",
+    "accent": "#1f3c88",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  },
+  {
+   "slug": "fila-fila-white-line-jacket",
+   "name": "White Line Jacket",
+   "brand": "FILA",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "jacket",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "nylon"
+   }
+  },
+  {
+   "slug": "fila-fila-90s-ski-jacket",
+   "name": "90s ski jacket",
+   "brand": "FILA",
+   "category": "outer",
+   "rarity": "rare",
+   "baseValue": 2000,
+   "income": 0.38,
+   "art": {
+    "model": "puffer",
+    "color": "#f1efe8",
+    "accent": "#16306b",
+    "pattern": "solid",
+    "material": "down"
+   }
+  },
+  {
+   "slug": "converse-chuck-taylor-lugged",
+   "name": "Chuck Taylor Lugged",
+   "brand": "Converse",
+   "category": "shoes",
+   "rarity": "uncommon",
+   "baseValue": 800,
+   "income": 0.21,
+   "art": {
+    "model": "sneakers",
+    "color": "#f2efe6",
+    "accent": "#141417",
+    "pattern": "solid",
+    "material": "canvas"
+   }
+  },
+  {
+   "slug": "under-armour-curry-flow-9",
+   "name": "Curry Flow 9",
+   "brand": "Under Armour",
+   "category": "shoes",
+   "rarity": "epic",
+   "baseValue": 4600,
+   "income": 0.63,
+   "art": {
+    "model": "chunky",
+    "color": "#15161a",
+    "accent": "#c8102e",
+    "pattern": "solid",
+    "material": "mesh"
+   }
+  }
+ ]
+}

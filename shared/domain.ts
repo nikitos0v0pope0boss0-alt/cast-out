@@ -35,7 +35,9 @@ export const ART_MODELS: Record<Category, readonly string[]> = {
 export const PATTERNS = ['solid', 'stripes', 'check', 'camo', 'fade', 'band', 'denim', 'metal'] as const;
 export type Pattern = (typeof PATTERNS)[number];
 
-export interface ItemArt { model: string; color: string; accent: string; pattern: Pattern }
+export const MATERIALS = ['leather', 'suede', 'canvas', 'mesh', 'knit', 'cotton', 'fleece', 'denim', 'nylon', 'down', 'wool', 'velour', 'metal'] as const;
+export type Material = (typeof MATERIALS)[number];
+export interface ItemArt { model: string; color: string; accent: string; pattern: Pattern; material?: Material }
 
 export interface ItemDef {
   id: number; slug: string; name: string; brand: string; category: Category; rarity: Rarity;
