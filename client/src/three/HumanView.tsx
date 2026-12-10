@@ -1,13 +1,19 @@
 import { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import type { Category, ItemArt } from '../../../shared/domain.ts';
+import { GARMENTS, buildGarment, findBody } from './garments.ts';
+
+export type Worn = Partial<Record<Category, ItemArt>>;
 
 export type Gender = 'male' | 'female';
 
 /** Риг-персонаж Quaternius (CC0): скелет и текстуры из .glb, без процедурной геометрии. */
-export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 'body' | 'head' }) {
+export function HumanView({ gender, focus = 'body', worn = {} }: { gender: Gender; focus?: 'body' | 'head'; worn?: Worn }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const [failed, setFailed] = useState(false);
+  const [ready, setReady] = useState<{ holder: THREE.Object3D; body: THREE.SkinnedMesh } | null>(null);
+  const wornKey = JSON.stringify(['top', 'outer', 'legs', 'shoes'].map((c) => worn[c as Category] ?? null));
   const focusRef = useRef(focus);
   focusRef.current = focus;
 
@@ -70,6 +76,8 @@ export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 
       restBones = { spine: bones['spine_02'], neck: bones['neck_01'] };
       model = holder;
       scene.add(holder);
+      const body = findBody(holder);
+      if (body) setReady({ holder, body });
     }, undefined, () => setFailed(true));
 
     const loop = () => {
@@ -97,6 +105,25 @@ export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 
       renderer.dispose();
     };
   }, [gender]);
+
+  // Одежда: пересобираем при смене вещей. Старые меши освобождаем.
+  useEffect(() => {
+    if (!ready) return;
+    const group = new THREE.Group();
+    ready.holder.add(group);
+    for (const cat of ['shoes', 'legs', 'top', 'outer'] as const) {
+      const art = worn[cat];
+      if (!art) continue;
+      const spec = GARMENTS[cat](art.color, art.model);
+      const mesh = buildGarment(ready.body, spec);
+      if (mesh) group.add(mesh);
+    }
+    return () => {
+      ready.holder.remove(group);
+      group.traverse((o) => { if ((o as THREE.Mesh).geometry) (o as THREE.Mesh).geometry.dispose(); });
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, wornKey]);
 
   if (failed) return <div className="stage-fallback">3D не загрузилось</div>;
   return <canvas ref={canvas} className="human-canvas" />;
