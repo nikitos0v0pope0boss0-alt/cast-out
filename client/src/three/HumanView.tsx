@@ -35,6 +35,7 @@ export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 
     scene.add(rim);
 
     let model: THREE.Object3D | null = null;
+    let restBones: { spine?: THREE.Object3D; neck?: THREE.Object3D } = {};
     let yaw = -0.35;
     let frame = 0;
     const target = new THREE.Vector3();
@@ -60,6 +61,13 @@ export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 
       const center = box.getCenter(new THREE.Vector3());
       holder.position.sub(new THREE.Vector3(center.x, box.min.y, center.z));
       holder.userData.height = size.y;
+      // Поза покоя: руки опущены вдоль тела, лёгкое дыхание. Полные анимации подключим отдельно.
+      const bones: Record<string, THREE.Object3D> = {};
+      holder.traverse((o) => { if (o.name) bones[o.name] = o; });
+      const rest = (name: string, z: number) => { const b = bones[name]; if (b) b.rotation.z += z; };
+      rest('upperarm_l', -1.25);
+      rest('upperarm_r', 1.25);
+      restBones = { spine: bones['spine_02'], neck: bones['neck_01'] };
       model = holder;
       scene.add(holder);
     }, undefined, () => setFailed(true));
@@ -67,6 +75,9 @@ export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 
     const loop = () => {
       frame = requestAnimationFrame(loop);
       yaw += 0.004;
+      const t = performance.now() / 1000;
+      if (restBones.spine) restBones.spine.rotation.x += (Math.sin(t * 1.6) * 0.012 - (restBones.spine.userData.breath ?? 0));
+      if (restBones.spine) restBones.spine.userData.breath = Math.sin(t * 1.6) * 0.012;
       if (model) {
         const h = (model.userData.height as number) || 1.8;
         const head = focusRef.current === 'head';
