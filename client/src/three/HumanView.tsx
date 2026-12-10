@@ -1,0 +1,92 @@
+import { useEffect, useRef, useState } from 'react';
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+
+export type Gender = 'male' | 'female';
+
+/** Риг-персонаж Quaternius (CC0): скелет и текстуры из .glb, без процедурной геометрии. */
+export function HumanView({ gender, focus = 'body' }: { gender: Gender; focus?: 'body' | 'head' }) {
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const [failed, setFailed] = useState(false);
+  const focusRef = useRef(focus);
+  focusRef.current = focus;
+
+  useEffect(() => {
+    const el = canvas.current!;
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas: el, antialias: true, alpha: true });
+    } catch {
+      setFailed(true);
+      return;
+    }
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x202028, 1.6));
+    const key = new THREE.DirectionalLight(0xffffff, 2.2);
+    key.position.set(2, 3, 3);
+    scene.add(key);
+    const rim = new THREE.DirectionalLight(0xd8ff3e, 0.8);
+    rim.position.set(-3, 2, -2);
+    scene.add(rim);
+
+    let model: THREE.Object3D | null = null;
+    let yaw = -0.35;
+    let frame = 0;
+    const target = new THREE.Vector3();
+
+    const resize = () => {
+      const w = Math.max(1, el.clientWidth), h = Math.max(1, el.clientHeight);
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    };
+    const ro = new ResizeObserver(resize);
+    ro.observe(el);
+    resize();
+
+    new GLTFLoader().load(`/models/${gender}.glb`, (gltf) => {
+      // Файлы из FBX приходят с осью Z вверх: поворачиваем в систему three.js (Y вверх).
+      const holder = new THREE.Group();
+      holder.rotation.x = -Math.PI / 2;
+      holder.add(gltf.scene);
+      holder.updateMatrixWorld(true);
+      const box = new THREE.Box3().setFromObject(holder);
+      const size = box.getSize(new THREE.Vector3());
+      const center = box.getCenter(new THREE.Vector3());
+      holder.position.sub(new THREE.Vector3(center.x, box.min.y, center.z));
+      holder.userData.height = size.y;
+      model = holder;
+      scene.add(holder);
+    }, undefined, () => setFailed(true));
+
+    const loop = () => {
+      frame = requestAnimationFrame(loop);
+      yaw += 0.004;
+      if (model) {
+        const h = (model.userData.height as number) || 1.8;
+        const head = focusRef.current === 'head';
+        const dist = head ? h * 0.9 : h * 2.1;
+        target.set(0, head ? h * 0.85 : h * 0.5, 0);
+        camera.position.set(Math.sin(yaw) * dist, target.y, Math.cos(yaw) * dist);
+        camera.lookAt(target);
+        model.rotation.y = 0;
+      }
+      renderer.render(scene, camera);
+    };
+    loop();
+
+    return () => {
+      cancelAnimationFrame(frame);
+      ro.disconnect();
+      renderer.dispose();
+    };
+  }, [gender]);
+
+  if (failed) return <div className="stage-fallback">3D не загрузилось</div>;
+  return <canvas ref={canvas} className="human-canvas" />;
+}
