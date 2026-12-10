@@ -13,7 +13,8 @@
     "typecheck": "tsc -p tsconfig.json",
     "test": "node scripts/test.mjs",
     "webhook": "tsx scripts/set-webhook.ts",
-    "catalog": "node scripts/gen-catalog.mjs"
+    "catalog": "node scripts/gen-catalog.mjs",
+    "catalog:sync": "tsx scripts/sync-catalog.ts"
   },
   "dependencies": {
     "pg": "^8.13.0",
