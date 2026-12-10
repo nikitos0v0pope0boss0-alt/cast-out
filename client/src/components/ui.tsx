@@ -35,7 +35,7 @@ export function ItemCard({ item, count, selected, equipped, bound, note, onClick
 }) {
   const r = useRarity(item.rarity);
   return (
-    <button type="button" className={`card r-${item.rarity}${selected ? ' selected' : ''}`} style={rarityVar(r.color)} onClick={onClick} data-item={item.slug}>
+    <button type="button" className={`card r-${item.rarity}${selected ? ' selected' : ''}`} style={rarityVar(r.color)} onClick={onClick} data-item={item.slug} data-rarity={item.rarity}>
       <span className="card-art"><ItemImage item={item} /></span>
       {count !== undefined && count > 1 && <span className="card-count">×{count}</span>}
       {equipped && <span className="card-flag"><Icon name="check" size={12} /></span>}

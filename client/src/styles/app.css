@@ -295,3 +295,24 @@ input[type=range] { width: 100%; accent-color: var(--acid); height: 28px; }
 .toast.error { background: var(--danger); color: #fff; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+/* ---- Оформление 2.0: фон, свечение редкостей, активные вкладки, нажатие ---- */
+body {
+  background:
+    radial-gradient(120% 60% at 50% -10%, color-mix(in srgb, var(--acid) 9%, transparent), transparent 60%),
+    radial-gradient(90% 50% at 100% 110%, #2a1a4a55, transparent 60%),
+    var(--bg);
+}
+.topbar { background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.tabbar button[aria-current="page"], .tabbar button.active { color: var(--acid); }
+.tabbar button[aria-current="page"] svg, .tabbar button.active svg { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--acid) 60%, transparent)); }
+.card { transition: transform .18s ease, box-shadow .25s ease, border-color .25s ease; }
+.card:active { transform: scale(.97); }
+.card:hover { border-color: color-mix(in srgb, var(--r) 70%, var(--line)); }
+.card:is([data-rarity="legendary"], [data-rarity="mythic"], [data-rarity="archive"]) {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--r) 30%, transparent), 0 8px 24px -10px color-mix(in srgb, var(--r) 70%, transparent);
+}
+.card-art { position: relative; overflow: hidden; }
+.card-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, #ffffff10 50%, transparent 60%); transform: translateX(-100%); transition: transform .6s ease; pointer-events: none; }
+.card:hover .card-art::after { transform: translateX(100%); }
+.balance { box-shadow: 0 0 18px -4px color-mix(in srgb, var(--acid) 55%, transparent); }
