@@ -72,6 +72,26 @@ function shell(rings: Ring[], from: number, to: number, grow: number | ((y: numb
 
 const HEAD_Y = 1.67;
 
+/** Стиль чиби: голова и всё, что на ней (волосы, лицо, головные уборы), крупнее относительно тела. */
+export const CHIBI_HEAD = 1.5;
+const NECK: V3 = [0, 1.5, 0];
+function scaleMesh(m: Mesh, k: number, c: V3): Mesh {
+  const pos = m.pos.map((v, i) => c[i % 3] + (v - c[i % 3]) * k);
+  return { pos, idx: m.idx };
+}
+/** Пропорции чиби: тело ниже по высоте, голова сидит на короткой шее. */
+export const CHIBI_BODY = 0.72;
+const NECK_NEW = 1.5 * CHIBI_BODY;
+const mapMesh = (m: Mesh, f: (x: number, y: number, z: number) => [number, number, number]): Mesh => {
+  const pos: number[] = [];
+  for (let i = 0; i < m.pos.length; i += 3) pos.push(...f(m.pos[i]!, m.pos[i + 1]!, m.pos[i + 2]!));
+  return { pos, idx: m.idx };
+};
+const headMap = (x: number, y: number, z: number): [number, number, number] => [x * CHIBI_HEAD, NECK_NEW + (y - 1.5) * CHIBI_HEAD, z * CHIBI_HEAD];
+const bodyMap = (x: number, y: number, z: number): [number, number, number] => [x, y * CHIBI_BODY, z];
+const headParts = (ps: Part[]): Part[] => ps.map((p) => ({ ...p, mesh: mapMesh(p.mesh, headMap) }));
+const bodyParts = (ps: Part[]): Part[] => ps.map((p) => ({ ...p, mesh: mapMesh(p.mesh, bodyMap) }));
+
 function head(c: Character): Part[] {
   const jaw = [[1, 1], [0.82, 0.96], [1.14, 1.04], [1.1, 1]][c.face]!;
   const skin = c.skin;
@@ -313,11 +333,14 @@ const ORDER: Category[] = ['underwear', 'legs', 'shoes', 'top', 'belt', 'outer',
 
 export function buildCharacter(c: Character, worn: Worn): { parts: Part[]; scale: V3 } {
   const b = makeBody(c);
-  const parts = [...skinBody(c, b), ...basics(c, b), ...head(c), ...hair(c, !!worn.head)];
-  if (!worn.shoes && worn.underwear?.model !== 'socks' && worn.underwear?.model !== 'highsocks') parts.push(...bareFeet(c, b));
+  const parts = [...bodyParts([...skinBody(c, b), ...basics(c, b)]), ...headParts([...head(c), ...hair(c, !!worn.head)])];
+  if (!worn.shoes && worn.underwear?.model !== 'socks' && worn.underwear?.model !== 'highsocks') parts.push(...bodyParts(bareFeet(c, b)));
   for (const cat of ORDER) {
     const art = worn[cat];
-    if (art) parts.push(...garment(cat, art, c, b, worn));
+    if (art) {
+      const g = garment(cat, art, c, b, worn);
+      parts.push(...(cat === 'head' || cat === 'face' ? headParts(g) : bodyParts(g)));
+    }
   }
   const h = c.height / 176;
   const w = 1 + (h - 1) * 0.45;
