@@ -15,7 +15,7 @@ export function CharacterView({ character, worn, focus = 'body' }: { character: 
     const el = canvas.current!;
     try { stage.current = new Stage(el); } catch (e) { console.error(e); setFailed(true); return; }
     let frame = 0;
-    const camera = { y: 0.75, h: 1.75, w: 0.7 };
+    const camera = { y: 0.93, h: 2.12, w: 0.9 };
     const resize = new ResizeObserver(() => {
       const dpr = Math.min(2, window.devicePixelRatio || 1);
       el.width = Math.max(1, Math.round(el.clientWidth * dpr)); el.height = Math.max(1, Math.round(el.clientHeight * dpr));
@@ -25,7 +25,7 @@ export function CharacterView({ character, worn, focus = 'body' }: { character: 
     const loop = (t: number) => {
       const m = motion.current, v = view.current;
       if (!m.dragging) { m.yaw += m.speed; m.speed *= 0.93; }
-      const target = v.focus === 'head' ? { y: 1.3 * v.height, h: 0.62, w: 0.42 } : { y: 0.75 * v.height, h: 1.75, w: 0.7 };
+      const target = v.focus === 'head' ? { y: 1.63 * v.height, h: 0.66, w: 0.5 } : { y: 0.935 * v.height, h: 2.08, w: 0.82 };
       let moving = false;
       for (const k of ['y', 'h', 'w'] as const) { const d = target[k] - camera[k]; if (Math.abs(d) > 0.001) { camera[k] += d * 0.13; moving = true; } }
       const idle = !m.dragging && t - m.touched > 2500;

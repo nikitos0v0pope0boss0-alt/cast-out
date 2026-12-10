@@ -72,26 +72,6 @@ function shell(rings: Ring[], from: number, to: number, grow: number | ((y: numb
 
 const HEAD_Y = 1.67;
 
-/** Стиль чиби: голова и всё, что на ней (волосы, лицо, головные уборы), крупнее относительно тела. */
-export const CHIBI_HEAD = 1.5;
-const NECK: V3 = [0, 1.5, 0];
-function scaleMesh(m: Mesh, k: number, c: V3): Mesh {
-  const pos = m.pos.map((v, i) => c[i % 3] + (v - c[i % 3]) * k);
-  return { pos, idx: m.idx };
-}
-/** Пропорции чиби: тело ниже по высоте, голова сидит на короткой шее. */
-export const CHIBI_BODY = 0.72;
-const NECK_NEW = 1.5 * CHIBI_BODY;
-const mapMesh = (m: Mesh, f: (x: number, y: number, z: number) => [number, number, number]): Mesh => {
-  const pos: number[] = [];
-  for (let i = 0; i < m.pos.length; i += 3) pos.push(...f(m.pos[i]!, m.pos[i + 1]!, m.pos[i + 2]!));
-  return { pos, idx: m.idx };
-};
-const headMap = (x: number, y: number, z: number): [number, number, number] => [x * CHIBI_HEAD, NECK_NEW + (y - 1.5) * CHIBI_HEAD, z * CHIBI_HEAD];
-const bodyMap = (x: number, y: number, z: number): [number, number, number] => [x, y * CHIBI_BODY, z];
-const headParts = (ps: Part[]): Part[] => ps.map((p) => ({ ...p, mesh: mapMesh(p.mesh, headMap) }));
-const bodyParts = (ps: Part[]): Part[] => ps.map((p) => ({ ...p, mesh: mapMesh(p.mesh, bodyMap) }));
-
 function head(c: Character): Part[] {
   const jaw = [[1, 1], [0.82, 0.96], [1.14, 1.04], [1.1, 1]][c.face]!;
   const skin = c.skin;
@@ -106,11 +86,15 @@ function head(c: Character): Part[] {
     part(loft(rings), skin),
     part(loft(shell([{ y: 1.46, rx: 0.047, rz: 0.047 }, { y: 1.59, rx: 0.045, rz: 0.045 }], 1.46, 1.59, 0, 2)), skin),
     part(blob([0, 1.636, 0.105], [0.012, 0.022, 0.014]), skin),
-    part(blob([0, 1.598, c.face === 2 ? 0.096 : 0.0975], [c.face === 0 ? 0.023 : 0.027, c.face === 2 ? 0.0075 : 0.005, 0.006]), '#8e4a48'),
+    part(blob([0, 1.602, c.face === 2 ? 0.096 : 0.0975], [c.face === 0 ? 0.021 : 0.024, 0.0062, 0.006]), '#a0605a'),
+    part(blob([0, 1.593, c.face === 2 ? 0.096 : 0.0975], [c.face === 0 ? 0.02 : 0.023, 0.0055, 0.006]), '#8a4d4a'),
   ];
   for (const s of [-1, 1]) {
     out.push(part(blob([s * 0.037, 1.666, 0.099], [eye[0]!, eye[1]!, 0.007]), '#f4f1ec'));
-    out.push(part(blob([s * 0.037, 1.666, 0.105], [0.0058, Math.min(eye[1]!, 0.0062), 0.004]), '#1b1512'));
+    out.push(part(blob([s * 0.037, 1.666, 0.104], [0.0098, Math.min(eye[1]!, 0.0098), 0.004]), '#5a3d28'));
+    out.push(part(blob([s * 0.037, 1.666, 0.107], [0.0056, Math.min(eye[1]!, 0.0062), 0.004]), '#140f0c'));
+    out.push(part(blob([s * 0.037 + 0.003, 1.671, 0.11], [0.0024, 0.0026, 0.002]), '#ffffff'));
+    out.push(part(tube([[s * 0.037 - 0.015, 1.676, 0.1], [s * 0.037, 1.68 + eye[1]! * 0.4, 0.102], [s * 0.037 + 0.015, 1.676, 0.1]], 0.0026), '#15100d'));
     out.push(part(tube([[s * 0.018, 1.689 - brow, 0.108], [s * 0.038, 1.694, 0.106], [s * 0.057, 1.689 + brow, 0.096]], 0.0032), c.hairColor === '#e9e4da' ? '#a8a29a' : c.hairColor));
     out.push(part(blob([s * 0.103, 1.652, -0.002], [0.012, 0.026, 0.017]), skin));
   }
@@ -333,14 +317,11 @@ const ORDER: Category[] = ['underwear', 'legs', 'shoes', 'top', 'belt', 'outer',
 
 export function buildCharacter(c: Character, worn: Worn): { parts: Part[]; scale: V3 } {
   const b = makeBody(c);
-  const parts = [...bodyParts([...skinBody(c, b), ...basics(c, b)]), ...headParts([...head(c), ...hair(c, !!worn.head)])];
-  if (!worn.shoes && worn.underwear?.model !== 'socks' && worn.underwear?.model !== 'highsocks') parts.push(...bodyParts(bareFeet(c, b)));
+  const parts = [...skinBody(c, b), ...basics(c, b), ...head(c), ...hair(c, !!worn.head)];
+  if (!worn.shoes && worn.underwear?.model !== 'socks' && worn.underwear?.model !== 'highsocks') parts.push(...bareFeet(c, b));
   for (const cat of ORDER) {
     const art = worn[cat];
-    if (art) {
-      const g = garment(cat, art, c, b, worn);
-      parts.push(...(cat === 'head' || cat === 'face' ? headParts(g) : bodyParts(g)));
-    }
+    if (art) parts.push(...garment(cat, art, c, b, worn));
   }
   const h = c.height / 176;
   const w = 1 + (h - 1) * 0.45;
