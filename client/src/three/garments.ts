@@ -4,10 +4,12 @@
  */
 import * as THREE from 'three';
 
-export interface GarmentSpec { bones: string[]; offset: number; color: string; roughness?: number }
+export interface GarmentSpec { bones: string[]; offset: number; color: string; roughness?: number; /** только поверхность, смотрящая вверх (для шапок) */ minNormalY?: number }
 
 /** Области тела для каждой категории одежды. Толщина offset — в метрах (фигура ≈ 1.8). */
-export const GARMENTS: Record<'top' | 'outer' | 'legs' | 'shoes', (color: string, model: string) => GarmentSpec> = {
+export const GARMENTS: Record<'top' | 'outer' | 'legs' | 'shoes' | 'head' | 'accessory', (color: string, model: string) => GarmentSpec> = {
+  head: (color, model) => ({ bones: ['Head'], offset: 0.018, color, minNormalY: model === 'cap' ? 0.35 : 0.1 }),
+  accessory: (color) => ({ bones: ['neck_01', 'spine_03'], offset: 0.022, color }),
   top: (color, model) => ({
     bones: ['spine_01', 'spine_02', 'spine_03', 'clavicle_l', 'clavicle_r', 'upperarm_l', 'upperarm_r'],
     offset: model === 'tank' ? 0.008 : model === 'sweater' ? 0.02 : 0.012, color,
@@ -50,6 +52,8 @@ export function buildGarment(body: THREE.SkinnedMesh, spec: GarmentSpec): THREE.
   };
   const ok = new Uint8Array(pos.count);
   for (let v = 0; v < pos.count; v++) ok[v] = wanted.has(dominant(v)) ? 1 : 0;
+  const minY = spec.minNormalY;
+  if (minY !== undefined) for (let v = 0; v < pos.count; v++) if (nrm.getY(v) < minY) ok[v] = 0;
 
   const index = geo.index ? Array.from(geo.index.array) : Array.from({ length: pos.count }, (_, i) => i);
   const P: number[] = [], N: number[] = [], SI: number[] = [], SW: number[] = [];

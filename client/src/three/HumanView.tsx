@@ -13,7 +13,7 @@ export function HumanView({ gender, focus = 'body', worn = {} }: { gender: Gende
   const canvas = useRef<HTMLCanvasElement>(null);
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState<{ holder: THREE.Object3D; body: THREE.SkinnedMesh } | null>(null);
-  const wornKey = JSON.stringify(['top', 'outer', 'legs', 'shoes'].map((c) => worn[c as Category] ?? null));
+  const wornKey = JSON.stringify(['top', 'outer', 'legs', 'shoes', 'head', 'accessory'].map((c) => worn[c as Category] ?? null));
   const focusRef = useRef(focus);
   focusRef.current = focus;
 
@@ -111,7 +111,7 @@ export function HumanView({ gender, focus = 'body', worn = {} }: { gender: Gende
     if (!ready) return;
     const group = new THREE.Group();
     ready.holder.add(group);
-    for (const cat of ['shoes', 'legs', 'top', 'outer'] as const) {
+    for (const cat of ['shoes', 'legs', 'top', 'outer'] as const) { // head и accessory пока не выводим: голова отдельный меш, шарф садится на грудь
       const art = worn[cat];
       if (!art) continue;
       const spec = GARMENTS[cat](art.color, art.model);
