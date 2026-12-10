@@ -8,12 +8,13 @@ import { Account } from './screens/Account.tsx';
 import { Cases } from './screens/Cases.tsx';
 import { Collection } from './screens/Collection.tsx';
 import { Home } from './screens/Home.tsx';
+import { Games } from './screens/Games.tsx';
 import { Outfits } from './screens/Outfits.tsx';
 import { Upgrader } from './screens/Upgrader.tsx';
 import { StoreProvider, useLiveBalance, useStore, type Tab } from './store.tsx';
 
-const TABS: [Tab, string][] = [['home', 'Главная'], ['cases', 'Кейсы'], ['collection', 'Коллекция'], ['outfits', 'Аутфиты'], ['upgrader', 'Апгрейдер'], ['account', 'Аккаунт']];
-const SCREENS = { home: Home, cases: Cases, collection: Collection, outfits: Outfits, upgrader: Upgrader, account: Account };
+const TABS: [Tab, string][] = [['home', 'Главная'], ['cases', 'Кейсы'], ['collection', 'Коллекция'], ['outfits', 'Аутфиты'], ['upgrader', 'Апгрейдер'], ['games', 'Игры'], ['account', 'Аккаунт']];
+const SCREENS = { home: Home, cases: Cases, collection: Collection, outfits: Outfits, upgrader: Upgrader, games: Games, account: Account };
 
 function TopBar() {
   const { state, go } = useStore();

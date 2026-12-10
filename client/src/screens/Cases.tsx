@@ -8,7 +8,7 @@ import { useLiveBalance, useStore } from '../store.tsx';
 const WIN_INDEX = 42;
 
 /** Анимация только показывает результат, который сервер уже принял и записал. */
-function Opening({ box, result, onClose, onAgain }: { box: CaseDef; result: OpenResult; onClose: () => void; onAgain: (() => void) | null }) {
+function Opening({ box, result, onClose, onAgain, onAgainLabel }: { box: CaseDef; result: OpenResult; onClose: () => void; onAgain: (() => void) | null; onAgainLabel: string }) {
   const { items, catalog, act, busy, toast } = useStore();
   const won = items.get(result.itemId)!;
   const rarity = catalog.rarities[won.rarity];
@@ -53,7 +53,7 @@ function Opening({ box, result, onClose, onAgain }: { box: CaseDef; result: Open
         <p>+{rate(won.income)} LAVE/сек · {lave(won.baseValue)} LAVE{result.isNew ? ' · Новинка в коллекции' : ' · Дубликат'}</p>
         <div className="actions column">
           <button type="button" className="btn primary" disabled={busy} onClick={async () => { if (await act('POST', '/api/equip', { category: won.category, userItemId: result.userItemId })) { toast('Надето'); onClose(); } }}>Надеть сейчас</button>
-          {onAgain && <button type="button" className="btn" disabled={busy} onClick={onAgain}>Открыть ещё · {lave(box.price)}</button>}
+          {onAgain && <button type="button" className="btn" disabled={busy} onClick={onAgain}>{onAgainLabel}</button>}
           <button type="button" className="btn ghost" onClick={onClose}>В коллекцию</button>
         </div>
       </div>}
@@ -68,6 +68,8 @@ export function Cases() {
   const [detail, setDetail] = useState<number | null>(null);
   const [opening, setOpening] = useState<{ box: CaseDef; result: OpenResult; state: PlayerState; key: string } | null>(null);
   const [loading, setLoading] = useState(false);
+  const [bulkCount, setBulkCount] = useState(2);
+  const [bulkResults, setBulkResults] = useState<{ box: CaseDef; results: OpenResult[] } | null>(null);
   const box = catalog.cases.find((c) => c.id === selected);
   useEffect(() => { void reloadCatalog(); }, []);
 
@@ -86,7 +88,20 @@ export function Cases() {
   };
 
   const overlay = opening && <Opening key={opening.key} box={opening.box} result={opening.result} onClose={() => setOpening(null)}
-    onAgain={balance >= opening.box.price ? () => open(opening.box, false) : null} />;
+    onAgain={opening.result.free ? (state.profile.freeCases > 0 ? () => open(opening.box, true) : null) : (balance >= opening.box.price ? () => open(opening.box, false) : null)}
+    onAgainLabel={opening.result.free ? 'Открыть ещё бесплатно' : `Открыть ещё · ${lave(opening.box.price)} LAVE`} />;
+
+  const openBulk = async (c: CaseDef, count: number) => {
+    if (loading || balance < c.price * count) return;
+    setLoading(true); setOpening(null); setBulkResults(null);
+    try {
+      const requestIds = Array.from({ length: count }, () => requestId());
+      const r = await retrying(() => request<{ result: OpenResult[]; state: PlayerState }>('POST', `/api/cases/${c.id}/open-bulk`, { count, requestIds, expectedPrice: c.price }));
+      apply(r.state); setBulkResults({ box: c, results: r.result }); haptic('success');
+    } catch (e) { toast((e as Error).message, 'error'); await refresh(); }
+    finally { setLoading(false); }
+  };
+
 
   if (!box) return (
     <div className="page">
@@ -122,8 +137,10 @@ export function Cases() {
         <button type="button" className="btn primary wide" data-test="open-case" disabled={loading || !drops.length || (!free && balance < box.price)} onClick={() => open(box, free)}>
           {loading ? 'Открываем…' : free ? <><Icon name="gift" size={18} /> Открыть бесплатно</> : balance < box.price ? `Не хватает ${lave(box.price - balance + 999)} LAVE` : `Открыть · ${lave(box.price)} LAVE`}
         </button>
+        {!free && <div className="bulk-open"><span>Открыть сразу</span><select aria-label="Количество кейсов" value={bulkCount} onChange={(e) => setBulkCount(Number(e.target.value))}>{[2,3,4,5,6].map(n=><option key={n} value={n}>{n} шт.</option>)}</select><button type="button" className="btn" disabled={loading || balance < box.price * bulkCount} onClick={() => void openBulk(box, bulkCount)}>{loading ? '…' : `Открыть · ${lave(box.price * bulkCount)} LAVE`}</button></div>}
       </footer>
       {detail !== null && <ItemSheet itemId={detail} onClose={() => setDetail(null)} />}
+      {bulkResults && <div className="sheet-backdrop" role="dialog" aria-modal="true"><section className="sheet bulk-results"><button className="sheet-close" onClick={() => setBulkResults(null)}>✕</button><h2>Результаты · {bulkResults.results.length} кейса</h2><div className="grid">{bulkResults.results.map((r,i)=>{const it=items.get(r.itemId);return it?<ItemCard key={r.userItemId} item={it} note={r.isNew?'НОВИНКА':'ДУБЛИКАТ'} onClick={()=>setDetail(it.id)}/>:null;})}</div><button className="btn primary wide" onClick={()=>setBulkResults(null)}>Забрать в коллекцию</button></section></div>}
       {overlay}
     </div>
   );

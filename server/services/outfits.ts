@@ -74,6 +74,12 @@ export const deleteOutfit = (db: Db, userId: number, id: number) =>
 export const equip = (db: Db, userId: number, category: Category, userItemId: number | null) =>
   mutate(db, userId, async (q, user) => {
     const o = await ownOutfit(q, userId, user.active_outfit_id);
+    if (userItemId !== null) {
+      const [owned] = await q.query('SELECT id FROM user_items WHERE id=$1 AND user_id=$2 FOR UPDATE', [userItemId,userId]);
+      if (!owned) throw notFound('Этой вещи нет в инвентаре');
+      const [locked] = await q.query("SELECT 1 FROM pvp_rooms WHERE status IN ('waiting','playing') AND (creator_item_id=$1 OR opponent_item_id=$1)", [userItemId]);
+      if (locked) throw conflict('Эта вещь выставлена в PvP и временно недоступна', 'pvp_locked');
+    }
     const slots: Record<string, number> = { ...o.slots };
     if (userItemId === null) delete slots[category]; else slots[category] = userItemId;
     await q.query('UPDATE outfits SET slots = $2 WHERE id = $1', [o.id, JSON.stringify(await validateSlots(q, userId, slots))]);
@@ -86,6 +92,9 @@ export const sellItem = (db: Db, userId: number, userItemId: number) =>
       'SELECT ui.bound, i.name, i.base_value FROM user_items ui JOIN items i ON i.id = ui.item_id WHERE ui.id = $1 AND ui.user_id = $2', [userItemId, userId]);
     if (!row) throw notFound('Этой вещи нет в инвентаре');
     if (row.bound) throw conflict('Купленные за Stars вещи нельзя продавать', 'bound');
+    await q.query('SELECT id FROM user_items WHERE id=$1 AND user_id=$2 FOR UPDATE', [userItemId,userId]);
+    const [locked] = await q.query("SELECT 1 FROM pvp_rooms WHERE status IN ('waiting','playing') AND (creator_item_id=$1 OR opponent_item_id=$1)", [userItemId]);
+    if (locked) throw conflict('Эта вещь выставлена в PvP и временно недоступна', 'pvp_locked');
     const amount = Math.floor(row.base_value * cfg.economy.sellRate);
     await removeItem(q, userId, userItemId);
     await changeBalance(q, user, amount, 'sell', { item: row.name });

@@ -198,3 +198,59 @@ CREATE TABLE IF NOT EXISTS admin_log (
   meta jsonb NOT NULL DEFAULT '{}'::jsonb,
   created_at timestamptz NOT NULL DEFAULT now()
 );
+
+-- PvP rooms. Staked items remain in inventory but are locked by active room rows.
+CREATE TABLE IF NOT EXISTS pvp_rooms (
+  id bigserial PRIMARY KEY,
+  mode text NOT NULL CHECK (mode IN ('dice','clicker')),
+  status text NOT NULL DEFAULT 'waiting' CHECK (status IN ('waiting','playing','finished','cancelled')),
+  creator_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  opponent_id int REFERENCES users(id) ON DELETE CASCADE,
+  creator_item_id bigint NOT NULL REFERENCES user_items(id),
+  opponent_item_id bigint REFERENCES user_items(id),
+  creator_roll int,
+  opponent_roll int,
+  creator_clicks int NOT NULL DEFAULT 0,
+  opponent_clicks int NOT NULL DEFAULT 0,
+  started_at timestamptz,
+  ends_at timestamptz,
+  winner_id int REFERENCES users(id),
+  rounds int NOT NULL DEFAULT 0,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  finished_at timestamptz
+);
+CREATE INDEX IF NOT EXISTS pvp_rooms_waiting_idx ON pvp_rooms(mode, created_at) WHERE status = 'waiting';
+CREATE INDEX IF NOT EXISTS pvp_rooms_players_idx ON pvp_rooms(creator_id, opponent_id, status);
+
+
+-- One paid rating per voter and outfit. Rewards are transferred to the outfit owner.
+CREATE TABLE IF NOT EXISTS outfit_ratings (
+  id bigserial PRIMARY KEY,
+  outfit_id int NOT NULL REFERENCES outfits(id) ON DELETE CASCADE,
+  owner_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  voter_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  amount bigint NOT NULL DEFAULT 10000 CHECK (amount > 0),
+  created_at timestamptz NOT NULL DEFAULT now(),
+  UNIQUE(outfit_id, voter_id),
+  CHECK(owner_id <> voter_id)
+);
+CREATE INDEX IF NOT EXISTS outfit_ratings_owner_idx ON outfit_ratings(owner_id, created_at DESC);
+
+-- One daily wheel spin per user, according to PostgreSQL server date.
+CREATE TABLE IF NOT EXISTS daily_wheel_spins (
+  id bigserial PRIMARY KEY,
+  user_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  spin_date date NOT NULL DEFAULT CURRENT_DATE,
+  prize bigint NOT NULL DEFAULT 0 CHECK (prize >= 0),
+  created_at timestamptz NOT NULL DEFAULT now(),
+  UNIQUE(user_id, spin_date)
+);
+
+-- Free Outfit Pass rewards: one claim per player and level.
+CREATE TABLE IF NOT EXISTS pass_claims (
+  user_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  level int NOT NULL CHECK(level BETWEEN 1 AND 10),
+  reward bigint NOT NULL DEFAULT 0 CHECK(reward >= 0),
+  claimed_at timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY(user_id, level)
+);

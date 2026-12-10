@@ -3,7 +3,7 @@ import type { Catalog, Category, ItemDef, OwnedItem, PlayerState, Slots } from '
 import { ApiError, haptic, login, request } from './api.ts';
 import type { Worn } from './three/character.ts';
 
-export type Tab = 'home' | 'cases' | 'collection' | 'outfits' | 'upgrader' | 'account';
+export type Tab = 'home' | 'cases' | 'collection' | 'outfits' | 'upgrader' | 'games' | 'account';
 
 interface Store {
   catalog: Catalog;
