@@ -3,7 +3,9 @@ import type { Catalog, Category, ItemDef, OwnedItem, PlayerState, Slots } from '
 import { ApiError, haptic, login, request } from './api.ts';
 import type { Worn } from './three/character.ts';
 
-export type Tab = 'home' | 'cases' | 'collection' | 'outfits' | 'upgrader' | 'account';
+export type Tab = 'home' | 'games' | 'collection' | 'outfits' | 'account';
+/** Внутри вкладки «Игры»: список, кейсы или апгрейдер. */
+export type GameView = 'menu' | 'cases' | 'upgrader';
 
 interface Store {
   catalog: Catalog;
@@ -13,7 +15,9 @@ interface Store {
   receivedAt: number;
   busy: boolean;
   tab: Tab;
-  go: (tab: Tab) => void;
+  go: (tab: Tab | 'cases' | 'upgrader') => void;
+  gameView: GameView;
+  setGameView: (v: GameView) => void;
   upgradeSource: number | null;
   startUpgrade: (userItemId: number) => void;
   /** Действие на сервере, возвращающее { result, state }. */
@@ -36,6 +40,7 @@ export function StoreProvider({ children, splash }: { children: ReactNode; splas
   const [toasts, setToasts] = useState<{ id: number; message: string; kind: 'ok' | 'error' }[]>([]);
   const [pending, setPending] = useState(0);
   const [tab, setTab] = useState<Tab>('home');
+  const [gameView, setGameView] = useState<GameView>('menu');
   const [upgradeSource, setUpgradeSource] = useState<number | null>(null);
   const latest = useRef('');
 
@@ -108,8 +113,9 @@ export function StoreProvider({ children, splash }: { children: ReactNode; splas
 
   return (
     <Ctx.Provider value={{
-      catalog, state, items, owned, receivedAt, busy: pending > 0, tab, go: setTab, upgradeSource,
-      startUpgrade: (id) => { setUpgradeSource(id); setTab('upgrader'); },
+      catalog, state, items, owned, receivedAt, busy: pending > 0, tab, upgradeSource, gameView, setGameView,
+      go: (t) => { if (t === 'cases' || t === 'upgrader') { setGameView(t); setTab('games'); } else setTab(t); },
+      startUpgrade: (id) => { setUpgradeSource(id); setGameView('upgrader'); setTab('games'); },
       act, apply, refresh, reloadCatalog, toast, worn,
     }}>
       {children}{toastsView}

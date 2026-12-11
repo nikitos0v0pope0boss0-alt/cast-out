@@ -318,3 +318,40 @@ body {
 .balance { box-shadow: 0 0 18px -4px color-mix(in srgb, var(--acid) 55%, transparent); }
 .human-canvas { width: 100%; height: 100%; display: block; touch-action: none; }
 .stage-fallback { height: 100%; display: grid; place-items: center; color: var(--muted); font-size: 12px; }
+
+/* ---- Стиль iOS: тёмная тема системного типа, сгруппированные списки, нижние вкладки ---- */
+:root {
+  --bg: #000000;
+  --surface: #1c1c1e;
+  --line: #38383a;
+  --acid: #0a84ff;
+  --muted: #8e8e93;
+  --text: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+}
+body { background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+h1 { font-size: 34px; font-weight: 700; letter-spacing: 0.37px; margin: 8px 0 4px; }
+h2 { font-size: 20px; font-weight: 600; }
+.lead { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+.topbar { background: rgba(28,28,30,0.78); border-bottom: 0.5px solid var(--line); }
+.tabbar { background: rgba(28,28,30,0.82); border-top: 0.5px solid var(--line); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); }
+.tabbar button { color: var(--muted); font-size: 10px; font-weight: 500; }
+.tabbar button.active, .tabbar button[aria-current="page"] { color: var(--acid); }
+.tabbar button.active svg, .tabbar button[aria-current="page"] svg { filter: none; }
+.back { color: var(--acid); font-size: 17px; background: none; border: 0; padding: 8px 0; }
+.btn { border-radius: 14px; font-weight: 600; font-size: 17px; }
+.btn.primary { background: var(--acid); color: #fff; }
+.btn.ghost { color: var(--acid); background: transparent; }
+
+.ios-list { background: var(--surface); border-radius: 12px; overflow: hidden; margin: 12px 0 20px; }
+.ios-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; background: none; border: 0; color: var(--text); text-align: left; font: inherit; min-height: 56px; position: relative; }
+.ios-row + .ios-row::before { content: ""; position: absolute; top: 0; left: 60px; right: 0; border-top: 0.5px solid var(--line); }
+.ios-row:active { background: #2c2c2e; }
+.ios-ico { width: 32px; height: 32px; border-radius: 8px; background: var(--acid); display: grid; place-items: center; color: #fff; flex: none; }
+.ios-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.ios-text b { font-size: 17px; font-weight: 400; }
+.ios-text small { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.ios-chev { color: #48484a; font-size: 22px; margin-left: auto; }
+.case-row .case-thumb { width: 44px; height: 44px; flex: none; border-radius: 10px; overflow: hidden; }
+.case-row .price { color: var(--muted); font-size: 15px; margin-left: auto; margin-right: 4px; }
+.case-row .badge.free { font-size: 11px; }

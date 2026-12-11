@@ -92,12 +92,13 @@ export function Cases() {
     <div className="page">
       <h1>Кейсы</h1>
       <p className="lead">Шансы каждой вещи видны до открытия. Результат определяет сервер.</p>
-      <div className="case-grid">
-        {catalog.cases.map((c) => <button type="button" key={c.id} className="case-card" onClick={() => setSelected(c.id)} data-case={c.slug}>
-          {state.profile.freeCases > 0 && c.slug === catalog.freeCaseSlug && <span className="badge solid free">Бесплатно ×{state.profile.freeCases}</span>}
-          <CaseBox c={c} />
-          <b>{c.name}</b><small>{c.theme}</small>
-          <span className="price">{lave(c.price)} LAVE</span>
+      <div className="ios-list">
+        {catalog.cases.map((c) => <button type="button" key={c.id} className="ios-row case-row" onClick={() => setSelected(c.id)} data-case={c.slug}>
+          <span className="case-thumb"><CaseBox c={c} /></span>
+          <span className="ios-text"><b>{c.name}</b><small>{c.theme}</small></span>
+          {state.profile.freeCases > 0 && c.slug === catalog.freeCaseSlug && <span className="badge solid free">Бесплатно</span>}
+          <span className="price">{lave(c.price)}</span>
+          <span className="ios-chev">›</span>
         </button>)}
       </div>
       {overlay}

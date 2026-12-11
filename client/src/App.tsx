@@ -5,15 +5,14 @@ import { CharacterEditor } from './components/CharacterEditor.tsx';
 import { Icon, Logo, Sheet } from './components/ui.tsx';
 import { lave, rate } from './format.ts';
 import { Account } from './screens/Account.tsx';
-import { Cases } from './screens/Cases.tsx';
 import { Collection } from './screens/Collection.tsx';
 import { Home } from './screens/Home.tsx';
 import { Outfits } from './screens/Outfits.tsx';
-import { Upgrader } from './screens/Upgrader.tsx';
+import { Games } from './screens/Games.tsx';
 import { StoreProvider, useLiveBalance, useStore, type Tab } from './store.tsx';
 
-const TABS: [Tab, string][] = [['home', 'Главная'], ['cases', 'Кейсы'], ['collection', 'Коллекция'], ['outfits', 'Аутфиты'], ['upgrader', 'Апгрейдер'], ['account', 'Аккаунт']];
-const SCREENS = { home: Home, cases: Cases, collection: Collection, outfits: Outfits, upgrader: Upgrader, account: Account };
+const TABS: [Tab, string][] = [['home', 'Главная'], ['games', 'Игры'], ['collection', 'Коллекция'], ['outfits', 'Аутфиты'], ['account', 'Аккаунт']];
+const SCREENS = { home: Home, games: Games, collection: Collection, outfits: Outfits, account: Account };
 
 function TopBar() {
   const { state, go } = useStore();
@@ -49,7 +48,7 @@ function Shell() {
     <div className="app">
       <TopBar />
       <main className="screen" key={tab}><Screen /></main>
-      <nav className="tabbar">{TABS.map(([id, label]) => <button type="button" key={id} data-tab={id} className={tab === id ? 'active' : ''} aria-current={tab === id} onClick={() => go(id)}><Icon name={id} /><span>{label}</span></button>)}</nav>
+      <nav className="tabbar">{TABS.map(([id, label]) => <button type="button" key={id} data-tab={id} className={tab === id ? 'active' : ''} aria-current={tab === id} onClick={() => go(id)}><Icon name={id === 'games' ? 'cases' : id} /><span>{label}</span></button>)}</nav>
       {offline >= 1000 && <Sheet title="С возвращением" onClose={() => setOffline(0)}>
         <div className="offline"><small>Пока тебя не было, образ заработал</small><strong>+{lave(offline)}</strong><small>LAVE · сейчас +{rate(state.profile.effectiveRate)}/сек</small></div>
         <button type="button" className="btn primary wide" onClick={() => setOffline(0)}>Отлично</button>
