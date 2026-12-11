@@ -98,6 +98,7 @@ export function ItemSheet({ itemId, onClose }: { itemId: number; onClose: () => 
   return (
     <Sheet title={item.brand} onClose={onClose}>
       <div className={`detail-art r-${item.rarity}`} style={rarityVar(rarity.color)}><ItemImage item={item} /><span className="badge">{rarity.label}</span></div>
+      {item.assetStatus === 'pending' && <p className="asset-note">Фото ожидается: показан приближённый вид по описанию вещи.</p>}
       <h3 className="detail-name">{item.name}</h3>
       <dl className="specs">
         <div><dt>Категория</dt><dd>{CATEGORY_LABELS[item.category]}</dd></div>

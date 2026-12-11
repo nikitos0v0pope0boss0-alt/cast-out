@@ -30,17 +30,18 @@ await db.tx(async (q) => {
       [c.slug, c.name, c.theme, c.description, c.price * UNIT, JSON.stringify(c.design), JSON.stringify(weights), c.sort]);
     caseIds.set(c.slug, row!.id as number);
   }
-  // 2. Вещи (магазинные вещи Stars не трогаем)
+  // 2. Вещи. У существующих меняем только метаданные и вид: редкость, базовую стоимость и доход не трогаем,
+  // чтобы не менять ценность уже выпавших у игроков вещей. Статус фото (asset_status) тоже сохраняем.
   const itemIds = new Map<string, number>();
   for (const i of items) {
     const [row] = await q.query(
-      `INSERT INTO items (slug,name,brand,category,rarity,base_value,income,art,shop_only,enabled)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,false,true)
-       ON CONFLICT (slug) DO UPDATE SET name=EXCLUDED.name, brand=EXCLUDED.brand, category=EXCLUDED.category,
-         rarity=EXCLUDED.rarity, base_value=EXCLUDED.base_value, income=EXCLUDED.income, art=EXCLUDED.art, enabled=true
+      `INSERT INTO items (slug,name,brand,category,rarity,base_value,income,art,shop_only,enabled,gender,asset_status)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,false,true,$9,'pending')
+       ON CONFLICT (slug) DO UPDATE SET name=EXCLUDED.name, brand=EXCLUDED.brand, art=EXCLUDED.art,
+         gender=EXCLUDED.gender, enabled=true
        WHERE items.shop_only = false
        RETURNING id`,
-      [i.slug, i.name, i.brand, i.category, i.rarity, i.baseValue, i.income, JSON.stringify(i.art)]);
+      [i.slug, i.name, i.brand, i.category, i.rarity, i.baseValue, i.income, JSON.stringify(i.art), i.gender]);
     if (row) itemIds.set(i.slug, row.id as number);
   }
   // 3. Состав кейсов: вещь может быть в нескольких кейсах

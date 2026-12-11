@@ -18,7 +18,7 @@ function Editor({ row, items, onClose, onSaved }: { row: CaseRow | null; items: 
   const [weights, setWeights] = useState<Record<string, string>>(Object.fromEntries(RARITIES.map((r) => [r, String(row?.rarityWeights[r] ?? 0)])));
   const [picked, setPicked] = useState<Map<number, string>>(new Map((row?.items ?? []).map((i) => [i.itemId, String(i.weight)])));
   const [filter, setFilter] = useState('');
-  const available = items.filter((i) => i.enabled !== false);
+  const available = items.filter((i) => (i as { enabled?: boolean }).enabled !== false);
   const shown = available.filter((i) => `${i.name} ${i.brand}`.toLowerCase().includes(filter.toLowerCase()));
 
   // Предпросмотр итоговых шансов — та же логика, что на сервере (редкость → предмет внутри неё).

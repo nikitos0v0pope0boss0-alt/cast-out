@@ -29,7 +29,7 @@ export const ART_MODELS: Record<Category, readonly string[]> = {
   jewelry: ['chain', 'pendant', 'earrings'],
   underwear: ['socks', 'highsocks', 'briefs'],
   belt: ['belt', 'studded'],
-  accessory: ['bag', 'backpack', 'headphones', 'watch', 'scarf'],
+  accessory: ['bag', 'backpack', 'headphones', 'watch', 'scarf', 'generic'],
 };
 
 export const PATTERNS = ['solid', 'stripes', 'check', 'camo', 'fade', 'band', 'denim', 'metal'] as const;
@@ -42,6 +42,8 @@ export interface ItemArt { model: string; color: string; accent: string; pattern
 export interface ItemDef {
   id: number; slug: string; name: string; brand: string; category: Category; rarity: Rarity;
   baseValue: number; income: number; art: ItemArt; imageUrl: string | null;
+  /** Для кого вещь: женская или унисекс (по таблице). */ gender: 'female' | 'unisex';
+  /** Статус ассета: pending — нет фото, ready — фото подключено. */ assetStatus: 'pending' | 'ready';
 }
 
 export interface OwnedItem {

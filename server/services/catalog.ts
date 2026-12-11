@@ -5,6 +5,7 @@ import { getConfig } from './settings.ts';
 export const toItem = (r: Row): ItemDef => ({
   id: r.id, slug: r.slug, name: r.name, brand: r.brand, category: r.category, rarity: r.rarity,
   baseValue: r.base_value, income: r.income, art: r.art, imageUrl: r.image_url,
+  gender: r.gender === 'female' ? 'female' : 'unisex', assetStatus: r.asset_status === 'ready' ? 'ready' : 'pending',
 });
 
 export interface DropEntry { itemId: number; rarity: Rarity; weight: number }

@@ -8,7 +8,7 @@ import { UNIT } from '../../shared/domain.ts';
 
 type Spec = [Category, Rarity, string, string, string, string, string, Pattern];
 
-interface DataItem { slug: string; name: string; brand: string; category: Category; rarity: Rarity; baseValue: number; income: number; art: { model: string; color: string; accent: string; pattern: Pattern; material: string } }
+interface DataItem { slug: string; name: string; brand: string; category: Category; rarity: Rarity; baseValue: number; income: number; gender: 'female' | 'unisex'; assetStatus: 'pending' | 'ready'; imageUrl: null; art: { model: string; color: string; accent: string; pattern: Pattern; material: string } }
 interface DataCase { slug: string; name: string; theme: string; group: string; description: string; sort: number; price: number; design: { from: string; to: string; ink: string; tag: string }; items: string[] }
 const data = JSON.parse(readFileSync(new URL('./catalog.data.json', import.meta.url), 'utf8')) as { cases: DataCase[]; items: DataItem[] };
 

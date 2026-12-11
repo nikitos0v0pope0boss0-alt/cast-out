@@ -1,7 +1,13 @@
-// Генератор каталога: CSV -> server/seed/catalog.data.json. Запуск: node scripts/gen-catalog.mjs
+// Генератор каталога: CSV -> server/seed/catalog.data.json. Запуск: npm run catalog
+// Источники: server/seed/catalog_cases.csv (50 кейсов) и server/seed/catalog_items.csv (предметы, пол, тип).
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const csv = readFileSync(new URL('../server/seed/casino_cases_50.csv', import.meta.url), 'utf8').replace(/^﻿/, '').trim().split(/\r?\n/).slice(1);
+const readRows = (name) => {
+  const [head, ...lines] = readFileSync(new URL('../server/seed/' + name, import.meta.url), 'utf8').replace(/^\uFEFF/, '').trim().split(/\r?\n/);
+  const keys = head.split(';');
+  return lines.map((l) => { const v = l.split(';'); return Object.fromEntries(keys.map((k, i) => [k, (v[i] ?? '').trim()])); });
+};
+
 const BRANDS = ['New Balance', 'Under Armour', 'Tommy Hilfiger', 'C.P. Company', 'Stone Island', 'Max Maskov', 'Puma', 'Converse', 'Vans', 'Champion', 'FILA', 'Adidas', 'Jordan', 'ASICS', 'Salomon', 'Mizuno', 'Thrasher', 'Burberry', 'Y-3', 'Nike'];
 const translit = Object.fromEntries('а:a б:b в:v г:g д:d е:e ё:e ж:zh з:z и:i й:y к:k л:l м:m н:n о:o п:p р:r с:s т:t у:u ф:f х:h ц:c ч:ch ш:sh щ:sch ъ: ы:y ь: э:e ю:yu я:ya'.split(' ').map((p) => p.split(':')));
 const slugify = (s) => [...s.toLowerCase()].map((c) => translit[c] ?? c).join('').replace(/ü/g, 'u').replace(/ç/g, 'c').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
@@ -93,55 +99,70 @@ function colors(full, brand, cat, i) {
 }
 const pattern = (full, cat, mat) => /burberry|check|plaid/i.test(full) ? 'check' : /checkerboard/i.test(full) ? 'check' : mat === 'denim' ? 'denim' : /track (jacket|top)|velour|stripe/i.test(full) ? 'band' : /camo/i.test(full) ? 'camo' : 'solid';
 
-const items = new Map();
-const cases = [];
-const GROUPS = {
-  'Годы': { from: '#c9d0da', to: '#3c4658', ink: '#0d0f14', desc: 'Мода и обувь конкретного года.' },
-  'Стили': { from: '#d8cbb0', to: '#4a3f2a', ink: '#17130c', desc: 'Подборка по стилю: от повседневного до техвира.' },
-  'Прикольные': { from: '#ffb86b', to: '#7a2c1a', ink: '#1a0d08', desc: 'Тематический кейс про образ или профессию.' },
-  'Дополнительные': { from: '#b6a4ff', to: '#2c1f6e', ink: '#f5f2ff', desc: 'Коллаборации, лимитки, цветовые и сезонные подборки.' },
-};
-const GROUP_HUES = { 'Годы': [210, 40], 'Стили': [35, 20], 'Прикольные': [20, 340], 'Дополнительные': [265, 300] };
-const hsl = (h, s, l) => { const a = s * Math.min(l, 1 - l); const f = (n) => { const k = (n + h / 30) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, '0'); }; return `#${f(0)}${f(8)}${f(4)}`; };
 
-for (const line of csv) {
-  const [id, group, theme, list] = line.split(';');
-  const names = [...new Set(list.split('|').map((s) => s.trim()).filter(Boolean))];
-  const slugs = [];
-  for (const full of names) {
-    const { brand, name } = parse(full);
-    const slug = slugify(full);
-    slugs.push(slug);
-    if (items.has(slug)) continue;
-    const cat = category(full);
+// Тип из таблицы -> категория проекта. «Одежда» определяем по названию (верх/куртка/низ).
+const TYPE_CAT = { 'Обувь': 'shoes', 'Низ': 'legs', 'Головной убор': 'head', 'Очки': 'face', 'Украшение': 'jewelry', 'Сумка': 'accessory', 'Аксессуар': 'accessory' };
+const TYPE_MODEL = { 'Сумка': 'bag', 'Очки': 'glasses', 'Украшение': 'chain', 'Аксессуар': 'generic' };
+const CAT_F2 = { ...CAT_F, jewelry: 0.9, face: 0.8, accessory: 0.7 };
+
+const hsl2 = (h, s, l) => { const a = s * Math.min(l, 1 - l); const f = (n) => { const k = (n + h / 30) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, '0'); }; return `#${f(0)}${f(8)}${f(4)}`; };
+
+const caseRows = readRows('catalog_cases.csv');
+const itemRows = readRows('catalog_items.csv');
+
+const items = new Map();
+const caseItems = new Map(); // case_id -> [slug]
+for (const r of itemRows) {
+  const full = r.item_name;
+  const slug = slugify(full);
+  const brand = r.brand;
+  const name = (full.startsWith(brand + ' ') ? full.slice(brand.length + 1) : full).replace(/\s*\(женский\)$/, '');
+  const fromType = TYPE_CAT[r.item_type];
+  const cat = fromType ?? category(full);
+  const mdl = r.item_type === 'Головной убор' ? (/beanie/i.test(full) ? 'beanie' : 'cap') : TYPE_MODEL[r.item_type] ?? model(cat, full);
+  if (!items.has(slug)) {
     const mat = material(cat, brand, full);
     const [color, accent] = colors(full, brand, cat, 0);
-    const r = rarity(full, cat);
-    const [v, inc] = TIER[r];
-    const f = CAT_F[cat] ?? 1;
-    items.set(slug, { slug, name, brand, category: cat, rarity: r, baseValue: Math.round((v * f) / 10) * 10, income: Math.round(inc * f * 100) / 100, art: { model: model(cat, full), color, accent, pattern: pattern(full, cat, mat), material: mat } });
+    const rr = rarity(full, cat);
+    const [v, inc] = TIER[rr];
+    const f = CAT_F2[cat] ?? 1;
+    items.set(slug, {
+      slug, name, brand, category: cat, rarity: rr,
+      baseValue: Math.round((v * f) / 10) * 10, income: Math.round(inc * f * 100) / 100,
+      gender: r.gender.startsWith('Женский') ? 'female' : 'unisex', assetStatus: 'pending', imageUrl: null,
+      art: { model: mdl, color, accent, pattern: pattern(full, cat, mat), material: mat },
+    });
+  } else if (r.gender.startsWith('Женский')) {
+    items.get(slug).gender = 'female';
   }
-  const n = Number(id.slice(1));
-  const [h1, h2] = GROUP_HUES[group];
-  const h = h1 + ((n * 37) % 50);
-  cases.push({ slug: id.toLowerCase(), name: theme.replace(/^Кейс /, '').toUpperCase() === theme.toUpperCase() ? theme : theme, theme: `${group} · ${theme}`, group, description: GROUPS[group].desc, sort: n,
-    design: { from: hsl(h, 0.55, 0.72), to: hsl((h + h2) % 360, 0.55, 0.22), ink: GROUPS[group].ink, tag: group.toUpperCase() }, items: slugs });
+  const list = caseItems.get(r.case_id) ?? [];
+  if (!list.includes(slug)) list.push(slug);
+  caseItems.set(r.case_id, list);
 }
 
-// Цена кейса = ожидаемая ценность дропа × 1.3, с весами редкости по умолчанию.
+const cases = caseRows.map((c) => {
+  const n = Number(c.case_id.slice(1));
+  const slugs = caseItems.get(c.case_id) ?? [];
+  const h = (hash(c.category) % 360);
+  return {
+    slug: c.case_id.toLowerCase(), name: c.case_name, theme: c.category, group: c.category,
+    description: c.description, sort: n,
+    design: { from: hsl2(h, 0.55, 0.72), to: hsl2((h + 40) % 360, 0.55, 0.22), ink: '#0d0f14', tag: c.category.toUpperCase() },
+    items: slugs,
+  };
+});
+
+// Цена кейса = ожидаемая ценность дропа × 1.3, но не ниже 30% стоимости самой дорогой вещи.
 const W = { common: 55000, uncommon: 25000, rare: 12000, epic: 5500, legendary: 2000, mythic: 450, archive: 50 };
 for (const c of cases) {
   const by = {};
-  for (const s of c.items) { const it = items.get(s); (by[it.rarity] ??= []).push(it.baseValue); }
-  const tw = Object.keys(by).reduce((a, r) => a + W[r], 0);
+  for (const s of c.items) { const it = items.get(s); if (it) (by[it.rarity] ??= []).push(it.baseValue); }
+  const tw = Object.keys(by).reduce((a, r) => a + W[r], 0) || 1;
   const ev = Object.entries(by).reduce((a, [r, vs]) => a + (W[r] / tw) * (vs.reduce((x, y) => x + y, 0) / vs.length), 0);
-  const maxV = Math.max(...c.items.map((s) => items.get(s).baseValue));
-  // Цена не ниже продажи самой дорогой вещи (sellRate 0.3) — иначе кейс можно «фармить» продажей дропа.
+  const maxV = Math.max(0, ...c.items.map((s) => items.get(s)?.baseValue ?? 0));
   c.price = Math.max(500, Math.round(Math.max(ev * 1.3, maxV * 0.3 * 1.05) / 50) * 50);
-  c.ev = Math.round(ev);
 }
+
 writeFileSync(new URL('../server/seed/catalog.data.json', import.meta.url), JSON.stringify({ cases, items: [...items.values()] }, null, 1));
-const rc = {}; for (const i of items.values()) rc[i.rarity] = (rc[i.rarity] ?? 0) + 1;
-const cc = {}; for (const i of items.values()) cc[i.category] = (cc[i.category] ?? 0) + 1;
-console.log('items', items.size, rc, cc);
-console.log(cases.map((c) => `${c.slug} ${c.name} ${c.items.length}шт ${c.price}`).join('\n'));
+const female = [...items.values()].filter((i) => i.gender === 'female').length;
+console.log('cases', cases.length, 'items', items.size, 'female', female);

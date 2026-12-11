@@ -18,6 +18,8 @@ CREATE TABLE IF NOT EXISTS items (
   enabled boolean NOT NULL DEFAULT true,
   shop_only boolean NOT NULL DEFAULT false
 );
+ALTER TABLE items ADD COLUMN IF NOT EXISTS gender text NOT NULL DEFAULT 'unisex';
+ALTER TABLE items ADD COLUMN IF NOT EXISTS asset_status text NOT NULL DEFAULT 'pending';
 
 CREATE TABLE IF NOT EXISTS cases (
   id serial PRIMARY KEY,

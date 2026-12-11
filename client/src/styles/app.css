@@ -355,3 +355,4 @@ h2 { font-size: 20px; font-weight: 600; }
 .case-row .case-thumb { width: 44px; height: 44px; flex: none; border-radius: 10px; overflow: hidden; }
 .case-row .price { color: var(--muted); font-size: 15px; margin-left: auto; margin-right: 4px; }
 .case-row .badge.free { font-size: 11px; }
+.asset-note { color: var(--muted); font-size: 12px; text-align: center; margin: 6px 0 0; }
