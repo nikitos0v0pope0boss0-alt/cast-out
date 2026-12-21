@@ -356,3 +356,9 @@ h2 { font-size: 20px; font-weight: 600; }
 .case-row .price { color: var(--muted); font-size: 15px; margin-left: auto; margin-right: 4px; }
 .case-row .badge.free { font-size: 11px; }
 .asset-note { color: var(--muted); font-size: 12px; text-align: center; margin: 6px 0 0; }
+
+/* Превью вещей в списке кейсов */
+.case-row .ios-text small { display: block; }
+.case-preview { display: flex; gap: 4px; margin-top: 6px; }
+.case-mini { width: 34px; height: 34px; border-radius: 8px; overflow: hidden; background: var(--surface); display: inline-flex; align-items: center; justify-content: center; }
+.case-mini > * { width: 100%; height: 100%; }

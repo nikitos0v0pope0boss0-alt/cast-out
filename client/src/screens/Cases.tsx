@@ -61,6 +61,18 @@ function Opening({ box, result, onClose, onAgain }: { box: CaseDef; result: Open
   );
 }
 
+/** Категории в порядке первого появления, внутри категории — по номеру кейса (C01…C50). */
+function sortCases<T extends { slug: string; theme: string }>(list: T[]): T[] {
+  const order = [...new Set(list.map((c) => c.theme))];
+  const num = (c: T) => Number(c.slug.replace(/\D/g, '')) || 999;
+  return [...list].sort((a, b) => order.indexOf(a.theme) - order.indexOf(b.theme) || num(a) - num(b));
+}
+
+/** Три самые редкие вещи кейса для превью. */
+function previewDrops<T extends { chance: number }>(drops: T[]): T[] {
+  return [...drops].sort((a, b) => a.chance - b.chance).slice(0, 3);
+}
+
 export function Cases() {
   const { catalog, state, items, apply, toast, refresh, reloadCatalog } = useStore();
   const balance = useLiveBalance();
@@ -93,9 +105,11 @@ export function Cases() {
       <h1>Кейсы</h1>
       <p className="lead">Шансы каждой вещи видны до открытия. Результат определяет сервер.</p>
       <div className="ios-list">
-        {catalog.cases.map((c) => <button type="button" key={c.id} className="ios-row case-row" onClick={() => setSelected(c.id)} data-case={c.slug}>
+        {sortCases(catalog.cases).map((c) => <button type="button" key={c.id} className="ios-row case-row" onClick={() => setSelected(c.id)} data-case={c.slug}>
           <span className="case-thumb"><CaseBox c={c} /></span>
-          <span className="ios-text"><b>{c.name}</b><small>{c.theme}</small></span>
+          <span className="ios-text"><b>{c.name}</b><small>{c.theme} · {c.drops.length} вещей</small>
+            <span className="case-preview">{previewDrops(c.drops).map((d) => { const it = items.get(d.itemId); return it ? <span key={d.itemId} className="case-mini"><ItemImage item={it} /></span> : null; })}</span>
+          </span>
           {state.profile.freeCases > 0 && c.slug === catalog.freeCaseSlug && <span className="badge solid free">Бесплатно</span>}
           <span className="price">{lave(c.price)}</span>
           <span className="ios-chev">›</span>
