@@ -7,7 +7,7 @@ import { itemImage } from '../three/thumbs.ts';
 const PATHS: Record<string, string> = {
   home: 'M4 11 12 4l8 7v9h-5v-6H9v6H4z', cases: 'M3 8 12 4l9 4v9l-9 4-9-4zM3 8l9 4 9-4M12 12v9',
   collection: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', outfits: 'M12 7a2 2 0 1 1 2-2M12 7v2L3 16v2h18v-2l-9-7',
-  upgrader: 'M12 20V5M6 11l6-6 6 6M5 20h14', account: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4.5 4-6 8-6s7 1.500 8 6',
+  upgrader: 'M12 20V5M6 11l6-6 6 6M5 20h14', games: 'M6 8h12a4 4 0 0 1 4 4v4a2 2 0 0 1-3.4 1.4L16 15H8l-2.6 2.4A2 2 0 0 1 2 16v-4a4 4 0 0 1 4-4zM8 10v4M6 12h4M16 11h.01M18 13h.01', account: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4.5 4-6 8-6s7 1.500 8 6',
   head: 'M4 15c0-6 3.500-9 8-9s8 3 8 9zM4 15h19', face: 'M3 12a4 3.500 0 1 0 8 0 4 3.500 0 1 0-8 0M13 12a4 3.500 0 1 0 8 0 4 3.500 0 1 0-8 0M11 11h2',
   outer: 'M8 4 3 7v13h5V11M16 4l5 3v13h-5V11M8 4l4 5 4-5M8 11v9h8v-9M12 9v11', top: 'M8 4 3 7l2 5 3-1v9h8v-9l3 1 2-5-5-3c-1 3-7 3-8 0z',
   legs: 'M7 3h10l2 18h-5l-2-12-2 12H5z', shoes: 'M3 9v8h18v-2c0-3-6-2-9-6l-2 2-3-3zM3 14h18',

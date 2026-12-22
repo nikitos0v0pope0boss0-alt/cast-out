@@ -3,7 +3,7 @@ import { CATEGORIES } from '../../shared/domain.ts';
 import type { App } from '../app.ts';
 import { signSession, verifyInitData, type TgUser } from '../lib/auth.ts';
 import { AppError, bad, sha256 } from '../lib/util.ts';
-import { openCase } from '../services/cases.ts';
+import { openCase, openCasesBulk } from '../services/cases.ts';
 import { getCatalog } from '../services/catalog.ts';
 import { claimBonus, claimEvent, listEvents } from '../services/events.ts';
 import { activateOutfit, createOutfit, deleteOutfit, equip, sellItem, updateOutfit } from '../services/outfits.ts';
@@ -12,6 +12,9 @@ import { getState, readState, register, updateProfile, upsertTelegramUser } from
 import { leaderboard } from '../services/rating.ts';
 import { referralSummary } from '../services/referrals.ts';
 import { quote, upgrade } from '../services/upgrader.ts';
+import { cancelRoom, clickRoom, createRoom, finishClicker, joinRoom, listRooms, myRooms, rollDice } from '../services/pvp.ts';
+import { listRateableOutfits, rateOutfit, spinWheel, wheelStatus } from '../services/social.ts';
+import { claimPassReward, passStatus } from '../services/pass.ts';
 
 const id = z.coerce.number().int().positive().max(Number.MAX_SAFE_INTEGER);
 const requestId = z.string().regex(/^[A-Za-z0-9-]{8,64}$/);
@@ -35,6 +38,35 @@ export function gameRoutes({ router, db, env, bot, limits }: App) {
   });
 
   router.add('GET', '/api/state', 'user', ({ userId }) => getState(db, userId));
+
+  // PvP: вещи блокируются активной комнатой и передаются победителю транзакционно.
+  router.add('GET', '/api/pvp/rooms', 'user', ({ userId }) => listRooms(db, userId));
+  router.add('GET', '/api/pvp/mine', 'user', ({ userId }) => myRooms(db, userId));
+  router.add('POST', '/api/pvp/rooms', 'user', ({ userId, body }) => {
+    const b = z.object({ mode: z.enum(['dice','clicker']), userItemId: id }).parse(body);
+    return createRoom(db, userId, b.mode, b.userItemId);
+  });
+  router.add('POST', '/api/pvp/rooms/:id/cancel', 'user', ({ userId, params }) => cancelRoom(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/pvp/rooms/:id/join', 'user', ({ userId, params, body }) => {
+    const b = z.object({ userItemId: id }).parse(body);
+    return joinRoom(db, userId, id.parse(params.id), b.userItemId);
+  });
+  router.add('POST', '/api/pvp/rooms/:id/roll', 'user', ({ userId, params }) => rollDice(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/pvp/rooms/:id/click', 'user', ({ userId, params, body }) => {
+    const b = z.object({ count: z.number().int().min(1).max(8) }).parse(body);
+    return clickRoom(db, userId, id.parse(params.id), b.count);
+  });
+  router.add('POST', '/api/pvp/rooms/:id/finish', 'user', ({ userId, params }) => finishClicker(db, userId, id.parse(params.id)));
+  router.add('GET', '/api/outfit-ratings', 'user', ({ userId }) => listRateableOutfits(db, userId));
+  router.add('POST', '/api/outfit-ratings/:id', 'user', ({ userId, params }) => rateOutfit(db, userId, id.parse(params.id)));
+  router.add('GET', '/api/wheel', 'user', ({ userId }) => wheelStatus(db, userId));
+  router.add('GET', '/api/pass', 'user', ({ userId }) => passStatus(db, userId));
+  router.add('POST', '/api/pass/claim', 'user', ({ userId, body }) => {
+    const b = z.object({ level: z.number().int().min(1).max(10) }).parse(body);
+    return claimPassReward(db, userId, b.level);
+  });
+  router.add('POST', '/api/wheel/spin', 'user', ({ userId }) => spinWheel(db, userId));
+
   router.add('GET', '/api/catalog', 'user', () => getCatalog(db));
 
   router.add('POST', '/api/register', 'user', ({ userId, body }) => withState(userId, register(db, userId, body ?? {})));
@@ -43,6 +75,11 @@ export function gameRoutes({ router, db, env, bot, limits }: App) {
   router.add('POST', '/api/cases/:id/open', 'user', ({ userId, params, body }) => {
     const b = z.object({ requestId, free: z.boolean().default(false), expectedPrice: z.number().int().optional() }).parse(body);
     return withState(userId, openCase(db, userId, { caseId: id.parse(params.id), ...b }));
+  });
+  router.add('POST', '/api/cases/:id/open-bulk', 'user', ({ userId, params, body }) => {
+    const b = z.object({ count: z.number().int().min(2).max(6), requestIds: z.array(requestId).min(2).max(6), expectedPrice: z.number().int().optional() }).parse(body);
+    if (b.requestIds.length !== b.count) throw bad('Количество запросов не совпадает с количеством кейсов');
+    return withState(userId, openCasesBulk(db, userId, { caseId: id.parse(params.id), ...b }));
   });
 
   router.add('POST', '/api/equip', 'user', ({ userId, body }) => {

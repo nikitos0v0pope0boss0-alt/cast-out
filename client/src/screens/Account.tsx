@@ -7,7 +7,7 @@ import { date, lave, plural, rate } from '../format.ts';
 import { useLiveBalance, useStore } from '../store.tsx';
 import { portrait } from '../three/thumbs.ts';
 
-type Section = 'stats' | 'rating' | 'friends' | 'shop' | 'history';
+type Section = 'stats' | 'rating' | 'outfits' | 'wheel' | 'pass' | 'friends' | 'shop' | 'history';
 
 function useRemote<T>(path: string) {
   const [data, setData] = useState<T | null>(null);
@@ -63,6 +63,61 @@ function Friends() {
   </>;
 }
 
+
+interface RateableOutfit { id:number; nickname:string; name:string; ratings:number; value:number; items:string; rated:boolean }
+function OutfitRatings() {
+  const { toast, refresh } = useStore();
+  const { data, error, load } = useRemote<RateableOutfit[]>('/api/outfit-ratings');
+  const [busy, setBusy] = useState<number|null>(null);
+  const rateOutfit = async (id:number) => {
+    setBusy(id);
+    try { await request('POST', `/api/outfit-ratings/${id}`); toast('Оценка отправлена · 10 LAVE переведено владельцу'); await refresh(); await load(); }
+    catch(e) { toast((e as Error).message,'error'); }
+    finally { setBusy(null); }
+  };
+  if (!data) return <Loading error={error} retry={load}/>;
+  return <>
+    <p className="hint">Оценивай образы других игроков. Одна оценка стоит 10 LAVE — эти 10 LAVE получает автор образа. Каждый образ можно оценить один раз.</p>
+    {data.length===0 ? <div className="empty"><p>Пока нет доступных образов для оценки.</p></div> : data.map(o=><article className="panel" key={o.id}>
+      <div className="pvp-title"><b>{o.nickname}</b><span>{o.ratings} оценок</span></div>
+      <h3>{o.name}</h3>
+      <p className="hint">{o.items || 'Пустой образ'}</p>
+      <div className="actions"><small>Стоимость коллекции: {lave(o.value)} LAVE</small><button className="btn primary" disabled={o.rated||busy!==null} onClick={()=>void rateOutfit(o.id)}>{o.rated?'Оценено':busy===o.id?'Отправка…':'Оценить · 10 LAVE'}</button></div>
+    </article>)}
+  </>;
+}
+
+function DailyWheel() {
+  const { toast, refresh } = useStore();
+  const { data, error, load } = useRemote<{available:boolean;prize:number|null}>('/api/wheel');
+  const [busy,setBusy]=useState(false);
+  const spin=async()=>{setBusy(true);try{const r=await request<{prize:number}>('POST','/api/wheel/spin');toast(r.prize>0?`Выпало ${lave(r.prize)} LAVE!`:'Сегодня без выигрыша — удача завтра!');await refresh();await load();}catch(e){toast((e as Error).message,'error');}finally{setBusy(false)}};
+  if(!data)return <Loading error={error} retry={load}/>;
+  return <section className="panel daily-wheel">
+    <div className="wheel-disc">🎡</div><h2>Колесо удачи</h2>
+    <p>Один бесплатный запуск каждый день. Можно выиграть от 0 до 50 LAVE.</p>
+    <div className="wheel-prizes">0 · 1 · 2 · 5 · 10 · 25 · 50 LAVE</div>
+    <button className="btn primary wide" disabled={!data.available||busy} onClick={()=>void spin()}>{busy?'Крутим…':data.available?'Крутить бесплатно':'Возвращайся завтра'}</button>
+    {!data.available&&<small className="hint">Сегодняшний результат: {data.prize===0?'0 LAVE':`${lave(data.prize??0)} LAVE`}</small>}
+  </section>;
+}
+
+interface PassStatus { level:number; xp:number; maxLevel:number; claimedCount:number; tiers:{free:boolean;premium:boolean;vip:boolean;premiumStars:number;vipStars:number}; rewards:{level:number;lave:number;available:boolean;claimed:boolean}[] }
+function OutfitPass() {
+  const { toast, refresh } = useStore();
+  const { data, error, load } = useRemote<PassStatus>('/api/pass');
+  const [busy,setBusy]=useState<number|null>(null);
+  const claim=async(level:number)=>{setBusy(level);try{const r=await request<{lave:number}>('POST','/api/pass/claim',{level});toast(r.lave>0?`Награда получена: ${lave(r.lave)} LAVE`:'Награда получена');await refresh();await load();}catch(e){toast((e as Error).message,'error');}finally{setBusy(null)}};
+  if(!data)return <Loading error={error} retry={load}/>;
+  return <section className="pass-wrap">
+    <div className="panel pass-hero"><div className="pvp-title"><b>OUTFIT PASS · СЕЗОН 01</b><span>БЕСПЛАТНЫЙ</span></div><strong>Уровень {data.level} / {data.maxLevel}</strong><p>Уровень пропуска растёт вместе с уровнем твоего аккаунта.</p><div className="pass-progress"><i style={{width:`${Math.min(100,data.level/data.maxLevel*100)}%`}}/></div><small>Получено наград: {data.claimedCount}</small></div>
+    <div className="pass-tiers"><article className="panel"><b>FREE</b><strong>0 ⭐</strong><small>Доступен всем</small></article><article className="panel locked"><b>PREMIUM</b><strong>{data.tiers.premiumStars} ⭐</strong><small>Дополнительная ветка</small><span>Скоро</span></article><article className="panel locked"><b>VIP</b><strong>{data.tiers.vipStars} ⭐</strong><small>Максимальная ветка</small><span>Скоро</span></article></div>
+    <h3>Награды FREE</h3>
+    <div className="pass-rewards">{data.rewards.map(r=><article className={`panel pass-reward ${r.claimed?'claimed':''}`} key={r.level}><div><small>УРОВЕНЬ {r.level}</small><b>{r.lave>0?`${r.lave} LAVE`:'—'}</b></div>{r.claimed?<span>Получено ✓</span>:r.available?<button className="btn primary small" disabled={busy!==null} onClick={()=>void claim(r.level)}>{busy===r.level?'…':'Забрать'}</button>:<span>{r.level>data.level?'🔒':'—'}</span>}</article>)}</div>
+    <p className="hint">Premium и VIP пока отображаются как закрытые ветки. Покупку за Telegram Stars подключу отдельным этапом, чтобы не списывать Stars до корректной проверки оплаты.</p>
+  </section>;
+}
+
 interface Shop {
   mode: 'off' | 'test' | 'live';
   products: { id: number; title: string; description: string; stars: number; itemId: number; owned: boolean }[];
@@ -111,6 +166,7 @@ const TX: Record<string, string> = {
   offline_income: 'Доход пока тебя не было', referral: 'Приглашённый друг', referral_welcome: 'Бонус за приглашение', upgrade_stake: 'Доплата в апгрейде',
   upgrade_win: 'Апгрейд: успех', upgrade_loss: 'Апгрейд: сгорело', upgrade_refund: 'Возврат после апгрейда', event: 'Событие', admin_grant: 'Начисление от команды',
   stars_purchase: 'Покупка за Stars', stars_refund: 'Возврат Stars',
+  outfit_rating_paid: 'Оценка чужого образа', outfit_rating_received: 'Оценка твоего образа', daily_wheel: 'Колесо удачи',
 };
 
 function History() {
@@ -144,7 +200,7 @@ export function Account() {
         </div>
       </div>
       <button type="button" className="btn wide" onClick={() => setEditing(true)}>Изменить внешность</button>
-      <Chips value={section} options={[['stats', 'Обзор'], ['rating', 'Рейтинг'], ['friends', 'Друзья'], ['shop', 'Магазин ⭐'], ['history', 'История']]} onChange={setSection} />
+      <Chips value={section} options={[['stats', 'Обзор'], ['rating', 'Топ'], ['outfits', 'Оценка образов'], ['wheel', 'Колесо'], ['pass', 'Outfit Pass'], ['friends', 'Друзья'], ['shop', 'Магазин ⭐'], ['history', 'История']]} onChange={setSection} />
       {section === 'stats' && <div className="stats">
         {stat('Баланс', `${lave(balance)} LAVE`)}{stat('Доход', `${rate(p.effectiveRate)} LAVE/сек`)}
         {stat('Стоимость коллекции', `${lave(p.collectionValue)} LAVE`)}{stat('Открыто кейсов', String(p.casesOpened))}
@@ -153,6 +209,9 @@ export function Account() {
         {stat('Слотов занято', `${Object.keys(slots ?? {}).length} из ${CATEGORIES.length}`)}{stat('Образов', String(state.outfits.length))}
       </div>}
       {section === 'rating' && <Rating />}
+      {section === 'outfits' && <OutfitRatings />}
+      {section === 'wheel' && <DailyWheel />}
+      {section === 'pass' && <OutfitPass />}
       {section === 'friends' && <Friends />}
       {section === 'shop' && <ShopSection />}
       {section === 'history' && <History />}
