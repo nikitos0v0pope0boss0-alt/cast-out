@@ -6,7 +6,7 @@
 
 :root {
   --bg: #0a0a0c; --surface: #131317; --surface2: #1b1b21; --line: #2a2a32; --text: #f1f0ea; --muted: #8e8e99;
-  --acid: #d8ff3e; --danger: #ff5d6e; --radius: 14px;
+  --acid: #3b82f6; --danger: #ff5d6e; --radius: 14px;
   --safe-top: calc(env(safe-area-inset-top, 0px) + var(--tg-content-safe-area-inset-top, 0px) + var(--tg-safe-area-inset-top, 0px));
   --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px));
   color-scheme: dark;
@@ -102,10 +102,10 @@ small { color: var(--muted); font-size: 11px; }
 .income strong { font: 800 30px/1.1 Display, sans-serif; color: var(--acid); font-variant-numeric: tabular-nums; }
 .income span { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .outfit-pill, .event-pill { font-size: 11px; font-weight: 600; border: 1px solid var(--line); background: #131317cc; border-radius: 99px; padding: 6px 11px; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.event-pill { color: var(--acid); border-color: #d8ff3e55; }
+.event-pill { color: var(--acid); border-color: #3b82f655; }
 .rail { position: absolute; right: 8px; top: 50%; transform: translateY(calc(-50% - 36px)); display: flex; flex-direction: column; gap: 5px; max-height: calc(100% - 96px); overflow-y: auto; scrollbar-width: none; }
 .rail-btn { width: 42px; height: 42px; flex-shrink: 0; display: grid; place-items: center; border-radius: 12px; background: #141419d9; border: 1px solid var(--line); color: var(--muted); }
-.rail-btn.on { color: var(--text); border-color: #d8ff3e88; box-shadow: inset 3px 0 0 var(--acid); }
+.rail-btn.on { color: var(--text); border-color: #3b82f688; box-shadow: inset 3px 0 0 var(--acid); }
 @media (max-height: 700px) { .rail { top: 8px; transform: none; display: grid; grid-template-columns: repeat(2, 42px); } }
 .home-bottom { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 8px; }
 .bonus, .free-banner { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: var(--radius); background: #141419ee; border: 1px solid var(--line); }
@@ -113,8 +113,8 @@ small { color: var(--muted); font-size: 11px; }
 .bonus b { font-variant-numeric: tabular-nums; }
 .bonus:disabled { color: var(--muted); }
 .bonus.ready { border-color: var(--acid); color: var(--acid); animation: pulse 2s infinite; }
-@keyframes pulse { 50% { box-shadow: 0 0 22px #d8ff3e44; } }
-.free-banner { justify-content: space-between; background: linear-gradient(100deg, #2c1f6e, #6a55d8); border-color: #b6a4ff; }
+@keyframes pulse { 50% { box-shadow: 0 0 22px #3b82f644; } }
+.free-banner { justify-content: space-between; background: linear-gradient(100deg, #1e2a4a, #2f4f8f); border-color: #b6a4ff; }
 .free-banner span { font: 800 12px Display, sans-serif; }
 
 /* кейсы */
@@ -321,12 +321,12 @@ body {
 
 /* ---- Стиль iOS: тёмная тема системного типа, сгруппированные списки, нижние вкладки ---- */
 :root {
-  --bg: #000000;
-  --surface: #1c1c1e;
-  --line: #38383a;
-  --acid: #0a84ff;
-  --muted: #8e8e93;
-  --text: #ffffff;
+  --bg: #0b1220;
+  --surface: #1a2232;
+  --line: #2c3850;
+  --acid: #1d4ed8;
+  --muted: #9aa4b8;
+  --text: #f5f7fb;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
 }
 body { background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
@@ -392,3 +392,5 @@ h2 { font-size: 20px; font-weight: 600; }
 .pass-point.gift { width: 40px; height: 40px; }
 .pass-point:disabled { opacity: .4; }
 .pass-contents { padding-left: 18px; margin: 8px 0 14px; line-height: 1.6; }
+.mult-custom { display: inline-flex; align-items: center; gap: 2px; padding: 0 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.mult-custom input { width: 52px; padding: 6px 0; background: transparent; border: 0; color: #fff; font: inherit; }

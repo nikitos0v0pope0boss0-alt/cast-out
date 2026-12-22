@@ -26,7 +26,7 @@ export function Upgrader() {
   const [stake, setStake] = useState(0);
   const [picker, setPicker] = useState<'source' | 'target' | null>(null);
   const [rarity, setRarity] = useState<Rarity | 'all'>('all');
-  const [multiplier, setMultiplier] = useState<3 | 5 | 10>(3);
+  const [multiplier, setMultiplier] = useState<number>(3);
   const [quote, setQuote] = useState<UpgradeQuote | null>(null);
   const [problem, setProblem] = useState('');
   const [phase, setPhase] = useState<'idle' | 'spin' | 'done'>('idle');
@@ -108,7 +108,7 @@ export function Upgrader() {
             equipped={state.outfits.some((f) => Object.values(f.slots).includes(o.id))} onClick={() => { setSource(o.id); setTarget(null); setStake(0); setPicker(null); }} />)}</div>}
       </Sheet>}
       {picker === 'target' && <Sheet title="Желаемый предмет" onClose={() => setPicker(null)}>
-        <div className="multiplier-picks"><span>Цель по стоимости</span>{([3,5,10] as const).map(m=><button type="button" key={m} className={multiplier===m?'active':''} onClick={()=>setMultiplier(m)}>x{m}</button>)}</div>
+        <div className="multiplier-picks"><span>Цель по стоимости</span>{[2,3,5,10].map(m=><button type="button" key={m} className={multiplier===m?'active':''} onClick={()=>setMultiplier(m)}>x{m}</button>)}<label className="mult-custom"><span>x</span><input type="number" min={1.5} max={10} step={0.5} value={multiplier} aria-label="Свой множитель" onChange={(e)=>{const v=Number(e.target.value); if(v>=1.5&&v<=10) setMultiplier(v);}} /></label></div>
         <Chips value={rarity} options={[['all', 'Все'], ...RARITIES.map((r) => [r, catalog.rarities[r].label] as [Rarity, string])]} onChange={setRarity} />
         {targets.length === 0 ? <div className="empty"><p>Нет более дорогих вещей этой редкости.</p></div>
           : <div className="grid">{targets.map((i) => {
