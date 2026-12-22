@@ -8,9 +8,9 @@ import { useStore } from '../store.tsx';
 type Mode='dice'|'clicker';
 type Room={id:number;mode:Mode;status:string;creatorId:number;opponentId:number|null;creatorNickname:string;opponentNickname:string|null;creatorItem:{name:string;value:number}|null;opponentItem:{name:string;value:number}|null;creatorRoll:number|null;opponentRoll:number|null;creatorClicks:number;opponentClicks:number;startedAt:string|null;endsAt:string|null;winnerId:number|null;rounds:number;isCreator:boolean;myClicks:number;canJoin?:boolean};
 
-export function Pvp(){
+export function Pvp({ initialMode = 'dice' }: { initialMode?: Mode }){
   const {state,items,refresh,toast}=useStore();
-  const [mode,setMode]=useState<Mode>('dice');
+  const [mode,setMode]=useState<Mode>(initialMode);
   const [rooms,setRooms]=useState<Room[]>([]);
   const [mine,setMine]=useState<Room[]>([]);
   const [selected,setSelected]=useState<number|null>(null);

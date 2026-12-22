@@ -5,7 +5,7 @@ import type { Worn } from './three/character.ts';
 
 export type Tab = 'home' | 'games' | 'collection' | 'outfits' | 'account';
 /** Внутри вкладки «Игры»: список, кейсы или апгрейдер. */
-export type GameView = 'menu' | 'cases' | 'upgrader';
+export type GameView = 'menu' | 'cases' | 'upgrader' | 'dice' | 'tapper' | 'rate';
 
 interface Store {
   catalog: Catalog;
