@@ -45,6 +45,26 @@ function Events() {
   );
 }
 
+interface Post { id: number; title: string; body: string; imageUrl: string | null; createdAt: string }
+
+/** Лента новостей: посты, которые публикует админ. */
+function Feed() {
+  const [posts, setPosts] = useState<Post[]>([]);
+  useEffect(() => { request<Post[]>('GET', '/api/posts').then(setPosts).catch(() => {}); }, []);
+  return (
+    <section className="feed" aria-label="Новости">
+      <h2>Новости</h2>
+      {posts.length === 0 && <p className="feed-empty">Пока тут пусто. Новости появятся здесь.</p>}
+      {posts.map((p) => <article key={p.id} className="post-card">
+        {p.imageUrl && <img src={p.imageUrl} alt="" loading="lazy" />}
+        <b>{p.title}</b>
+        {p.body && <p>{p.body}</p>}
+        <small>{date(p.createdAt)}</small>
+      </article>)}
+    </section>
+  );
+}
+
 export function Home() {
   const { state, worn, act, busy, go, catalog } = useStore();
   const [slot, setSlot] = useState<Category | null>(null);
@@ -67,10 +87,7 @@ export function Home() {
         {CATEGORIES.map((c) => <button type="button" key={c} aria-label={CATEGORY_LABELS[c]} title={CATEGORY_LABELS[c]} data-slot={c}
           className={active?.slots[c] ? 'rail-btn on' : 'rail-btn'} onClick={() => setSlot(c)}><Icon name={c} /></button>)}
       </nav>
-      <section className="feed" aria-label="Новости">
-        <h2>Новости</h2>
-        <p className="feed-empty">Пока тут пусто. Новости и посты появятся здесь.</p>
-      </section>
+      <Feed />
       <div className="home-bottom">
         {p.freeCases > 0 && freeCase && <button type="button" className="free-banner" onClick={() => go('cases')}><b>Бесплатный кейс ждёт</b><span>{freeCase.name} →</span></button>}
         <Bonus />

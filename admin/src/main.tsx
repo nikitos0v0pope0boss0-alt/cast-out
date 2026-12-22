@@ -3,13 +3,14 @@ import { createRoot } from 'react-dom/client';
 import { ApiError, api, hasToken, lave, setToken } from './api.ts';
 import { Cases } from './Cases.tsx';
 import { Events } from './Events.tsx';
+import { Posts } from './Posts.tsx';
 import { Items } from './Items.tsx';
 import { Payments, Transactions } from './Money.tsx';
 import { Players } from './Players.tsx';
 import { Settings } from './Settings.tsx';
 import { NotifyProvider, useNotify } from './ui.tsx';
 
-const PAGES = { stats: ['Обзор', Stats], items: ['Предметы', Items], cases: ['Кейсы', Cases], players: ['Игроки', Players], tx: ['Транзакции', Transactions], pay: ['Платежи', Payments], events: ['События', Events], settings: ['Настройки', Settings] } as const;
+const PAGES = { stats: ['Обзор', Stats], items: ['Предметы', Items], cases: ['Кейсы', Cases], players: ['Игроки', Players], tx: ['Транзакции', Transactions], pay: ['Платежи', Payments], events: ['События', Events], posts: ['Посты', Posts], settings: ['Настройки', Settings] } as const;
 type Page = keyof typeof PAGES;
 
 function Stats() {

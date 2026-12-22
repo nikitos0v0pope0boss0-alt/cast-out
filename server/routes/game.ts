@@ -1,3 +1,4 @@
+import { listPosts } from '../services/posts.ts';
 import { z } from 'zod';
 import { CATEGORIES } from '../../shared/domain.ts';
 import type { App } from '../app.ts';
@@ -40,6 +41,7 @@ export function gameRoutes({ router, db, env, bot, limits }: App) {
   router.add('GET', '/api/state', 'user', ({ userId }) => getState(db, userId));
 
   // PvP: вещи блокируются активной комнатой и передаются победителю транзакционно.
+  router.add('GET', '/api/posts', 'user', () => listPosts(db));
   router.add('GET', '/api/rooms', 'user', ({ userId }) => listRooms(db, userId));
   router.add('GET', '/api/rooms/mine', 'user', ({ userId }) => myRooms(db, userId));
   router.add('POST', '/api/rooms', 'user', ({ userId, body }) => {

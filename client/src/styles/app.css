@@ -394,3 +394,7 @@ h2 { font-size: 20px; font-weight: 600; }
 .pass-contents { padding-left: 18px; margin: 8px 0 14px; line-height: 1.6; }
 .mult-custom { display: inline-flex; align-items: center; gap: 2px; padding: 0 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
 .mult-custom input { width: 52px; padding: 6px 0; background: transparent; border: 0; color: #fff; font: inherit; }
+.post-card { margin-top: 10px; padding: 12px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); display: grid; gap: 6px; }
+.post-card img { width: 100%; border-radius: 12px; max-height: 220px; object-fit: cover; }
+.post-card p { color: var(--muted); white-space: pre-line; }
+.post-card small { color: var(--muted); }

@@ -442,3 +442,14 @@ test('пасс: треки и подписка, колесо раз в 12 час
   const status = await ok('GET', '/api/wheel', { token: p.token });
   assert.equal(status.available, false);
 });
+
+test('посты: админ публикует, игрок видит только опубликованные', async () => {
+  const p = await player();
+  const shown = await admin('POST', '/posts', { title: 'Обновление 3.0', body: 'Пасс и колесо', published: true });
+  const hidden = await admin('POST', '/posts', { title: 'Черновик', body: '', published: false });
+  const feed = await ok<any[]>('GET', '/api/posts', { token: p.token });
+  assert.ok(feed.some((x) => x.id === shown.id), 'опубликованный пост в ленте');
+  assert.ok(!feed.some((x) => x.id === hidden.id), 'черновик не виден игроку');
+  await admin('DELETE', `/posts/${shown.id}`);
+  assert.ok(!(await ok<any[]>('GET', '/api/posts', { token: p.token })).some((x) => x.id === shown.id));
+});

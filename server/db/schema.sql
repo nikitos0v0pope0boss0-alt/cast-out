@@ -306,3 +306,15 @@ CREATE TABLE IF NOT EXISTS wheel_spins (
   created_at timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS wheel_spins_user_idx ON wheel_spins (user_id, created_at DESC);
+
+-- Посты и новости для ленты на главной. Публикует админ.
+CREATE TABLE IF NOT EXISTS posts (
+  id serial PRIMARY KEY,
+  title text NOT NULL CHECK (length(title) BETWEEN 1 AND 120),
+  body text NOT NULL DEFAULT '' CHECK (length(body) <= 4000),
+  image_url text,
+  published boolean NOT NULL DEFAULT true,
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS posts_created_idx ON posts (created_at DESC) WHERE published;
+

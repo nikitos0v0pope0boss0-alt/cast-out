@@ -1,3 +1,4 @@
+import { adminCreatePost, adminDeletePost, adminListPosts } from '../services/posts.ts';
 import { setPassTier } from '../services/pass.ts';
 import { z } from 'zod';
 import type { App } from '../app.ts';
@@ -34,6 +35,12 @@ export function adminRoutes({ router, db, env, bot }: App) {
     const b = z.object({ tier: z.enum(['free', 'silver', 'gold']) }).parse(body);
     return setPassTier(db, id.parse(params.id), b.tier);
   });
+  router.add('GET', '/api/admin/posts', A, ({ }) => adminListPosts(db));
+  router.add('POST', '/api/admin/posts', A, ({ body }) => {
+    const b = z.object({ title: z.string().max(120), body: z.string().max(4000).default(''), imageUrl: z.string().url().nullable().optional(), published: z.boolean().default(true) }).parse(body);
+    return adminCreatePost(db, b);
+  });
+  router.add('DELETE', '/api/admin/posts/:id', A, ({ params }) => adminDeletePost(db, id.parse(params.id)));
   router.add('DELETE', '/api/admin/players/:id/items/:item', A, async ({ params }) => {
     await admin.revokeItem(db, id.parse(params.id), id.parse(params.item)); return { ok: true };
   });
