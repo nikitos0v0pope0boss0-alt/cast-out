@@ -95,7 +95,7 @@ function DailyWheel() {
   if(!data)return <Loading error={error} retry={load}/>;
   return <section className="panel daily-wheel">
     <div className="wheel-disc">🎡</div><h2>Колесо удачи</h2>
-    <p>Один запуск раз в 12 часов. Шанс на ноль — 50%, от 10 до 1000 LAVE — 30%, от 1000 до 10000 LAVE — 20%.</p>
+    <p>Один запуск раз в 12 часов. Ноль — 50%, от 10 до 1000 LAVE — 30%, от 1000 до 10000 LAVE — 19,9%, джекпот от 100 000 LAVE — 0,1%.</p>
     <button className="btn primary wide" disabled={!data.available||busy} onClick={()=>void spin()}>{busy?'Крутим…':data.available?'Крутить бесплатно':`Следующая попытка: ${date(data.availableAt)}`}</button>
   </section>;
 }

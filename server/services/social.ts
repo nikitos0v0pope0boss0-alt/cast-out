@@ -51,14 +51,16 @@ export async function rateOutfit(db: Db, voterId: number, outfitId: number) {
 }
 
 // Колесо раз в 12 часов. Призы в милли-LAVE (1000 = 1 LAVE).
-// 50% — ноль, 30% — от 10 до 1000 LAVE, 20% — от 1000 до 10000 LAVE.
+// 50% — ноль, 30% — от 10 до 1000 LAVE, 19.9% — от 1000 до 10000 LAVE,
+// 0.1% — джекпот от 100000 до 1000000 LAVE.
 const WHEEL_COOLDOWN_MS = 12 * 60 * 60 * 1000;
 const UNIT_LAVE = 1000;
 export function rollWheelPrize(): number {
-  const r = randomInt(100);
-  if (r < 50) return 0;
-  if (r < 80) return (10 + randomInt(991)) * UNIT_LAVE;
-  return (1000 + randomInt(9001)) * UNIT_LAVE;
+  const r = randomInt(1000);
+  if (r < 500) return 0;
+  if (r < 800) return (10 + randomInt(991)) * UNIT_LAVE;
+  if (r < 999) return (1000 + randomInt(9001)) * UNIT_LAVE;
+  return (100_000 + randomInt(900_001)) * UNIT_LAVE;
 }
 
 export async function wheelStatus(db: Db, userId: number) {
