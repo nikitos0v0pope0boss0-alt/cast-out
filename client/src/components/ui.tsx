@@ -3,6 +3,7 @@ import { CATEGORY_LABELS, type CaseDef, type Category, type ItemDef, type OwnedI
 import { lave, rate } from '../format.ts';
 import { useStore } from '../store.tsx';
 import { itemImage } from '../three/thumbs.ts';
+import { ItemViewer } from '../three/ItemModel.tsx';
 
 const PATHS: Record<string, string> = {
   home: 'M4 11 12 4l8 7v9h-5v-6H9v6H4z', cases: 'M3 8 12 4l9 4v9l-9 4-9-4zM3 8l9 4 9-4M12 12v9',
@@ -97,7 +98,7 @@ export function ItemSheet({ itemId, onClose }: { itemId: number; onClose: () => 
 
   return (
     <Sheet title={item.brand} onClose={onClose}>
-      <div className={`detail-art r-${item.rarity}`} style={rarityVar(rarity.color)}><ItemImage item={item} /><span className="badge">{rarity.label}</span></div>
+      <div className={`detail-art r-${item.rarity}`} style={rarityVar(rarity.color)}><ItemViewer item={item} /><span className="badge">{rarity.label}</span></div>
       {item.assetStatus === 'pending' && <p className="asset-note">Фото ожидается: показан приближённый вид по описанию вещи.</p>}
       <h3 className="detail-name">{item.name}</h3>
       <dl className="specs">

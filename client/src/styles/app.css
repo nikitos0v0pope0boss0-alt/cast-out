@@ -420,3 +420,7 @@ h2 { font-size: 20px; font-weight: 600; }
   background: linear-gradient(160deg, rgba(255,255,255,.14), rgba(255,255,255,.02) 40%, rgba(30,58,138,.35)), #1a2232;
   -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
 }
+
+.item-model-wrap{position:relative}
+.item-model-wrap .item-img{position:absolute;inset:0;margin:auto}
+.item-model{width:100%;cursor:grab}

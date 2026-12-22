@@ -1,0 +1,1498 @@
+{
+ "puma-x-alexander-mcqueen-2006": {
+  "male": "/models/items/puma-x-alexander-mcqueen-2006_male.glb",
+  "female": "/models/items/puma-x-alexander-mcqueen-2006_female.glb"
+ },
+ "new-balance-teddy-santis-990v6": {
+  "male": "/models/items/new-balance-teddy-santis-990v6_male.glb",
+  "female": "/models/items/new-balance-teddy-santis-990v6_female.glb"
+ },
+ "jordan-dior-jordan-1": {
+  "male": "/models/items/jordan-dior-jordan-1_male.glb",
+  "female": "/models/items/jordan-dior-jordan-1_female.glb"
+ },
+ "jordan-eminem-jordan-4": {
+  "male": "/models/items/jordan-eminem-jordan-4_male.glb",
+  "female": "/models/items/jordan-eminem-jordan-4_female.glb"
+ },
+ "converse-x-off-white": {
+  "male": "/models/items/converse-x-off-white_male.glb",
+  "female": "/models/items/converse-x-off-white_female.glb"
+ },
+ "burberry-trench-coat": {
+  "male": "/models/items/burberry-trench-coat_male.glb",
+  "female": "/models/items/burberry-trench-coat_female.glb"
+ },
+ "burberry-scarf": {
+  "male": "/models/items/burberry-scarf_male.glb",
+  "female": "/models/items/burberry-scarf_female.glb"
+ },
+ "chanel-classic-flap-bag": {
+  "male": "/models/items/chanel-classic-flap-bag_male.glb",
+  "female": "/models/items/chanel-classic-flap-bag_female.glb"
+ },
+ "dior-saddle-bag": {
+  "male": "/models/items/dior-saddle-bag_male.glb",
+  "female": "/models/items/dior-saddle-bag_female.glb"
+ },
+ "prada-re-edition-2005-bag": {
+  "male": "/models/items/prada-re-edition-2005-bag_male.glb",
+  "female": "/models/items/prada-re-edition-2005-bag_female.glb"
+ },
+ "saint-laurent-le-5-7-bag": {
+  "male": "/models/items/saint-laurent-le-5-7-bag_male.glb",
+  "female": "/models/items/saint-laurent-le-5-7-bag_female.glb"
+ },
+ "cartier-love-bracelet": {
+  "male": "/models/items/cartier-love-bracelet_male.glb",
+  "female": "/models/items/cartier-love-bracelet_female.glb"
+ },
+ "tiffany-hardwear-link-necklace": {
+  "male": "/models/items/tiffany-hardwear-link-necklace_male.glb",
+  "female": "/models/items/tiffany-hardwear-link-necklace_female.glb"
+ },
+ "bvlgari-serpenti-viper-ring": {
+  "male": "/models/items/bvlgari-serpenti-viper-ring_male.glb",
+  "female": "/models/items/bvlgari-serpenti-viper-ring_female.glb"
+ },
+ "gucci-horsebit-1955-mini-bag": {
+  "male": "/models/items/gucci-horsebit-1955-mini-bag_male.glb",
+  "female": "/models/items/gucci-horsebit-1955-mini-bag_female.glb"
+ },
+ "puma-suede-classic": {
+  "male": "/models/items/puma-suede-classic_male.glb",
+  "female": "/models/items/puma-suede-classic_female.glb"
+ },
+ "new-balance-574": {
+  "male": "/models/items/new-balance-574_male.glb",
+  "female": "/models/items/new-balance-574_female.glb"
+ },
+ "vans-authentic": {
+  "male": "/models/items/vans-authentic_male.glb",
+  "female": "/models/items/vans-authentic_female.glb"
+ },
+ "champion-script-logo-sweatshirt": {
+  "male": "/models/items/champion-script-logo-sweatshirt_male.glb",
+  "female": "/models/items/champion-script-logo-sweatshirt_female.glb"
+ },
+ "fila-original-fitness": {
+  "male": "/models/items/fila-original-fitness_male.glb",
+  "female": "/models/items/fila-original-fitness_female.glb"
+ },
+ "dickies-women-s-874-work-pants": {
+  "male": "/models/items/dickies-women-s-874-work-pants_male.glb",
+  "female": "/models/items/dickies-women-s-874-work-pants_female.glb"
+ },
+ "carhartt-wip-women-s-og-detroit-jacket": {
+  "male": "/models/items/carhartt-wip-women-s-og-detroit-jacket_male.glb",
+  "female": "/models/items/carhartt-wip-women-s-og-detroit-jacket_female.glb"
+ },
+ "new-balance-530-zhenskaya-rascvetka": {
+  "male": "/models/items/new-balance-530-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/new-balance-530-zhenskaya-rascvetka_female.glb"
+ },
+ "pandora-me-snake-chain-bracelet": {
+  "male": "/models/items/pandora-me-snake-chain-bracelet_male.glb",
+  "female": "/models/items/pandora-me-snake-chain-bracelet_female.glb"
+ },
+ "asics-gel-sonoma-15-50": {
+  "male": "/models/items/asics-gel-sonoma-15-50_male.glb",
+  "female": "/models/items/asics-gel-sonoma-15-50_female.glb"
+ },
+ "under-armour-unstoppable-jacket": {
+  "male": "/models/items/under-armour-unstoppable-jacket_male.glb",
+  "female": "/models/items/under-armour-unstoppable-jacket_female.glb"
+ },
+ "under-armour-launch-shorts": {
+  "male": "/models/items/under-armour-launch-shorts_male.glb",
+  "female": "/models/items/under-armour-launch-shorts_female.glb"
+ },
+ "champion-coach-jacket": {
+  "male": "/models/items/champion-coach-jacket_male.glb",
+  "female": "/models/items/champion-coach-jacket_female.glb"
+ },
+ "champion-terry-shorts": {
+  "male": "/models/items/champion-terry-shorts_male.glb",
+  "female": "/models/items/champion-terry-shorts_female.glb"
+ },
+ "salomon-xt-4-og": {
+  "male": "/models/items/salomon-xt-4-og_male.glb",
+  "female": "/models/items/salomon-xt-4-og_female.glb"
+ },
+ "salomon-quest-4d-gtx": {
+  "male": "/models/items/salomon-quest-4d-gtx_male.glb",
+  "female": "/models/items/salomon-quest-4d-gtx_female.glb"
+ },
+ "salomon-cross-hike-2": {
+  "male": "/models/items/salomon-cross-hike-2_male.glb",
+  "female": "/models/items/salomon-cross-hike-2_female.glb"
+ },
+ "the-north-face-women-s-1996-retro-nuptse-jacket": {
+  "male": "/models/items/the-north-face-women-s-1996-retro-nuptse-jacket_male.glb",
+  "female": "/models/items/the-north-face-women-s-1996-retro-nuptse-jacket_female.glb"
+ },
+ "patagonia-women-s-better-sweater-fleece": {
+  "male": "/models/items/patagonia-women-s-better-sweater-fleece_male.glb",
+  "female": "/models/items/patagonia-women-s-better-sweater-fleece_female.glb"
+ },
+ "salomon-xt-6-zhenskaya-rascvetka": {
+  "male": "/models/items/salomon-xt-6-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/salomon-xt-6-zhenskaya-rascvetka_female.glb"
+ },
+ "oakley-frogskins-sunglasses": {
+  "male": "/models/items/oakley-frogskins-sunglasses_male.glb",
+  "female": "/models/items/oakley-frogskins-sunglasses_female.glb"
+ },
+ "champion-reverse-weave-hoodie": {
+  "male": "/models/items/champion-reverse-weave-hoodie_male.glb",
+  "female": "/models/items/champion-reverse-weave-hoodie_female.glb"
+ },
+ "fila-heritage-track-jacket": {
+  "male": "/models/items/fila-heritage-track-jacket_male.glb",
+  "female": "/models/items/fila-heritage-track-jacket_female.glb"
+ },
+ "fila-settanta-track-top": {
+  "male": "/models/items/fila-settanta-track-top_male.glb",
+  "female": "/models/items/fila-settanta-track-top_female.glb"
+ },
+ "mizuno-wave-rider-10": {
+  "male": "/models/items/mizuno-wave-rider-10_male.glb",
+  "female": "/models/items/mizuno-wave-rider-10_female.glb"
+ },
+ "vans-slip-on": {
+  "male": "/models/items/vans-slip-on_male.glb",
+  "female": "/models/items/vans-slip-on_female.glb"
+ },
+ "ralph-lauren-women-s-cable-knit-cardigan": {
+  "male": "/models/items/ralph-lauren-women-s-cable-knit-cardigan_male.glb",
+  "female": "/models/items/ralph-lauren-women-s-cable-knit-cardigan_female.glb"
+ },
+ "barbour-beadnell-wax-jacket": {
+  "male": "/models/items/barbour-beadnell-wax-jacket_male.glb",
+  "female": "/models/items/barbour-beadnell-wax-jacket_female.glb"
+ },
+ "hunter-original-tall-boots": {
+  "male": "/models/items/hunter-original-tall-boots_male.glb",
+  "female": "/models/items/hunter-original-tall-boots_female.glb"
+ },
+ "pandora-moments-bangle": {
+  "male": "/models/items/pandora-moments-bangle_male.glb",
+  "female": "/models/items/pandora-moments-bangle_female.glb"
+ },
+ "puma-rs-x": {
+  "male": "/models/items/puma-rs-x_male.glb",
+  "female": "/models/items/puma-rs-x_female.glb"
+ },
+ "new-balance-990v6": {
+  "male": "/models/items/new-balance-990v6_male.glb",
+  "female": "/models/items/new-balance-990v6_female.glb"
+ },
+ "asics-gel-nyc": {
+  "male": "/models/items/asics-gel-nyc_male.glb",
+  "female": "/models/items/asics-gel-nyc_female.glb"
+ },
+ "converse-chuck-70-low": {
+  "male": "/models/items/converse-chuck-70-low_male.glb",
+  "female": "/models/items/converse-chuck-70-low_female.glb"
+ },
+ "champion-powerblend-hoodie": {
+  "male": "/models/items/champion-powerblend-hoodie_male.glb",
+  "female": "/models/items/champion-powerblend-hoodie_female.glb"
+ },
+ "under-armour-hovr-sonic": {
+  "male": "/models/items/under-armour-hovr-sonic_male.glb",
+  "female": "/models/items/under-armour-hovr-sonic_female.glb"
+ },
+ "nike-air-force-1": {
+  "male": "/models/items/nike-air-force-1_male.glb",
+  "female": "/models/items/nike-air-force-1_female.glb"
+ },
+ "apple-x-herm-s-double-tour-style-watch-strap": {
+  "male": "/models/items/apple-x-herm-s-double-tour-style-watch-strap_male.glb",
+  "female": "/models/items/apple-x-herm-s-double-tour-style-watch-strap_female.glb"
+ },
+ "nike-tech-fleece-women-s-hoodie": {
+  "male": "/models/items/nike-tech-fleece-women-s-hoodie_male.glb",
+  "female": "/models/items/nike-tech-fleece-women-s-hoodie_female.glb"
+ },
+ "adidas-originals-women-s-track-pants": {
+  "male": "/models/items/adidas-originals-women-s-track-pants_male.glb",
+  "female": "/models/items/adidas-originals-women-s-track-pants_female.glb"
+ },
+ "gentle-monster-lang-sunglasses": {
+  "male": "/models/items/gentle-monster-lang-sunglasses_male.glb",
+  "female": "/models/items/gentle-monster-lang-sunglasses_female.glb"
+ },
+ "under-armour-project-rock-1": {
+  "male": "/models/items/under-armour-project-rock-1_male.glb",
+  "female": "/models/items/under-armour-project-rock-1_female.glb"
+ },
+ "under-armour-project-rock-bsr": {
+  "male": "/models/items/under-armour-project-rock-bsr_male.glb",
+  "female": "/models/items/under-armour-project-rock-bsr_female.glb"
+ },
+ "under-armour-spawn-5": {
+  "male": "/models/items/under-armour-spawn-5_male.glb",
+  "female": "/models/items/under-armour-spawn-5_female.glb"
+ },
+ "under-armour-anatomix-spawn": {
+  "male": "/models/items/under-armour-anatomix-spawn_male.glb",
+  "female": "/models/items/under-armour-anatomix-spawn_female.glb"
+ },
+ "under-armour-drive-4": {
+  "male": "/models/items/under-armour-drive-4_male.glb",
+  "female": "/models/items/under-armour-drive-4_female.glb"
+ },
+ "under-armour-highlight-mc": {
+  "male": "/models/items/under-armour-highlight-mc_male.glb",
+  "female": "/models/items/under-armour-highlight-mc_female.glb"
+ },
+ "under-armour-clone-magnetico": {
+  "male": "/models/items/under-armour-clone-magnetico_male.glb",
+  "female": "/models/items/under-armour-clone-magnetico_female.glb"
+ },
+ "under-armour-rush-leggings": {
+  "male": "/models/items/under-armour-rush-leggings_male.glb",
+  "female": "/models/items/under-armour-rush-leggings_female.glb"
+ },
+ "under-armour-tech-2-0-tee": {
+  "male": "/models/items/under-armour-tech-2-0-tee_male.glb",
+  "female": "/models/items/under-armour-tech-2-0-tee_female.glb"
+ },
+ "under-armour-project-rock-6": {
+  "male": "/models/items/under-armour-project-rock-6_male.glb",
+  "female": "/models/items/under-armour-project-rock-6_female.glb"
+ },
+ "champion-mesh-basketball-shorts": {
+  "male": "/models/items/champion-mesh-basketball-shorts_male.glb",
+  "female": "/models/items/champion-mesh-basketball-shorts_female.glb"
+ },
+ "nike-pro-women-s-dri-fit-leggings": {
+  "male": "/models/items/nike-pro-women-s-dri-fit-leggings_male.glb",
+  "female": "/models/items/nike-pro-women-s-dri-fit-leggings_female.glb"
+ },
+ "gymshark-vital-seamless-2-0-leggings": {
+  "male": "/models/items/gymshark-vital-seamless-2-0-leggings_male.glb",
+  "female": "/models/items/gymshark-vital-seamless-2-0-leggings_female.glb"
+ },
+ "adidas-dropset-trainer-zhenskaya-rascvetka": {
+  "male": "/models/items/adidas-dropset-trainer-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/adidas-dropset-trainer-zhenskaya-rascvetka_female.glb"
+ },
+ "swarovski-dextera-hoop-earrings": {
+  "male": "/models/items/swarovski-dextera-hoop-earrings_male.glb",
+  "female": "/models/items/swarovski-dextera-hoop-earrings_female.glb"
+ },
+ "converse-golf-wang-one-star": {
+  "male": "/models/items/converse-golf-wang-one-star_male.glb",
+  "female": "/models/items/converse-golf-wang-one-star_female.glb"
+ },
+ "converse-tyler-the-creator-chuck-70": {
+  "male": "/models/items/converse-tyler-the-creator-chuck-70_male.glb",
+  "female": "/models/items/converse-tyler-the-creator-chuck-70_female.glb"
+ },
+ "vans-x-metallica": {
+  "male": "/models/items/vans-x-metallica_male.glb",
+  "female": "/models/items/vans-x-metallica_female.glb"
+ },
+ "vans-x-gallery-dept": {
+  "male": "/models/items/vans-x-gallery-dept_male.glb",
+  "female": "/models/items/vans-x-gallery-dept_female.glb"
+ },
+ "fila-f-13": {
+  "male": "/models/items/fila-f-13_male.glb",
+  "female": "/models/items/fila-f-13_female.glb"
+ },
+ "thrasher-hoodie": {
+  "male": "/models/items/thrasher-hoodie_male.glb",
+  "female": "/models/items/thrasher-hoodie_female.glb"
+ },
+ "thrasher-tee": {
+  "male": "/models/items/thrasher-tee_male.glb",
+  "female": "/models/items/thrasher-tee_female.glb"
+ },
+ "miu-miu-satin-ballerinas": {
+  "male": "/models/items/miu-miu-satin-ballerinas_male.glb",
+  "female": "/models/items/miu-miu-satin-ballerinas_female.glb"
+ },
+ "vivienne-westwood-orb-logo-baby-tee": {
+  "male": "/models/items/vivienne-westwood-orb-logo-baby-tee_male.glb",
+  "female": "/models/items/vivienne-westwood-orb-logo-baby-tee_female.glb"
+ },
+ "diesel-1dr-bag": {
+  "male": "/models/items/diesel-1dr-bag_male.glb",
+  "female": "/models/items/diesel-1dr-bag_female.glb"
+ },
+ "chrome-hearts-cross-pendant": {
+  "male": "/models/items/chrome-hearts-cross-pendant_male.glb",
+  "female": "/models/items/chrome-hearts-cross-pendant_female.glb"
+ },
+ "new-balance-550": {
+  "male": "/models/items/new-balance-550_male.glb",
+  "female": "/models/items/new-balance-550_female.glb"
+ },
+ "jordan-air-jordan-1-low": {
+  "male": "/models/items/jordan-air-jordan-1-low_male.glb",
+  "female": "/models/items/jordan-air-jordan-1-low_female.glb"
+ },
+ "vans-old-skool": {
+  "male": "/models/items/vans-old-skool_male.glb",
+  "female": "/models/items/vans-old-skool_female.glb"
+ },
+ "converse-chuck-taylor-all-star-hi": {
+  "male": "/models/items/converse-chuck-taylor-all-star-hi_male.glb",
+  "female": "/models/items/converse-chuck-taylor-all-star-hi_female.glb"
+ },
+ "champion-classic-logo-tee": {
+  "male": "/models/items/champion-classic-logo-tee_male.glb",
+  "female": "/models/items/champion-classic-logo-tee_female.glb"
+ },
+ "fila-disruptor-ii": {
+  "male": "/models/items/fila-disruptor-ii_male.glb",
+  "female": "/models/items/fila-disruptor-ii_female.glb"
+ },
+ "nike-dunk-low-zhenskaya-rascvetka": {
+  "male": "/models/items/nike-dunk-low-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/nike-dunk-low-zhenskaya-rascvetka_female.glb"
+ },
+ "adidas-originals-samba-og-zhenskaya-rascvetka": {
+  "male": "/models/items/adidas-originals-samba-og-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/adidas-originals-samba-og-zhenskaya-rascvetka_female.glb"
+ },
+ "levi-s-501-90s-jeans-zhenskaya-model": {
+  "male": "/models/items/levi-s-501-90s-jeans-zhenskaya-model_male.glb",
+  "female": "/models/items/levi-s-501-90s-jeans-zhenskaya-model_female.glb"
+ },
+ "pandora-sparkling-crown-ring": {
+  "male": "/models/items/pandora-sparkling-crown-ring_male.glb",
+  "female": "/models/items/pandora-sparkling-crown-ring_female.glb"
+ },
+ "asics-gel-lyte-iii": {
+  "male": "/models/items/asics-gel-lyte-iii_male.glb",
+  "female": "/models/items/asics-gel-lyte-iii_female.glb"
+ },
+ "converse-chuck-70-hi": {
+  "male": "/models/items/converse-chuck-70-hi_male.glb",
+  "female": "/models/items/converse-chuck-70-hi_female.glb"
+ },
+ "champion-reverse-weave-crewneck": {
+  "male": "/models/items/champion-reverse-weave-crewneck_male.glb",
+  "female": "/models/items/champion-reverse-weave-crewneck_female.glb"
+ },
+ "champion-x-n-hoolywood": {
+  "male": "/models/items/champion-x-n-hoolywood_male.glb",
+  "female": "/models/items/champion-x-n-hoolywood_female.glb"
+ },
+ "champion-japan-reverse-weave": {
+  "male": "/models/items/champion-japan-reverse-weave_male.glb",
+  "female": "/models/items/champion-japan-reverse-weave_female.glb"
+ },
+ "fila-x-fendi": {
+  "male": "/models/items/fila-x-fendi_male.glb",
+  "female": "/models/items/fila-x-fendi_female.glb"
+ },
+ "fila-x-haider-ackermann": {
+  "male": "/models/items/fila-x-haider-ackermann_male.glb",
+  "female": "/models/items/fila-x-haider-ackermann_female.glb"
+ },
+ "fila-x-msgm": {
+  "male": "/models/items/fila-x-msgm_male.glb",
+  "female": "/models/items/fila-x-msgm_female.glb"
+ },
+ "salomon-mm6-acs-pro": {
+  "male": "/models/items/salomon-mm6-acs-pro_male.glb",
+  "female": "/models/items/salomon-mm6-acs-pro_female.glb"
+ },
+ "salomon-the-broken-arm-xt-quest": {
+  "male": "/models/items/salomon-the-broken-arm-xt-quest_male.glb",
+  "female": "/models/items/salomon-the-broken-arm-xt-quest_female.glb"
+ },
+ "salomon-11-by-boris-bidjan-saberi-bamba": {
+  "male": "/models/items/salomon-11-by-boris-bidjan-saberi-bamba_male.glb",
+  "female": "/models/items/salomon-11-by-boris-bidjan-saberi-bamba_female.glb"
+ },
+ "salomon-s-lab-genesis": {
+  "male": "/models/items/salomon-s-lab-genesis_male.glb",
+  "female": "/models/items/salomon-s-lab-genesis_female.glb"
+ },
+ "salomon-xa-alpine-2": {
+  "male": "/models/items/salomon-xa-alpine-2_male.glb",
+  "female": "/models/items/salomon-xa-alpine-2_female.glb"
+ },
+ "under-armour-curry-10-sour-patch": {
+  "male": "/models/items/under-armour-curry-10-sour-patch_male.glb",
+  "female": "/models/items/under-armour-curry-10-sour-patch_female.glb"
+ },
+ "under-armour-curry-11": {
+  "male": "/models/items/under-armour-curry-11_male.glb",
+  "female": "/models/items/under-armour-curry-11_female.glb"
+ },
+ "under-armour-curry-4-flotro": {
+  "male": "/models/items/under-armour-curry-4-flotro_male.glb",
+  "female": "/models/items/under-armour-curry-4-flotro_female.glb"
+ },
+ "y-3-qasa": {
+  "male": "/models/items/y-3-qasa_male.glb",
+  "female": "/models/items/y-3-qasa_female.glb"
+ },
+ "y-3-track-jacket": {
+  "male": "/models/items/y-3-track-jacket_male.glb",
+  "female": "/models/items/y-3-track-jacket_female.glb"
+ },
+ "stone-island-badge-hoodie": {
+  "male": "/models/items/stone-island-badge-hoodie_male.glb",
+  "female": "/models/items/stone-island-badge-hoodie_female.glb"
+ },
+ "miu-miu-aventure-bag": {
+  "male": "/models/items/miu-miu-aventure-bag_male.glb",
+  "female": "/models/items/miu-miu-aventure-bag_female.glb"
+ },
+ "prada-re-nylon-mini-skirt": {
+  "male": "/models/items/prada-re-nylon-mini-skirt_male.glb",
+  "female": "/models/items/prada-re-nylon-mini-skirt_female.glb"
+ },
+ "diesel-d-rise-jeans": {
+  "male": "/models/items/diesel-d-rise-jeans_male.glb",
+  "female": "/models/items/diesel-d-rise-jeans_female.glb"
+ },
+ "vivienne-westwood-orb-necklace": {
+  "male": "/models/items/vivienne-westwood-orb-necklace_male.glb",
+  "female": "/models/items/vivienne-westwood-orb-necklace_female.glb"
+ },
+ "swarovski-una-angelic-necklace": {
+  "male": "/models/items/swarovski-una-angelic-necklace_male.glb",
+  "female": "/models/items/swarovski-una-angelic-necklace_female.glb"
+ },
+ "puma-x-hussein-chalayan": {
+  "male": "/models/items/puma-x-hussein-chalayan_male.glb",
+  "female": "/models/items/puma-x-hussein-chalayan_female.glb"
+ },
+ "new-balance-salehe-bembury-990v2": {
+  "male": "/models/items/new-balance-salehe-bembury-990v2_male.glb",
+  "female": "/models/items/new-balance-salehe-bembury-990v2_female.glb"
+ },
+ "jordan-fragment-jordan-1": {
+  "male": "/models/items/jordan-fragment-jordan-1_male.glb",
+  "female": "/models/items/jordan-fragment-jordan-1_female.glb"
+ },
+ "converse-converse-addict": {
+  "male": "/models/items/converse-converse-addict_male.glb",
+  "female": "/models/items/converse-converse-addict_female.glb"
+ },
+ "converse-chuck-taylor-1970s-vintage": {
+  "male": "/models/items/converse-chuck-taylor-1970s-vintage_male.glb",
+  "female": "/models/items/converse-chuck-taylor-1970s-vintage_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-afew": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-afew_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-afew_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-x-mita": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-x-mita_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-x-mita_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-25th-anniversary": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-25th-anniversary_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-25th-anniversary_female.glb"
+ },
+ "champion-made-in-usa-hoodie": {
+  "male": "/models/items/champion-made-in-usa-hoodie_male.glb",
+  "female": "/models/items/champion-made-in-usa-hoodie_female.glb"
+ },
+ "champion-big-c-hoodie": {
+  "male": "/models/items/champion-big-c-hoodie_male.glb",
+  "female": "/models/items/champion-big-c-hoodie_female.glb"
+ },
+ "champion-rochester-varsity-jacket": {
+  "male": "/models/items/champion-rochester-varsity-jacket_male.glb",
+  "female": "/models/items/champion-rochester-varsity-jacket_female.glb"
+ },
+ "mizuno-sky-medal": {
+  "male": "/models/items/mizuno-sky-medal_male.glb",
+  "female": "/models/items/mizuno-sky-medal_female.glb"
+ },
+ "chanel-vintage-tweed-jacket": {
+  "male": "/models/items/chanel-vintage-tweed-jacket_male.glb",
+  "female": "/models/items/chanel-vintage-tweed-jacket_female.glb"
+ },
+ "prada-vintage-nylon-shoulder-bag": {
+  "male": "/models/items/prada-vintage-nylon-shoulder-bag_male.glb",
+  "female": "/models/items/prada-vintage-nylon-shoulder-bag_female.glb"
+ },
+ "jean-paul-gaultier-mesh-top": {
+  "male": "/models/items/jean-paul-gaultier-mesh-top_male.glb",
+  "female": "/models/items/jean-paul-gaultier-mesh-top_female.glb"
+ },
+ "vivienne-westwood-corset": {
+  "male": "/models/items/vivienne-westwood-corset_male.glb",
+  "female": "/models/items/vivienne-westwood-corset_female.glb"
+ },
+ "cartier-trinity-ring": {
+  "male": "/models/items/cartier-trinity-ring_male.glb",
+  "female": "/models/items/cartier-trinity-ring_female.glb"
+ },
+ "asics-gel-1130": {
+  "male": "/models/items/asics-gel-1130_male.glb",
+  "female": "/models/items/asics-gel-1130_female.glb"
+ },
+ "jordan-1-bred": {
+  "male": "/models/items/jordan-1-bred_male.glb",
+  "female": "/models/items/jordan-1-bred_female.glb"
+ },
+ "jordan-4-bred": {
+  "male": "/models/items/jordan-4-bred_male.glb",
+  "female": "/models/items/jordan-4-bred_female.glb"
+ },
+ "new-balance-9060": {
+  "male": "/models/items/new-balance-9060_male.glb",
+  "female": "/models/items/new-balance-9060_female.glb"
+ },
+ "converse-run-star-motion": {
+  "male": "/models/items/converse-run-star-motion_male.glb",
+  "female": "/models/items/converse-run-star-motion_female.glb"
+ },
+ "jordan-5-grape": {
+  "male": "/models/items/jordan-5-grape_male.glb",
+  "female": "/models/items/jordan-5-grape_female.glb"
+ },
+ "jordan-6-infrared": {
+  "male": "/models/items/jordan-6-infrared_male.glb",
+  "female": "/models/items/jordan-6-infrared_female.glb"
+ },
+ "vans-checkerboard-slip-on": {
+  "male": "/models/items/vans-checkerboard-slip-on_male.glb",
+  "female": "/models/items/vans-checkerboard-slip-on_female.glb"
+ },
+ "puma-mostro": {
+  "male": "/models/items/puma-mostro_male.glb",
+  "female": "/models/items/puma-mostro_female.glb"
+ },
+ "asics-gel-preleus": {
+  "male": "/models/items/asics-gel-preleus_male.glb",
+  "female": "/models/items/asics-gel-preleus_female.glb"
+ },
+ "coperni-swipe-bag": {
+  "male": "/models/items/coperni-swipe-bag_male.glb",
+  "female": "/models/items/coperni-swipe-bag_female.glb"
+ },
+ "ganni-bou-bag-yarkaya-rascvetka": {
+  "male": "/models/items/ganni-bou-bag-yarkaya-rascvetka_male.glb",
+  "female": "/models/items/ganni-bou-bag-yarkaya-rascvetka_female.glb"
+ },
+ "swarovski-millenia-necklace": {
+  "male": "/models/items/swarovski-millenia-necklace_male.glb",
+  "female": "/models/items/swarovski-millenia-necklace_female.glb"
+ },
+ "miu-miu-crystal-hair-clip": {
+  "male": "/models/items/miu-miu-crystal-hair-clip_male.glb",
+  "female": "/models/items/miu-miu-crystal-hair-clip_female.glb"
+ },
+ "new-balance-1906r": {
+  "male": "/models/items/new-balance-1906r_male.glb",
+  "female": "/models/items/new-balance-1906r_female.glb"
+ },
+ "asics-gel-kayano-5-og": {
+  "male": "/models/items/asics-gel-kayano-5-og_male.glb",
+  "female": "/models/items/asics-gel-kayano-5-og_female.glb"
+ },
+ "rick-owens-women-s-bauhaus-jacket": {
+  "male": "/models/items/rick-owens-women-s-bauhaus-jacket_male.glb",
+  "female": "/models/items/rick-owens-women-s-bauhaus-jacket_female.glb"
+ },
+ "acne-studios-musubi-mini-bag-chernaya": {
+  "male": "/models/items/acne-studios-musubi-mini-bag-chernaya_male.glb",
+  "female": "/models/items/acne-studios-musubi-mini-bag-chernaya_female.glb"
+ },
+ "chrome-hearts-cross-ring": {
+  "male": "/models/items/chrome-hearts-cross-ring_male.glb",
+  "female": "/models/items/chrome-hearts-cross-ring_female.glb"
+ },
+ "gentle-monster-black-sunglasses": {
+  "male": "/models/items/gentle-monster-black-sunglasses_male.glb",
+  "female": "/models/items/gentle-monster-black-sunglasses_female.glb"
+ },
+ "puma-basket-classic": {
+  "male": "/models/items/puma-basket-classic_male.glb",
+  "female": "/models/items/puma-basket-classic_female.glb"
+ },
+ "converse-jack-purcell": {
+  "male": "/models/items/converse-jack-purcell_male.glb",
+  "female": "/models/items/converse-jack-purcell_female.glb"
+ },
+ "asics-japan-s": {
+  "male": "/models/items/asics-japan-s_male.glb",
+  "female": "/models/items/asics-japan-s_female.glb"
+ },
+ "jacquemus-le-bambino-long-bag-belaya": {
+  "male": "/models/items/jacquemus-le-bambino-long-bag-belaya_male.glb",
+  "female": "/models/items/jacquemus-le-bambino-long-bag-belaya_female.glb"
+ },
+ "coach-tabby-shoulder-bag-20-belaya": {
+  "male": "/models/items/coach-tabby-shoulder-bag-20-belaya_male.glb",
+  "female": "/models/items/coach-tabby-shoulder-bag-20-belaya_female.glb"
+ },
+ "swarovski-matrix-tennis-necklace": {
+  "male": "/models/items/swarovski-matrix-tennis-necklace_male.glb",
+  "female": "/models/items/swarovski-matrix-tennis-necklace_female.glb"
+ },
+ "pandora-timeless-pav-ring": {
+  "male": "/models/items/pandora-timeless-pav-ring_male.glb",
+  "female": "/models/items/pandora-timeless-pav-ring_female.glb"
+ },
+ "puma-palermo": {
+  "male": "/models/items/puma-palermo_male.glb",
+  "female": "/models/items/puma-palermo_female.glb"
+ },
+ "new-balance-650r": {
+  "male": "/models/items/new-balance-650r_male.glb",
+  "female": "/models/items/new-balance-650r_female.glb"
+ },
+ "new-balance-mt580": {
+  "male": "/models/items/new-balance-mt580_male.glb",
+  "female": "/models/items/new-balance-mt580_female.glb"
+ },
+ "asics-gt-2160": {
+  "male": "/models/items/asics-gt-2160_male.glb",
+  "female": "/models/items/asics-gt-2160_female.glb"
+ },
+ "vans-era": {
+  "male": "/models/items/vans-era_male.glb",
+  "female": "/models/items/vans-era_female.glb"
+ },
+ "mizuno-wave-mujin-tl": {
+  "male": "/models/items/mizuno-wave-mujin-tl_male.glb",
+  "female": "/models/items/mizuno-wave-mujin-tl_female.glb"
+ },
+ "chlo-marcie-small-bag": {
+  "male": "/models/items/chlo-marcie-small-bag_male.glb",
+  "female": "/models/items/chlo-marcie-small-bag_female.glb"
+ },
+ "ralph-lauren-women-s-cable-knit-sweater-bezhevyy": {
+  "male": "/models/items/ralph-lauren-women-s-cable-knit-sweater-bezhevyy_male.glb",
+  "female": "/models/items/ralph-lauren-women-s-cable-knit-sweater-bezhevyy_female.glb"
+ },
+ "coach-tabby-shoulder-bag-20-korichnevaya": {
+  "male": "/models/items/coach-tabby-shoulder-bag-20-korichnevaya_male.glb",
+  "female": "/models/items/coach-tabby-shoulder-bag-20-korichnevaya_female.glb"
+ },
+ "pandora-moments-bracelet": {
+  "male": "/models/items/pandora-moments-bracelet_male.glb",
+  "female": "/models/items/pandora-moments-bracelet_female.glb"
+ },
+ "puma-clyde": {
+  "male": "/models/items/puma-clyde_male.glb",
+  "female": "/models/items/puma-clyde_female.glb"
+ },
+ "vans-sk8-hi": {
+  "male": "/models/items/vans-sk8-hi_male.glb",
+  "female": "/models/items/vans-sk8-hi_female.glb"
+ },
+ "jordan-11-concord": {
+  "male": "/models/items/jordan-11-concord_male.glb",
+  "female": "/models/items/jordan-11-concord_female.glb"
+ },
+ "adidas-originals-samba-og-sinyaya-zhenskaya-rascvetka": {
+  "male": "/models/items/adidas-originals-samba-og-sinyaya-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/adidas-originals-samba-og-sinyaya-zhenskaya-rascvetka_female.glb"
+ },
+ "diesel-1dr-bag-sinyaya": {
+  "male": "/models/items/diesel-1dr-bag-sinyaya_male.glb",
+  "female": "/models/items/diesel-1dr-bag-sinyaya_female.glb"
+ },
+ "swarovski-hyperbola-necklace": {
+  "male": "/models/items/swarovski-hyperbola-necklace_male.glb",
+  "female": "/models/items/swarovski-hyperbola-necklace_female.glb"
+ },
+ "asics-gel-lyte-v": {
+  "male": "/models/items/asics-gel-lyte-v_male.glb",
+  "female": "/models/items/asics-gel-lyte-v_female.glb"
+ },
+ "salomon-rx-slide-3-0": {
+  "male": "/models/items/salomon-rx-slide-3-0_male.glb",
+  "female": "/models/items/salomon-rx-slide-3-0_female.glb"
+ },
+ "diesel-moulded-d-shoulder-bag": {
+  "male": "/models/items/diesel-moulded-d-shoulder-bag_male.glb",
+  "female": "/models/items/diesel-moulded-d-shoulder-bag_female.glb"
+ },
+ "swarovski-chroma-necklace": {
+  "male": "/models/items/swarovski-chroma-necklace_male.glb",
+  "female": "/models/items/swarovski-chroma-necklace_female.glb"
+ },
+ "converse-one-star": {
+  "male": "/models/items/converse-one-star_male.glb",
+  "female": "/models/items/converse-one-star_female.glb"
+ },
+ "uniqlo-u-crew-neck-t-shirt-zhenskaya": {
+  "male": "/models/items/uniqlo-u-crew-neck-t-shirt-zhenskaya_male.glb",
+  "female": "/models/items/uniqlo-u-crew-neck-t-shirt-zhenskaya_female.glb"
+ },
+ "toteme-the-scarf": {
+  "male": "/models/items/toteme-the-scarf_male.glb",
+  "female": "/models/items/toteme-the-scarf_female.glb"
+ },
+ "puma-disc-blaze": {
+  "male": "/models/items/puma-disc-blaze_male.glb",
+  "female": "/models/items/puma-disc-blaze_female.glb"
+ },
+ "fila-fila-vintage-tee": {
+  "male": "/models/items/fila-fila-vintage-tee_male.glb",
+  "female": "/models/items/fila-fila-vintage-tee_female.glb"
+ },
+ "champion-vintage-90s-reverse-weave": {
+  "male": "/models/items/champion-vintage-90s-reverse-weave_male.glb",
+  "female": "/models/items/champion-vintage-90s-reverse-weave_female.glb"
+ },
+ "allsaints-dalby-biker-jacket-zhenskaya": {
+  "male": "/models/items/allsaints-dalby-biker-jacket-zhenskaya_male.glb",
+  "female": "/models/items/allsaints-dalby-biker-jacket-zhenskaya_female.glb"
+ },
+ "converse-weapon-mid": {
+  "male": "/models/items/converse-weapon-mid_male.glb",
+  "female": "/models/items/converse-weapon-mid_female.glb"
+ },
+ "asics-tiger-gel-classic": {
+  "male": "/models/items/asics-tiger-gel-classic_male.glb",
+  "female": "/models/items/asics-tiger-gel-classic_female.glb"
+ },
+ "champion-x-todd-snyder-hoodie": {
+  "male": "/models/items/champion-x-todd-snyder-hoodie_male.glb",
+  "female": "/models/items/champion-x-todd-snyder-hoodie_female.glb"
+ },
+ "champion-x-kith-crewneck": {
+  "male": "/models/items/champion-x-kith-crewneck_male.glb",
+  "female": "/models/items/champion-x-kith-crewneck_female.glb"
+ },
+ "fila-fila-tennis-polo": {
+  "male": "/models/items/fila-fila-tennis-polo_male.glb",
+  "female": "/models/items/fila-fila-tennis-polo_female.glb"
+ },
+ "ralph-lauren-women-s-cable-knit-cotton-sweater": {
+  "male": "/models/items/ralph-lauren-women-s-cable-knit-cotton-sweater_male.glb",
+  "female": "/models/items/ralph-lauren-women-s-cable-knit-cotton-sweater_female.glb"
+ },
+ "gant-shield-cotton-shirt-zhenskaya": {
+  "male": "/models/items/gant-shield-cotton-shirt-zhenskaya_male.glb",
+  "female": "/models/items/gant-shield-cotton-shirt-zhenskaya_female.glb"
+ },
+ "lacoste-women-s-classic-polo": {
+  "male": "/models/items/lacoste-women-s-classic-polo_male.glb",
+  "female": "/models/items/lacoste-women-s-classic-polo_female.glb"
+ },
+ "coach-tabby-shoulder-bag-20": {
+  "male": "/models/items/coach-tabby-shoulder-bag-20_male.glb",
+  "female": "/models/items/coach-tabby-shoulder-bag-20_female.glb"
+ },
+ "tiffany-t-smile-pendant": {
+  "male": "/models/items/tiffany-t-smile-pendant_male.glb",
+  "female": "/models/items/tiffany-t-smile-pendant_female.glb"
+ },
+ "salomon-x-ultra-4": {
+  "male": "/models/items/salomon-x-ultra-4_male.glb",
+  "female": "/models/items/salomon-x-ultra-4_female.glb"
+ },
+ "salomon-odyssey-1-advanced": {
+  "male": "/models/items/salomon-odyssey-1-advanced_male.glb",
+  "female": "/models/items/salomon-odyssey-1-advanced_female.glb"
+ },
+ "asics-tiger-gel-epirus": {
+  "male": "/models/items/asics-tiger-gel-epirus_male.glb",
+  "female": "/models/items/asics-tiger-gel-epirus_female.glb"
+ },
+ "salomon-s-lab-xt-6": {
+  "male": "/models/items/salomon-s-lab-xt-6_male.glb",
+  "female": "/models/items/salomon-s-lab-xt-6_female.glb"
+ },
+ "under-armour-ua-slipspeed": {
+  "male": "/models/items/under-armour-ua-slipspeed_male.glb",
+  "female": "/models/items/under-armour-ua-slipspeed_female.glb"
+ },
+ "fila-fx-100": {
+  "male": "/models/items/fila-fx-100_male.glb",
+  "female": "/models/items/fila-fx-100_female.glb"
+ },
+ "c-p-company-goggle-jacket": {
+  "male": "/models/items/c-p-company-goggle-jacket_male.glb",
+  "female": "/models/items/c-p-company-goggle-jacket_female.glb"
+ },
+ "miu-miu-vintage-leather-shoulder-bag": {
+  "male": "/models/items/miu-miu-vintage-leather-shoulder-bag_male.glb",
+  "female": "/models/items/miu-miu-vintage-leather-shoulder-bag_female.glb"
+ },
+ "prada-re-edition-2005-re-nylon-bag": {
+  "male": "/models/items/prada-re-edition-2005-re-nylon-bag_male.glb",
+  "female": "/models/items/prada-re-edition-2005-re-nylon-bag_female.glb"
+ },
+ "chanel-vintage-cc-clip-on-earrings": {
+  "male": "/models/items/chanel-vintage-cc-clip-on-earrings_male.glb",
+  "female": "/models/items/chanel-vintage-cc-clip-on-earrings_female.glb"
+ },
+ "the-row-n-s-park-tote-chernaya": {
+  "male": "/models/items/the-row-n-s-park-tote-chernaya_male.glb",
+  "female": "/models/items/the-row-n-s-park-tote-chernaya_female.glb"
+ },
+ "cos-black-tailored-trousers-zhenskie": {
+  "male": "/models/items/cos-black-tailored-trousers-zhenskie_male.glb",
+  "female": "/models/items/cos-black-tailored-trousers-zhenskie_female.glb"
+ },
+ "acne-studios-black-logo-scarf": {
+  "male": "/models/items/acne-studios-black-logo-scarf_male.glb",
+  "female": "/models/items/acne-studios-black-logo-scarf_female.glb"
+ },
+ "tiffany-hardwear-black-onyx-pendant": {
+  "male": "/models/items/tiffany-hardwear-black-onyx-pendant_male.glb",
+  "female": "/models/items/tiffany-hardwear-black-onyx-pendant_female.glb"
+ },
+ "puma-t7-track-pants": {
+  "male": "/models/items/puma-t7-track-pants_male.glb",
+  "female": "/models/items/puma-t7-track-pants_female.glb"
+ },
+ "champion-reverse-weave-sweatpants": {
+  "male": "/models/items/champion-reverse-weave-sweatpants_male.glb",
+  "female": "/models/items/champion-reverse-weave-sweatpants_female.glb"
+ },
+ "champion-x-supreme-hoodie": {
+  "male": "/models/items/champion-x-supreme-hoodie_male.glb",
+  "female": "/models/items/champion-x-supreme-hoodie_female.glb"
+ },
+ "under-armour-rival-fleece-hoodie": {
+  "male": "/models/items/under-armour-rival-fleece-hoodie_male.glb",
+  "female": "/models/items/under-armour-rival-fleece-hoodie_female.glb"
+ },
+ "fila-fila-velour-track-jacket": {
+  "male": "/models/items/fila-fila-velour-track-jacket_male.glb",
+  "female": "/models/items/fila-fila-velour-track-jacket_female.glb"
+ },
+ "adidas-vintage-track-jacket": {
+  "male": "/models/items/adidas-vintage-track-jacket_male.glb",
+  "female": "/models/items/adidas-vintage-track-jacket_female.glb"
+ },
+ "adidas-essentials-3-stripes-leggings": {
+  "male": "/models/items/adidas-essentials-3-stripes-leggings_male.glb",
+  "female": "/models/items/adidas-essentials-3-stripes-leggings_female.glb"
+ },
+ "converse-chuck-taylor-all-star-lift": {
+  "male": "/models/items/converse-chuck-taylor-all-star-lift_male.glb",
+  "female": "/models/items/converse-chuck-taylor-all-star-lift_female.glb"
+ },
+ "pandora-sparkling-heart-ring": {
+  "male": "/models/items/pandora-sparkling-heart-ring_male.glb",
+  "female": "/models/items/pandora-sparkling-heart-ring_female.glb"
+ },
+ "tommy-hilfiger-jeans": {
+  "male": "/models/items/tommy-hilfiger-jeans_male.glb",
+  "female": "/models/items/tommy-hilfiger-jeans_female.glb"
+ },
+ "zara-woman-tailored-blazer": {
+  "male": "/models/items/zara-woman-tailored-blazer_male.glb",
+  "female": "/models/items/zara-woman-tailored-blazer_female.glb"
+ },
+ "massimo-dutti-straight-fit-trousers-zhenskie": {
+  "male": "/models/items/massimo-dutti-straight-fit-trousers-zhenskie_male.glb",
+  "female": "/models/items/massimo-dutti-straight-fit-trousers-zhenskie_female.glb"
+ },
+ "swarovski-constella-necklace": {
+  "male": "/models/items/swarovski-constella-necklace_male.glb",
+  "female": "/models/items/swarovski-constella-necklace_female.glb"
+ },
+ "puma-x-mcqueen": {
+  "male": "/models/items/puma-x-mcqueen_male.glb",
+  "female": "/models/items/puma-x-mcqueen_female.glb"
+ },
+ "adidas-originals-gazelle-zhenskaya-rascvetka": {
+  "male": "/models/items/adidas-originals-gazelle-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/adidas-originals-gazelle-zhenskaya-rascvetka_female.glb"
+ },
+ "stussy-women-s-basic-tee": {
+  "male": "/models/items/stussy-women-s-basic-tee_male.glb",
+  "female": "/models/items/stussy-women-s-basic-tee_female.glb"
+ },
+ "coach-swinger-bag": {
+  "male": "/models/items/coach-swinger-bag_male.glb",
+  "female": "/models/items/coach-swinger-bag_female.glb"
+ },
+ "salomon-shelter-cswp": {
+  "male": "/models/items/salomon-shelter-cswp_male.glb",
+  "female": "/models/items/salomon-shelter-cswp_female.glb"
+ },
+ "salomon-advanced-skin-12": {
+  "male": "/models/items/salomon-advanced-skin-12_male.glb",
+  "female": "/models/items/salomon-advanced-skin-12_female.glb"
+ },
+ "mizuno-wave-daichi": {
+  "male": "/models/items/mizuno-wave-daichi_male.glb",
+  "female": "/models/items/mizuno-wave-daichi_female.glb"
+ },
+ "vans-half-cab": {
+  "male": "/models/items/vans-half-cab_male.glb",
+  "female": "/models/items/vans-half-cab_female.glb"
+ },
+ "new-balance-530": {
+  "male": "/models/items/new-balance-530_male.glb",
+  "female": "/models/items/new-balance-530_female.glb"
+ },
+ "champion-powerblend-joggers": {
+  "male": "/models/items/champion-powerblend-joggers_male.glb",
+  "female": "/models/items/champion-powerblend-joggers_female.glb"
+ },
+ "under-armour-hovr-phantom": {
+  "male": "/models/items/under-armour-hovr-phantom_male.glb",
+  "female": "/models/items/under-armour-hovr-phantom_female.glb"
+ },
+ "nike-sportswear-women-s-windrunner-jacket": {
+  "male": "/models/items/nike-sportswear-women-s-windrunner-jacket_male.glb",
+  "female": "/models/items/nike-sportswear-women-s-windrunner-jacket_female.glb"
+ },
+ "adidas-originals-firebird-track-pants-zhenskie": {
+  "male": "/models/items/adidas-originals-firebird-track-pants-zhenskie_male.glb",
+  "female": "/models/items/adidas-originals-firebird-track-pants-zhenskie_female.glb"
+ },
+ "swarovski-matrix-hoop-earrings": {
+  "male": "/models/items/swarovski-matrix-hoop-earrings_male.glb",
+  "female": "/models/items/swarovski-matrix-hoop-earrings_female.glb"
+ },
+ "puma-x-fenty-creeper": {
+  "male": "/models/items/puma-x-fenty-creeper_male.glb",
+  "female": "/models/items/puma-x-fenty-creeper_female.glb"
+ },
+ "new-balance-joe-freshgoods-9060": {
+  "male": "/models/items/new-balance-joe-freshgoods-9060_male.glb",
+  "female": "/models/items/new-balance-joe-freshgoods-9060_female.glb"
+ },
+ "asics-jjjjound-gel-kayano-14": {
+  "male": "/models/items/asics-jjjjound-gel-kayano-14_male.glb",
+  "female": "/models/items/asics-jjjjound-gel-kayano-14_female.glb"
+ },
+ "jordan-travis-scott-jordan-1": {
+  "male": "/models/items/jordan-travis-scott-jordan-1_male.glb",
+  "female": "/models/items/jordan-travis-scott-jordan-1_female.glb"
+ },
+ "converse-jw-anderson-run-star-hike": {
+  "male": "/models/items/converse-jw-anderson-run-star-hike_male.glb",
+  "female": "/models/items/converse-jw-anderson-run-star-hike_female.glb"
+ },
+ "salomon-palace-speedcross": {
+  "male": "/models/items/salomon-palace-speedcross_male.glb",
+  "female": "/models/items/salomon-palace-speedcross_female.glb"
+ },
+ "jacquemus-le-bambino-bag": {
+  "male": "/models/items/jacquemus-le-bambino-bag_male.glb",
+  "female": "/models/items/jacquemus-le-bambino-bag_female.glb"
+ },
+ "miu-miu-logo-cotton-poplin-shirt": {
+  "male": "/models/items/miu-miu-logo-cotton-poplin-shirt_male.glb",
+  "female": "/models/items/miu-miu-logo-cotton-poplin-shirt_female.glb"
+ },
+ "gentle-monster-bold-collection-sunglasses": {
+  "male": "/models/items/gentle-monster-bold-collection-sunglasses_male.glb",
+  "female": "/models/items/gentle-monster-bold-collection-sunglasses_female.glb"
+ },
+ "vivienne-westwood-mini-bas-relief-necklace": {
+  "male": "/models/items/vivienne-westwood-mini-bas-relief-necklace_male.glb",
+  "female": "/models/items/vivienne-westwood-mini-bas-relief-necklace_female.glb"
+ },
+ "swarovski-millenia-choker": {
+  "male": "/models/items/swarovski-millenia-choker_male.glb",
+  "female": "/models/items/swarovski-millenia-choker_female.glb"
+ },
+ "converse-rick-owens-drkshdw-turbodrk": {
+  "male": "/models/items/converse-rick-owens-drkshdw-turbodrk_male.glb",
+  "female": "/models/items/converse-rick-owens-drkshdw-turbodrk_female.glb"
+ },
+ "diesel-d-venus-shoulder-bag": {
+  "male": "/models/items/diesel-d-venus-shoulder-bag_male.glb",
+  "female": "/models/items/diesel-d-venus-shoulder-bag_female.glb"
+ },
+ "poster-girl-cut-out-top": {
+  "male": "/models/items/poster-girl-cut-out-top_male.glb",
+  "female": "/models/items/poster-girl-cut-out-top_female.glb"
+ },
+ "miu-miu-crystal-embellished-hair-clip": {
+  "male": "/models/items/miu-miu-crystal-embellished-hair-clip_male.glb",
+  "female": "/models/items/miu-miu-crystal-embellished-hair-clip_female.glb"
+ },
+ "chrome-hearts-dagger-earrings": {
+  "male": "/models/items/chrome-hearts-dagger-earrings_male.glb",
+  "female": "/models/items/chrome-hearts-dagger-earrings_female.glb"
+ },
+ "puma-x-ami": {
+  "male": "/models/items/puma-x-ami_male.glb",
+  "female": "/models/items/puma-x-ami_female.glb"
+ },
+ "new-balance-kith-990v3": {
+  "male": "/models/items/new-balance-kith-990v3_male.glb",
+  "female": "/models/items/new-balance-kith-990v3_female.glb"
+ },
+ "asics-hal-studios-gel-1130": {
+  "male": "/models/items/asics-hal-studios-gel-1130_male.glb",
+  "female": "/models/items/asics-hal-studios-gel-1130_female.glb"
+ },
+ "converse-cdg-play-chuck-70": {
+  "male": "/models/items/converse-cdg-play-chuck-70_male.glb",
+  "female": "/models/items/converse-cdg-play-chuck-70_female.glb"
+ },
+ "converse-fear-of-god-essentials-chuck-70": {
+  "male": "/models/items/converse-fear-of-god-essentials-chuck-70_male.glb",
+  "female": "/models/items/converse-fear-of-god-essentials-chuck-70_female.glb"
+ },
+ "converse-x-stussy-one-star": {
+  "male": "/models/items/converse-x-stussy-one-star_male.glb",
+  "female": "/models/items/converse-x-stussy-one-star_female.glb"
+ },
+ "converse-x-fragment": {
+  "male": "/models/items/converse-x-fragment_male.glb",
+  "female": "/models/items/converse-x-fragment_female.glb"
+ },
+ "converse-x-undercover": {
+  "male": "/models/items/converse-x-undercover_male.glb",
+  "female": "/models/items/converse-x-undercover_female.glb"
+ },
+ "jordan-off-white-jordan-1-chicago": {
+  "male": "/models/items/jordan-off-white-jordan-1-chicago_male.glb",
+  "female": "/models/items/jordan-off-white-jordan-1-chicago_female.glb"
+ },
+ "vans-x-supreme-half-cab": {
+  "male": "/models/items/vans-x-supreme-half-cab_male.glb",
+  "female": "/models/items/vans-x-supreme-half-cab_female.glb"
+ },
+ "vans-x-wtaps": {
+  "male": "/models/items/vans-x-wtaps_male.glb",
+  "female": "/models/items/vans-x-wtaps_female.glb"
+ },
+ "vans-x-fear-of-god": {
+  "male": "/models/items/vans-x-fear-of-god_male.glb",
+  "female": "/models/items/vans-x-fear-of-god_female.glb"
+ },
+ "vans-x-palm-angels": {
+  "male": "/models/items/vans-x-palm-angels_male.glb",
+  "female": "/models/items/vans-x-palm-angels_female.glb"
+ },
+ "vans-x-comme-des-garcons": {
+  "male": "/models/items/vans-x-comme-des-garcons_male.glb",
+  "female": "/models/items/vans-x-comme-des-garcons_female.glb"
+ },
+ "vans-x-opening-ceremony": {
+  "male": "/models/items/vans-x-opening-ceremony_male.glb",
+  "female": "/models/items/vans-x-opening-ceremony_female.glb"
+ },
+ "vans-x-our-legacy": {
+  "male": "/models/items/vans-x-our-legacy_male.glb",
+  "female": "/models/items/vans-x-our-legacy_female.glb"
+ },
+ "fila-x-pepsi": {
+  "male": "/models/items/fila-x-pepsi_male.glb",
+  "female": "/models/items/fila-x-pepsi_female.glb"
+ },
+ "fila-x-staple-disruptor": {
+  "male": "/models/items/fila-x-staple-disruptor_male.glb",
+  "female": "/models/items/fila-x-staple-disruptor_female.glb"
+ },
+ "salomon-cdg-xt-6": {
+  "male": "/models/items/salomon-cdg-xt-6_male.glb",
+  "female": "/models/items/salomon-cdg-xt-6_female.glb"
+ },
+ "tommy-hilfiger-hoodie": {
+  "male": "/models/items/tommy-hilfiger-hoodie_male.glb",
+  "female": "/models/items/tommy-hilfiger-hoodie_female.glb"
+ },
+ "tommy-hilfiger-tee": {
+  "male": "/models/items/tommy-hilfiger-tee_male.glb",
+  "female": "/models/items/tommy-hilfiger-tee_female.glb"
+ },
+ "adidas-gazelle": {
+  "male": "/models/items/adidas-gazelle_male.glb",
+  "female": "/models/items/adidas-gazelle_female.glb"
+ },
+ "adidas-superstar": {
+  "male": "/models/items/adidas-superstar_male.glb",
+  "female": "/models/items/adidas-superstar_female.glb"
+ },
+ "c-p-company-lens-hoodie": {
+  "male": "/models/items/c-p-company-lens-hoodie_male.glb",
+  "female": "/models/items/c-p-company-lens-hoodie_female.glb"
+ },
+ "max-maskov-beanie": {
+  "male": "/models/items/max-maskov-beanie_male.glb",
+  "female": "/models/items/max-maskov-beanie_female.glb"
+ },
+ "nike-air-max-90": {
+  "male": "/models/items/nike-air-max-90_male.glb",
+  "female": "/models/items/nike-air-max-90_female.glb"
+ },
+ "maison-margiela-tabi-ballerina": {
+  "male": "/models/items/maison-margiela-tabi-ballerina_male.glb",
+  "female": "/models/items/maison-margiela-tabi-ballerina_female.glb"
+ },
+ "jacquemus-le-chiquito-bag": {
+  "male": "/models/items/jacquemus-le-chiquito-bag_male.glb",
+  "female": "/models/items/jacquemus-le-chiquito-bag_female.glb"
+ },
+ "nike-x-jacquemus-j-force-1": {
+  "male": "/models/items/nike-x-jacquemus-j-force-1_male.glb",
+  "female": "/models/items/nike-x-jacquemus-j-force-1_female.glb"
+ },
+ "puma-x-maison-kitsun": {
+  "male": "/models/items/puma-x-maison-kitsun_male.glb",
+  "female": "/models/items/puma-x-maison-kitsun_female.glb"
+ },
+ "new-balance-1906u": {
+  "male": "/models/items/new-balance-1906u_male.glb",
+  "female": "/models/items/new-balance-1906u_female.glb"
+ },
+ "asics-kiko-kostadinov-ub1-s": {
+  "male": "/models/items/asics-kiko-kostadinov-ub1-s_male.glb",
+  "female": "/models/items/asics-kiko-kostadinov-ub1-s_female.glb"
+ },
+ "asics-vivienne-westwood-gel-kayano-26": {
+  "male": "/models/items/asics-vivienne-westwood-gel-kayano-26_male.glb",
+  "female": "/models/items/asics-vivienne-westwood-gel-kayano-26_female.glb"
+ },
+ "asics-a-p-c-gel-sonoma": {
+  "male": "/models/items/asics-a-p-c-gel-sonoma_male.glb",
+  "female": "/models/items/asics-a-p-c-gel-sonoma_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-x-ronnie-fieg": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-x-ronnie-fieg_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-x-ronnie-fieg_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-kithstrike": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-kithstrike_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-kithstrike_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-coca-cola": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-coca-cola_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-coca-cola_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-nice-kicks": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-nice-kicks_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-nice-kicks_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-super-green": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-super-green_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-super-green_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-x-concepts": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-x-concepts_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-x-concepts_female.glb"
+ },
+ "asics-tiger-gel-lyte-v-x-ronnie-fieg": {
+  "male": "/models/items/asics-tiger-gel-lyte-v-x-ronnie-fieg_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-v-x-ronnie-fieg_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-x-patta": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-x-patta_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-x-patta_female.glb"
+ },
+ "champion-x-beams": {
+  "male": "/models/items/champion-x-beams_male.glb",
+  "female": "/models/items/champion-x-beams_female.glb"
+ },
+ "asics-ex89": {
+  "male": "/models/items/asics-ex89_male.glb",
+  "female": "/models/items/asics-ex89_female.glb"
+ },
+ "asics-gel-mc-plus": {
+  "male": "/models/items/asics-gel-mc-plus_male.glb",
+  "female": "/models/items/asics-gel-mc-plus_female.glb"
+ },
+ "vans-style-36": {
+  "male": "/models/items/vans-style-36_male.glb",
+  "female": "/models/items/vans-style-36_female.glb"
+ },
+ "asics-tiger-gel-lyte-iii-og": {
+  "male": "/models/items/asics-tiger-gel-lyte-iii-og_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-iii-og_female.glb"
+ },
+ "asics-tiger-gel-lyte-v": {
+  "male": "/models/items/asics-tiger-gel-lyte-v_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-v_female.glb"
+ },
+ "asics-tiger-gel-saga": {
+  "male": "/models/items/asics-tiger-gel-saga_male.glb",
+  "female": "/models/items/asics-tiger-gel-saga_female.glb"
+ },
+ "asics-tiger-gel-diablo": {
+  "male": "/models/items/asics-tiger-gel-diablo_male.glb",
+  "female": "/models/items/asics-tiger-gel-diablo_female.glb"
+ },
+ "asics-tiger-gel-respector": {
+  "male": "/models/items/asics-tiger-gel-respector_male.glb",
+  "female": "/models/items/asics-tiger-gel-respector_female.glb"
+ },
+ "asics-tiger-gel-mai": {
+  "male": "/models/items/asics-tiger-gel-mai_male.glb",
+  "female": "/models/items/asics-tiger-gel-mai_female.glb"
+ },
+ "asics-tiger-gel-ds-trainer-og": {
+  "male": "/models/items/asics-tiger-gel-ds-trainer-og_male.glb",
+  "female": "/models/items/asics-tiger-gel-ds-trainer-og_female.glb"
+ },
+ "asics-tiger-gel-kayano-trainer": {
+  "male": "/models/items/asics-tiger-gel-kayano-trainer_male.glb",
+  "female": "/models/items/asics-tiger-gel-kayano-trainer_female.glb"
+ },
+ "fila-fila-96": {
+  "male": "/models/items/fila-fila-96_male.glb",
+  "female": "/models/items/fila-fila-96_female.glb"
+ },
+ "fila-bb1-classic": {
+  "male": "/models/items/fila-bb1-classic_male.glb",
+  "female": "/models/items/fila-bb1-classic_female.glb"
+ },
+ "jordan-3-black-cement": {
+  "male": "/models/items/jordan-3-black-cement_male.glb",
+  "female": "/models/items/jordan-3-black-cement_female.glb"
+ },
+ "mizuno-contender": {
+  "male": "/models/items/mizuno-contender_male.glb",
+  "female": "/models/items/mizuno-contender_female.glb"
+ },
+ "mizuno-mxr": {
+  "male": "/models/items/mizuno-mxr_male.glb",
+  "female": "/models/items/mizuno-mxr_female.glb"
+ },
+ "adidas-originals-gazelle-indoor-zhenskaya-rascvetka": {
+  "male": "/models/items/adidas-originals-gazelle-indoor-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/adidas-originals-gazelle-indoor-zhenskaya-rascvetka_female.glb"
+ },
+ "puma-palermo-zhenskaya-rascvetka": {
+  "male": "/models/items/puma-palermo-zhenskaya-rascvetka_male.glb",
+  "female": "/models/items/puma-palermo-zhenskaya-rascvetka_female.glb"
+ },
+ "levi-s-ribcage-straight-jeans": {
+  "male": "/models/items/levi-s-ribcage-straight-jeans_male.glb",
+  "female": "/models/items/levi-s-ribcage-straight-jeans_female.glb"
+ },
+ "puma-mihara-yasuhiro-my-1": {
+  "male": "/models/items/puma-mihara-yasuhiro-my-1_male.glb",
+  "female": "/models/items/puma-mihara-yasuhiro-my-1_female.glb"
+ },
+ "puma-x-rhude-cell-king": {
+  "male": "/models/items/puma-x-rhude-cell-king_male.glb",
+  "female": "/models/items/puma-x-rhude-cell-king_female.glb"
+ },
+ "asics-kiko-kostadinov-gel-kiril": {
+  "male": "/models/items/asics-kiko-kostadinov-gel-kiril_male.glb",
+  "female": "/models/items/asics-kiko-kostadinov-gel-kiril_female.glb"
+ },
+ "asics-andersson-bell-gel-1090": {
+  "male": "/models/items/asics-andersson-bell-gel-1090_male.glb",
+  "female": "/models/items/asics-andersson-bell-gel-1090_female.glb"
+ },
+ "asics-cecilie-bahnsen-gt-2160": {
+  "male": "/models/items/asics-cecilie-bahnsen-gt-2160_male.glb",
+  "female": "/models/items/asics-cecilie-bahnsen-gt-2160_female.glb"
+ },
+ "asics-tiger-gel-spotlyte": {
+  "male": "/models/items/asics-tiger-gel-spotlyte_male.glb",
+  "female": "/models/items/asics-tiger-gel-spotlyte_female.glb"
+ },
+ "asics-tiger-gel-quantum-360": {
+  "male": "/models/items/asics-tiger-gel-quantum-360_male.glb",
+  "female": "/models/items/asics-tiger-gel-quantum-360_female.glb"
+ },
+ "asics-tiger-gel-lyte-mt": {
+  "male": "/models/items/asics-tiger-gel-lyte-mt_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-mt_female.glb"
+ },
+ "asics-tiger-gel-lyte-komachi": {
+  "male": "/models/items/asics-tiger-gel-lyte-komachi_male.glb",
+  "female": "/models/items/asics-tiger-gel-lyte-komachi_female.glb"
+ },
+ "mizuno-gv-87": {
+  "male": "/models/items/mizuno-gv-87_male.glb",
+  "female": "/models/items/mizuno-gv-87_female.glb"
+ },
+ "mizuno-wave-rider-beta": {
+  "male": "/models/items/mizuno-wave-rider-beta_male.glb",
+  "female": "/models/items/mizuno-wave-rider-beta_female.glb"
+ },
+ "mizuno-wave-sky": {
+  "male": "/models/items/mizuno-wave-sky_male.glb",
+  "female": "/models/items/mizuno-wave-sky_female.glb"
+ },
+ "mizuno-wave-rider-neo": {
+  "male": "/models/items/mizuno-wave-rider-neo_male.glb",
+  "female": "/models/items/mizuno-wave-rider-neo_female.glb"
+ },
+ "mizuno-wave-ibuki": {
+  "male": "/models/items/mizuno-wave-ibuki_male.glb",
+  "female": "/models/items/mizuno-wave-ibuki_female.glb"
+ },
+ "mizuno-wave-duel": {
+  "male": "/models/items/mizuno-wave-duel_male.glb",
+  "female": "/models/items/mizuno-wave-duel_female.glb"
+ },
+ "mizuno-morelia-sala": {
+  "male": "/models/items/mizuno-morelia-sala_male.glb",
+  "female": "/models/items/mizuno-morelia-sala_female.glb"
+ },
+ "mizuno-wave-lightning": {
+  "male": "/models/items/mizuno-wave-lightning_male.glb",
+  "female": "/models/items/mizuno-wave-lightning_female.glb"
+ },
+ "mizuno-wave-medal": {
+  "male": "/models/items/mizuno-wave-medal_male.glb",
+  "female": "/models/items/mizuno-wave-medal_female.glb"
+ },
+ "mizuno-wave-kaiserburg": {
+  "male": "/models/items/mizuno-wave-kaiserburg_male.glb",
+  "female": "/models/items/mizuno-wave-kaiserburg_female.glb"
+ },
+ "mizuno-wave-tenjin": {
+  "male": "/models/items/mizuno-wave-tenjin_male.glb",
+  "female": "/models/items/mizuno-wave-tenjin_female.glb"
+ },
+ "diesel-1dr-shoulder-bag": {
+  "male": "/models/items/diesel-1dr-shoulder-bag_male.glb",
+  "female": "/models/items/diesel-1dr-shoulder-bag_female.glb"
+ },
+ "jacquemus-le-chiquito-moyen-bag": {
+  "male": "/models/items/jacquemus-le-chiquito-moyen-bag_male.glb",
+  "female": "/models/items/jacquemus-le-chiquito-moyen-bag_female.glb"
+ },
+ "stussy-women-s-stock-logo-hoodie": {
+  "male": "/models/items/stussy-women-s-stock-logo-hoodie_male.glb",
+  "female": "/models/items/stussy-women-s-stock-logo-hoodie_female.glb"
+ },
+ "ganni-bou-bag": {
+  "male": "/models/items/ganni-bou-bag_male.glb",
+  "female": "/models/items/ganni-bou-bag_female.glb"
+ },
+ "puma-cell-endura": {
+  "male": "/models/items/puma-cell-endura_male.glb",
+  "female": "/models/items/puma-cell-endura_female.glb"
+ },
+ "asics-c-p-company-gel-quantum": {
+  "male": "/models/items/asics-c-p-company-gel-quantum_male.glb",
+  "female": "/models/items/asics-c-p-company-gel-quantum_female.glb"
+ },
+ "asics-affix-gel-kinsei": {
+  "male": "/models/items/asics-affix-gel-kinsei_male.glb",
+  "female": "/models/items/asics-affix-gel-kinsei_female.glb"
+ },
+ "converse-a-cold-wall-sponge-crater": {
+  "male": "/models/items/converse-a-cold-wall-sponge-crater_male.glb",
+  "female": "/models/items/converse-a-cold-wall-sponge-crater_female.glb"
+ },
+ "salomon-xt-6": {
+  "male": "/models/items/salomon-xt-6_male.glb",
+  "female": "/models/items/salomon-xt-6_female.glb"
+ },
+ "salomon-xt-wings-2": {
+  "male": "/models/items/salomon-xt-wings-2_male.glb",
+  "female": "/models/items/salomon-xt-wings-2_female.glb"
+ },
+ "salomon-acs-pro-advanced": {
+  "male": "/models/items/salomon-acs-pro-advanced_male.glb",
+  "female": "/models/items/salomon-acs-pro-advanced_female.glb"
+ },
+ "salomon-xa-pro-3d": {
+  "male": "/models/items/salomon-xa-pro-3d_male.glb",
+  "female": "/models/items/salomon-xa-pro-3d_female.glb"
+ },
+ "salomon-speedcross-3": {
+  "male": "/models/items/salomon-speedcross-3_male.glb",
+  "female": "/models/items/salomon-speedcross-3_female.glb"
+ },
+ "salomon-speedcross-6": {
+  "male": "/models/items/salomon-speedcross-6_male.glb",
+  "female": "/models/items/salomon-speedcross-6_female.glb"
+ },
+ "salomon-snowcross": {
+  "male": "/models/items/salomon-snowcross_male.glb",
+  "female": "/models/items/salomon-snowcross_female.glb"
+ },
+ "salomon-s-lab-xt-4": {
+  "male": "/models/items/salomon-s-lab-xt-4_male.glb",
+  "female": "/models/items/salomon-s-lab-xt-4_female.glb"
+ },
+ "nike-acg-women-s-trail-jacket": {
+  "male": "/models/items/nike-acg-women-s-trail-jacket_male.glb",
+  "female": "/models/items/nike-acg-women-s-trail-jacket_female.glb"
+ },
+ "arc-teryx-gamma-lightweight-hoody-zhenskaya": {
+  "male": "/models/items/arc-teryx-gamma-lightweight-hoody-zhenskaya_male.glb",
+  "female": "/models/items/arc-teryx-gamma-lightweight-hoody-zhenskaya_female.glb"
+ },
+ "oakley-sutro-lite-sunglasses": {
+  "male": "/models/items/oakley-sutro-lite-sunglasses_male.glb",
+  "female": "/models/items/oakley-sutro-lite-sunglasses_female.glb"
+ },
+ "puma-slipstream": {
+  "male": "/models/items/puma-slipstream_male.glb",
+  "female": "/models/items/puma-slipstream_female.glb"
+ },
+ "converse-pro-leather": {
+  "male": "/models/items/converse-pro-leather_male.glb",
+  "female": "/models/items/converse-pro-leather_female.glb"
+ },
+ "jordan-air-jordan-1-high": {
+  "male": "/models/items/jordan-air-jordan-1-high_male.glb",
+  "female": "/models/items/jordan-air-jordan-1-high_female.glb"
+ },
+ "jordan-air-jordan-3": {
+  "male": "/models/items/jordan-air-jordan-3_male.glb",
+  "female": "/models/items/jordan-air-jordan-3_female.glb"
+ },
+ "jordan-air-jordan-4": {
+  "male": "/models/items/jordan-air-jordan-4_male.glb",
+  "female": "/models/items/jordan-air-jordan-4_female.glb"
+ },
+ "jordan-air-jordan-5": {
+  "male": "/models/items/jordan-air-jordan-5_male.glb",
+  "female": "/models/items/jordan-air-jordan-5_female.glb"
+ },
+ "jordan-air-jordan-6": {
+  "male": "/models/items/jordan-air-jordan-6_male.glb",
+  "female": "/models/items/jordan-air-jordan-6_female.glb"
+ },
+ "jordan-air-jordan-11": {
+  "male": "/models/items/jordan-air-jordan-11_male.glb",
+  "female": "/models/items/jordan-air-jordan-11_female.glb"
+ },
+ "jordan-air-jordan-12": {
+  "male": "/models/items/jordan-air-jordan-12_male.glb",
+  "female": "/models/items/jordan-air-jordan-12_female.glb"
+ },
+ "jordan-air-jordan-13": {
+  "male": "/models/items/jordan-air-jordan-13_male.glb",
+  "female": "/models/items/jordan-air-jordan-13_female.glb"
+ },
+ "jordan-air-jordan-14": {
+  "male": "/models/items/jordan-air-jordan-14_male.glb",
+  "female": "/models/items/jordan-air-jordan-14_female.glb"
+ },
+ "jordan-12-flu-game": {
+  "male": "/models/items/jordan-12-flu-game_male.glb",
+  "female": "/models/items/jordan-12-flu-game_female.glb"
+ },
+ "fila-grant-hill-2": {
+  "male": "/models/items/fila-grant-hill-2_male.glb",
+  "female": "/models/items/fila-grant-hill-2_female.glb"
+ },
+ "vans-rowley-xlt": {
+  "male": "/models/items/vans-rowley-xlt_male.glb",
+  "female": "/models/items/vans-rowley-xlt_female.glb"
+ },
+ "vans-chukka-low": {
+  "male": "/models/items/vans-chukka-low_male.glb",
+  "female": "/models/items/vans-chukka-low_female.glb"
+ },
+ "converse-cons-one-star-pro": {
+  "male": "/models/items/converse-cons-one-star-pro_male.glb",
+  "female": "/models/items/converse-cons-one-star-pro_female.glb"
+ },
+ "converse-fastbreak": {
+  "male": "/models/items/converse-fastbreak_male.glb",
+  "female": "/models/items/converse-fastbreak_female.glb"
+ },
+ "puma-velophasis": {
+  "male": "/models/items/puma-velophasis_male.glb",
+  "female": "/models/items/puma-velophasis_female.glb"
+ },
+ "jordan-11-space-jam": {
+  "male": "/models/items/jordan-11-space-jam_male.glb",
+  "female": "/models/items/jordan-11-space-jam_female.glb"
+ }
+}
