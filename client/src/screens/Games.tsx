@@ -1,6 +1,6 @@
 import { Cases } from './Cases.tsx';
 import { Upgrader } from './Upgrader.tsx';
-import { Pvp } from './Pvp.tsx';
+import { Rooms } from './Rooms.tsx';
 import { Rate } from './Rate.tsx';
 import { Icon } from '../components/ui.tsx';
 import { useStore, type GameView } from '../store.tsx';
@@ -35,8 +35,8 @@ export function Games() {
   const back = <button type="button" className="back" onClick={() => setGameView('menu')}>← Игры</button>;
   const body = gameView === 'cases' ? <Cases />
     : gameView === 'upgrader' ? <Upgrader />
-    : gameView === 'dice' ? <Pvp initialMode="dice" />
-    : gameView === 'tapper' ? <Pvp initialMode="clicker" />
+    : gameView === 'dice' ? <Rooms game="dice" />
+    : gameView === 'tapper' ? <Rooms game="tapper" />
     : <Rate />;
   return <>{back}{body}</>;
 }
