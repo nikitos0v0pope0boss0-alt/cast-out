@@ -82,7 +82,18 @@ export function Cases() {
   const [loading, setLoading] = useState(false);
   const [bulkCount, setBulkCount] = useState(2);
   const [bulkResults, setBulkResults] = useState<{ box: CaseDef; results: OpenResult[] } | null>(null);
+  const [query, setQuery] = useState('');
+  const [sortBy, setSortBy] = useState<'default' | 'price-asc' | 'price-desc' | 'name'>('default');
+  const [bulkAnim, setBulkAnim] = useState<{ count: number; name: string } | null>(null);
   const box = catalog.cases.find((c) => c.id === selected);
+  const visibleCases = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const list = sortCases(catalog.cases).filter((c) => !q || c.name.toLowerCase().includes(q) || c.theme.toLowerCase().includes(q));
+    if (sortBy === 'price-asc') return [...list].sort((a, b) => a.price - b.price);
+    if (sortBy === 'price-desc') return [...list].sort((a, b) => b.price - a.price);
+    if (sortBy === 'name') return [...list].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+    return list;
+  }, [catalog.cases, query, sortBy]);
   useEffect(() => { void reloadCatalog(); }, []);
 
   const open = async (c: CaseDef, free: boolean) => {
@@ -106,12 +117,16 @@ export function Cases() {
   const openBulk = async (c: CaseDef, count: number) => {
     if (loading || balance < c.price * count) return;
     setLoading(true); setOpening(null); setBulkResults(null);
+    setBulkAnim({ count, name: c.name });
+    const started = Date.now();
     try {
       const requestIds = Array.from({ length: count }, () => requestId());
       const r = await retrying(() => request<{ result: OpenResult[]; state: PlayerState }>('POST', `/api/cases/${c.id}/open-bulk`, { count, requestIds, expectedPrice: c.price }));
+      // Анимация идёт не меньше 2.4 с, даже если сервер ответил быстро.
+      await new Promise((res) => setTimeout(res, Math.max(0, 2400 - (Date.now() - started))));
       apply(r.state); setBulkResults({ box: c, results: r.result }); haptic('success');
     } catch (e) { toast((e as Error).message, 'error'); await refresh(); }
-    finally { setLoading(false); }
+    finally { setLoading(false); setBulkAnim(null); }
   };
 
 
@@ -119,8 +134,18 @@ export function Cases() {
     <div className="page">
       <h1>Кейсы</h1>
       <p className="lead">Шансы каждой вещи видны до открытия. Результат определяет сервер.</p>
+      <div className="case-filters">
+        <input type="search" placeholder="Поиск по названию или теме" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Поиск кейсов" />
+        <select aria-label="Сортировка" value={sortBy} onChange={(e) => setSortBy(e.target.value as typeof sortBy)}>
+          <option value="default">По категориям</option>
+          <option value="price-asc">Дешевле</option>
+          <option value="price-desc">Дороже</option>
+          <option value="name">По названию</option>
+        </select>
+      </div>
+      {visibleCases.length === 0 && <p className="empty">Ничего не нашли.</p>}
       <div className="ios-list">
-        {sortCases(catalog.cases).map((c) => <button type="button" key={c.id} className="ios-row case-row" onClick={() => setSelected(c.id)} data-case={c.slug}>
+        {visibleCases.map((c) => <button type="button" key={c.id} className="ios-row case-row" onClick={() => setSelected(c.id)} data-case={c.slug}>
           <span className="case-thumb"><CaseBox c={c} /></span>
           <span className="ios-text"><b>{c.name}</b><small>{c.theme} · {c.drops.length} вещей</small>
             <span className="case-preview">{previewDrops(c.drops).map((d) => { const it = items.get(d.itemId); return it ? <span key={d.itemId} className="case-mini"><ItemImage item={it} /></span> : null; })}</span>
@@ -156,6 +181,7 @@ export function Cases() {
       </footer>
       {detail !== null && <ItemSheet itemId={detail} onClose={() => setDetail(null)} />}
       {bulkResults && <div className="sheet-backdrop" role="dialog" aria-modal="true"><section className="sheet bulk-results"><button className="sheet-close" onClick={() => setBulkResults(null)}>✕</button><h2>Результаты · {bulkResults.results.length} кейса</h2><div className="grid">{bulkResults.results.map((r,i)=>{const it=items.get(r.itemId);return it?<ItemCard key={r.userItemId} item={it} note={r.isNew?'НОВИНКА':'ДУБЛИКАТ'} onClick={()=>setDetail(it.id)}/>:null;})}</div><button className="btn primary wide" onClick={()=>setBulkResults(null)}>Забрать в коллекцию</button></section></div>}
+      {bulkAnim && <div className="bulk-anim" role="status" aria-live="polite"><h2>{bulkAnim.name}</h2><div className="bulk-reels">{Array.from({ length: bulkAnim.count }, (_, i) => <div key={i} className="bulk-reel" style={{ animationDelay: `${i * 120}ms` }}><span /></div>)}</div><p>Открываем {bulkAnim.count} шт.…</p></div>}
       {overlay}
     </div>
   );

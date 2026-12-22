@@ -371,3 +371,13 @@ h2 { font-size: 20px; font-weight: 600; }
 .feed { padding: 16px 12px 120px; }
 .feed h2 { font-size: 17px; margin: 0 0 8px; }
 .feed-empty { color: var(--muted); font-size: 14px; }
+
+/* Блок 3: кейсы — фильтры и массовое открытие */
+.case-filters { display: flex; gap: 8px; margin: 8px 0 12px; }
+.case-filters input { flex: 1; min-width: 0; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: #fff; font: inherit; }
+.case-filters select { padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: #fff; font: inherit; }
+.bulk-anim { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: rgba(0,0,0,.92); color: #fff; }
+.bulk-reels { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 92vw; }
+.bulk-reel { width: 64px; height: 96px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(#1c1c1e, #2c2c2e); position: relative; }
+.bulk-reel span { position: absolute; left: 0; right: 0; height: 40%; background: linear-gradient(transparent, rgba(10,132,255,.5), transparent); animation: bulk-spin .5s linear infinite; }
+@keyframes bulk-spin { from { top: -40%; } to { top: 100%; } }
