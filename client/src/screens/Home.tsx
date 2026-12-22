@@ -53,6 +53,10 @@ export function Home() {
   const p = state.profile;
   return (
     <div className="home">
+      <div className="home-top">
+        <button type="button" className="big-tile" data-go="collection" onClick={() => go('collection')}><Icon name="collection" size={28} /><b>Коллекция</b><small>{state.inventory.length} вещей</small></button>
+        <button type="button" className="big-tile" data-go="outfits" onClick={() => go('outfits')}><Icon name="outfits" size={28} /><b>Аутфиты</b><small>{state.outfits.length} образов</small></button>
+      </div>
       <CharacterView character={state.character ?? DEFAULT_CHARACTER} worn={worn(active?.slots)} />
       <div className="home-info">
         <div className="income"><small>Доход образа</small><strong data-test="income">+{rate(p.effectiveRate)}</strong><span>LAVE / сек{p.multiplier > 1 ? ` · ×${p.multiplier}` : ''}</span></div>
@@ -63,6 +67,10 @@ export function Home() {
         {CATEGORIES.map((c) => <button type="button" key={c} aria-label={CATEGORY_LABELS[c]} title={CATEGORY_LABELS[c]} data-slot={c}
           className={active?.slots[c] ? 'rail-btn on' : 'rail-btn'} onClick={() => setSlot(c)}><Icon name={c} /></button>)}
       </nav>
+      <section className="feed" aria-label="Новости">
+        <h2>Новости</h2>
+        <p className="feed-empty">Пока тут пусто. Новости и посты появятся здесь.</p>
+      </section>
       <div className="home-bottom">
         {p.freeCases > 0 && freeCase && <button type="button" className="free-banner" onClick={() => go('cases')}><b>Бесплатный кейс ждёт</b><span>{freeCase.name} →</span></button>}
         <Bonus />
