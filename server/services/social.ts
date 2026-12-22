@@ -3,7 +3,8 @@ import type { Db } from '../db/index.ts';
 import { AppError, bad, conflict } from '../lib/util.ts';
 import { changeBalance, lockUser } from './account.ts';
 
-const RATING_PRICE = 10_000; // 10 LAVE; database/API use milli-LAVE.
+const RATING_REWARD = 5_000; // +5 LAVE за оценку, в милли-LAVE.
+const RATING_XP = 10; // +10 опыта за оценку.
 
 export async function listRateableOutfits(db: Db, userId: number) {
   const rows = await db.query(`
@@ -39,15 +40,13 @@ export async function rateOutfit(db: Db, voterId: number, outfitId: number) {
     if (!stillActive) throw new AppError(404,'outfit_not_found','Этот образ больше не активен');
     const inserted = await q.query(`INSERT INTO outfit_ratings(outfit_id,owner_id,voter_id,amount)
       VALUES($1,$2,$3,$4) ON CONFLICT(outfit_id,voter_id) DO NOTHING RETURNING id`,
-      [outfitId,ownerId,voterId,RATING_PRICE]);
+      [outfitId,ownerId,voterId,RATING_REWARD]);
     if (!inserted.length) throw conflict('Ты уже оценивал этот образ','already_rated');
-    const [voter] = await q.query('SELECT * FROM users WHERE id=$1', [voterId]);
-    const [owner] = await q.query('SELECT * FROM users WHERE id=$1', [ownerId]);
-    // Re-fetch locked rows after lockUser settled passive income.
-    if (!voter || !owner) throw new AppError(404,'user_not_found','Игрок не найден');
-    await changeBalance(q,voter,-RATING_PRICE,'outfit_rating_paid',{outfitId,ownerId});
-    await changeBalance(q,owner,RATING_PRICE,'outfit_rating_received',{outfitId,voterId});
-    return { ok:true, paid:RATING_PRICE, earned:RATING_PRICE };
+    // Оценивающий получает награду, ничего не платит. Владелец образа ничего не получает.
+    const { user: voter } = await lockUser(q, voterId);
+    await changeBalance(q,voter,RATING_REWARD,'outfit_rating_reward',{outfitId});
+    await q.query('UPDATE users SET xp = xp + $2 WHERE id = $1', [voterId, RATING_XP]);
+    return { ok:true, paid:0, earned:RATING_REWARD, xp:RATING_XP };
   });
 }
 

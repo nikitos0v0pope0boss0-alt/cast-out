@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { haptic, request } from '../api.ts';
 import { useStore } from '../store.tsx';
 import { lave } from '../format.ts';
@@ -26,12 +26,23 @@ export function Rate() {
     void refresh();
   };
 
+  // Свайп: вправо — плохо, влево — хорошо (как в спецификации). Кнопки дублируют жесты.
+  const drag = useRef<{ x: number; id: number } | null>(null);
+  const [dx, setDx] = useState(0);
+  const onDown = (e: React.PointerEvent) => { drag.current = { x: e.clientX, id: e.pointerId }; (e.target as HTMLElement).setPointerCapture?.(e.pointerId); };
+  const onMove = (e: React.PointerEvent) => { if (drag.current) setDx(e.clientX - drag.current.x); };
+  const onUp = () => {
+    const d = dx; drag.current = null; setDx(0);
+    if (d > 90) void vote(false); else if (d < -90) void vote(true);
+  };
+
   if (!loaded) return <div className="page"><p className="empty">Загружаем образы…</p></div>;
   if (!current) return <div className="page"><h1>Оценки</h1><p className="empty">Образы закончились. Загляни позже.</p></div>;
   return (
     <div className="page rate">
       <h1>Оценки</h1>
-      <article className="rate-card">
+      <article className="rate-card" style={{ transform: `translateX(${dx}px) rotate(${dx / 30}deg)` }}
+        onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} data-test="rate-card">
         <small>{current.nickname}</small>
         <b>{current.name}</b>
         <p>{current.items || 'Пустой образ'}</p>
