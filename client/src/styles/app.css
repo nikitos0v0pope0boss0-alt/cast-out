@@ -398,3 +398,8 @@ h2 { font-size: 20px; font-weight: 600; }
 .post-card img { width: 100%; border-radius: 12px; max-height: 220px; object-fit: cover; }
 .post-card p { color: var(--muted); white-space: pre-line; }
 .post-card small { color: var(--muted); }
+
+/* 3D-модель кейса */
+.case-model { width: 100%; position: relative; }
+.case-model canvas { display: block; width: 100% !important; height: 100% !important; }
+.case-model-fallback { width: 100%; }

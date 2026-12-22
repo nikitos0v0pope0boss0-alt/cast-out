@@ -4,6 +4,7 @@ import { haptic, request, requestId, retrying } from '../api.ts';
 import { CaseBox, Icon, ItemCard, ItemImage, ItemSheet, rarityVar } from '../components/ui.tsx';
 import { lave, percent, rarityRank, rate } from '../format.ts';
 import { useLiveBalance, useStore } from '../store.tsx';
+import { CaseModel } from '../three/CaseModel.tsx';
 
 const WIN_INDEX = 42;
 
@@ -39,6 +40,7 @@ function Opening({ box, result, onClose, onAgain, onAgainLabel }: { box: CaseDef
     <div className="opening" style={rarityVar(rarity.color)} role="dialog" aria-modal="true" aria-label="Открытие кейса">
       {!revealed ? <>
         <h2>{box.name}</h2>
+        <CaseModel height={150} />
         <div className="reel"><div className="reel-marker" /><div className="reel-strip" ref={strip}>
           {reel.map((it, i) => <div key={i} className="reel-cell" style={rarityVar(catalog.rarities[it.rarity].color)}><ItemImage item={it} /></div>)}
         </div></div>
@@ -165,7 +167,7 @@ export function Cases() {
   return (
     <div className="page has-footer">
       <button type="button" className="back" onClick={() => setSelected(null)}>← Все кейсы</button>
-      <div className="case-hero"><CaseBox c={box} size="lg" /><h1>{box.name}</h1><p className="lead">{box.theme}. {box.description}</p></div>
+      <div className="case-hero"><CaseModel height={200} /><h1>{box.name}</h1><p className="lead">{box.theme}. {box.description}</p></div>
       <h2>Шансы по редкости</h2>
       <div className="odds">{Object.entries(box.rarityChances).reverse().map(([r, chance]) => {
         const s = catalog.rarities[r as keyof typeof catalog.rarities];
