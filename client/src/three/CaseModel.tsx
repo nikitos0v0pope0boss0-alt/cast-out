@@ -7,7 +7,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
  * Открытие — вспышка и появление вещи над кейсом, как в основной анимации открытия.
  * Если модель не загрузилась, показываем запасной вариант (fallback), игра не падает.
  */
-export function CaseModel({ spin = true, height = 180 }: { spin?: boolean; height?: number }) {
+export function CaseModel({ spin = true, height = 180, tint }: { spin?: boolean; height?: number; tint?: string }) {
   const host = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
 
@@ -27,6 +27,12 @@ export function CaseModel({ spin = true, height = 180 }: { spin?: boolean; heigh
     new GLTFLoader().load('/models/case.glb', (gltf) => {
       if (!alive) return;
       const model = gltf.scene;
+      if (tint) model.traverse((o) => {
+        const mesh = o as THREE.Mesh;
+        if (!mesh.isMesh) return;
+        const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+        for (const m of mats) { const std = m as THREE.MeshStandardMaterial; if (std.color) std.color.set(tint); }
+      });
       holder.add(model);
       holder.updateMatrixWorld(true);
       const box = new THREE.Box3().setFromObject(holder);
@@ -50,8 +56,14 @@ export function CaseModel({ spin = true, height = 180 }: { spin?: boolean; heigh
       renderer.dispose();
       renderer.domElement.remove();
     };
-  }, [spin, height]);
+  }, [spin, height, tint]);
 
   if (failed) return <div className="case-model-fallback" style={{ height }} aria-hidden />;
   return <div ref={host} className="case-model" style={{ height }} />;
+}
+
+/** Свой оттенок для каждого кейса: стабильный по номеру (C01…C50), без повторов в соседних кейсах. */
+export function caseTint(slug: string): string {
+  const n = Number(slug.replace(/\D/g, '')) || 1;
+  return `hsl(${(n * 47) % 360}, 55%, 62%)`;
 }

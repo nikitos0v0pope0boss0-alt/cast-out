@@ -403,3 +403,20 @@ h2 { font-size: 20px; font-weight: 600; }
 .case-model { width: 100%; position: relative; }
 .case-model canvas { display: block; width: 100% !important; height: 100% !important; }
 .case-model-fallback { width: 100%; }
+
+/* Редизайн: стеклянные панели и металлические кнопки (серый, белый, тёмно-синий) */
+.panel, .row-card, .post-card, .pass-track, .sheet {
+  background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02)), rgba(26,34,50,.72);
+  -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid rgba(255,255,255,.08);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 8px 24px rgba(0,0,0,.25);
+}
+.btn.primary {
+  background: linear-gradient(180deg, #5b7fbf 0%, #1d4ed8 48%, #1e3a8a 100%);
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 4px 14px rgba(29,78,216,.35);
+}
+.big-tile {
+  background: linear-gradient(160deg, rgba(255,255,255,.14), rgba(255,255,255,.02) 40%, rgba(30,58,138,.35)), #1a2232;
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+}
