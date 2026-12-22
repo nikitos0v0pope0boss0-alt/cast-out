@@ -6,7 +6,7 @@ import { randomUUID } from 'node:crypto';
 import type { Db, Queryable } from '../db/index.ts';
 import type { Env } from '../env.ts';
 import { AppError, conflict, notFound } from '../lib/util.ts';
-import { addTransaction, grantItem, lockUser, recompute, removeItem } from './account.ts';
+import { addTransaction, changeBalance, grantItem, lockUser, recompute, removeItem } from './account.ts';
 
 export type BotApi = (method: string, body: object) => Promise<any>;
 
@@ -37,8 +37,10 @@ export async function createPayment(db: Db, env: Env, bot: BotApi, userId: numbe
   if (env.paymentsMode === 'off') throw conflict('Покупки пока отключены', 'payments_off');
   const [p] = await db.query('SELECT * FROM products WHERE id = $1 AND enabled', [productId]);
   if (!p) throw notFound('Товар недоступен');
-  const [owned] = await db.query('SELECT 1 FROM user_items WHERE user_id = $1 AND item_id = $2', [userId, p.item_id]);
-  if (owned) throw conflict('Эта вещь уже у тебя', 'owned');
+  if (p.item_id !== null) {
+    const [owned] = await db.query('SELECT 1 FROM user_items WHERE user_id = $1 AND item_id = $2', [userId, p.item_id]);
+    if (owned) throw conflict('Эта вещь уже у тебя', 'owned');
+  }
   const id = randomUUID();
   await db.query('INSERT INTO payments (id, user_id, product_id, stars, mode) VALUES ($1,$2,$3,$4,$5)', [id, userId, p.id, p.stars, env.paymentsMode]);
   if (env.paymentsMode === 'test') return { paymentId: id, mode: 'test' as const, invoiceLink: null };
@@ -56,13 +58,23 @@ export async function fulfill(db: Db, paymentId: string, chargeId: string, expec
     if (!head || (expect.userId !== undefined && head.user_id !== expect.userId)) throw notFound('Платёж не найден');
     await lockUser(q, head.user_id, { allowBanned: true });
     const [pm] = await q.query(
-      'SELECT pm.*, p.item_id, p.title FROM payments pm JOIN products p ON p.id = pm.product_id WHERE pm.id = $1 FOR UPDATE OF pm', [paymentId]);
+      'SELECT pm.*, p.item_id, p.title, p.kind, p.tier, p.lave FROM payments pm JOIN products p ON p.id = pm.product_id WHERE pm.id = $1 FOR UPDATE OF pm', [paymentId]);
     if (pm!.mode !== expect.mode) throw conflict('Неверный режим платежа', 'mode');
     if (pm!.status !== 'created') return { credited: false };
     const [dup] = await q.query('SELECT 1 FROM payments WHERE charge_id = $1', [chargeId]);
     if (dup) return { credited: false };
-    const got = await grantItem(q, pm!.user_id, pm!.item_id, { source: 'shop', label: 'Магазин Stars', bound: true });
-    await q.query("UPDATE payments SET status = 'paid', charge_id = $2, paid_at = now(), user_item_id = $3 WHERE id = $1", [paymentId, chargeId, got.userItemId]);
+    let userItemId: number | null = null;
+    if (pm!.kind === 'subscription') {
+      // Подписку только повышаем: покупка серебра у золотого игрока ничего не понижает.
+      await q.query(`UPDATE users SET pass_tier = $2 WHERE id = $1 AND (pass_tier = 'free' OR ($2 = 'gold' AND pass_tier = 'silver'))`, [pm!.user_id, pm!.tier]);
+    } else if (pm!.kind === 'lave') {
+      const { user } = await lockUser(q, pm!.user_id, { allowBanned: true });
+      await changeBalance(q, user, Number(pm!.lave), 'stars_lave', { stars: pm!.stars, product: pm!.title });
+    } else {
+      const got = await grantItem(q, pm!.user_id, pm!.item_id, { source: 'shop', label: 'Магазин Stars', bound: true });
+      userItemId = got.userItemId;
+    }
+    await q.query("UPDATE payments SET status = 'paid', charge_id = $2, paid_at = now(), user_item_id = $3 WHERE id = $1", [paymentId, chargeId, userItemId]);
     await addTransaction(q, pm!.user_id, 'stars_purchase', 0, { stars: pm!.stars, product: pm!.title, mode: pm!.mode });
     await recompute(q, pm!.user_id);
     return { credited: true };

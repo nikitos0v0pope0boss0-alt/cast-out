@@ -142,7 +142,7 @@ function OutfitPass() {
 
 interface Shop {
   mode: 'off' | 'test' | 'live';
-  products: { id: number; title: string; description: string; stars: number; itemId: number; owned: boolean }[];
+  products: { id: number; title: string; description: string; stars: number; itemId: number | null; owned: boolean }[];
   history: { id: string; title: string; stars: number; status: string; mode: string; createdAt: string }[];
 }
 
@@ -173,7 +173,7 @@ function ShopSection() {
     {data.mode === 'test' && <p className="hint">Тестовый режим: настоящие Stars не списываются.</p>}
     {data.mode === 'off' && <p className="hint">Покупки пока отключены.</p>}
     <p className="hint">За Stars продаются только конкретные косметические вещи — без случайности.</p>
-    {data.products.map((p) => { const item = items.get(p.itemId); return <article key={p.id} className="row-card">
+    {data.products.map((p) => { const item = p.itemId ? items.get(p.itemId) : undefined; return <article key={p.id} className="row-card">
       <span className="row-art">{item && <ItemImage item={item} />}</span>
       <div><b>{p.title}</b><p>{p.description}</p>{item && <small>+{rate(item.income)} LAVE/сек</small>}</div>
       <button type="button" className="btn small primary" disabled={busy || p.owned || data.mode === 'off'} onClick={() => buy(p.id, p.stars, p.title)}>{p.owned ? 'Куплено' : `${p.stars} ⭐`}</button>

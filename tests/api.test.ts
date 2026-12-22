@@ -291,7 +291,7 @@ test('рефералы: условия, защита от самоприглаш
 test('Stars: тестовый режим, однократное зачисление, привязанные вещи, возврат', async () => {
   const p = await player();
   const shop = await ok('GET', '/api/shop', { token: p.token });
-  const inv = await ok('POST', '/api/shop/invoice', { token: p.token, body: { productId: shop.products[0].id } });
+  const inv = await ok('POST', '/api/shop/invoice', { token: p.token, body: { productId: shop.products.find((x: any) => x.itemId).id } });
   const stranger = await player();
   assert.equal((await call('POST', '/api/shop/test-pay', { token: stranger.token, body: { paymentId: inv.paymentId } })).status, 404);
   const pays = await Promise.all(Array.from({ length: 4 }, () => ok('POST', '/api/shop/test-pay', { token: p.token, body: { paymentId: inv.paymentId } })));
@@ -300,7 +300,7 @@ test('Stars: тестовый режим, однократное зачисле�
   assert.equal(s.inventory.length, 1);
   assert.ok(s.inventory[0]!.bound);
   assert.equal((await call('POST', `/api/items/${s.inventory[0]!.id}/sell`, { token: p.token })).status, 409);
-  assert.equal((await call('POST', '/api/shop/invoice', { token: p.token, body: { productId: shop.products[0].id } })).status, 409);
+  assert.equal((await call('POST', '/api/shop/invoice', { token: p.token, body: { productId: shop.products.find((x: any) => x.itemId).id } })).status, 409);
   await admin('POST', `/payments/${inv.paymentId}/refund`);
   assert.equal((await state(p)).inventory.length, 0);
 });
@@ -310,7 +310,7 @@ test('Stars: боевой webhook проверяет секрет, сумму и
   env.paymentsMode = 'live';
   try {
     const shop = await ok('GET', '/api/shop', { token: p.token });
-    const product = shop.products[1];
+    const product = shop.products.filter((x: any) => x.itemId)[1];
     const inv = await ok('POST', '/api/shop/invoice', { token: p.token, body: { productId: product.id } });
     assert.equal(inv.mode, 'live');
     assert.equal(botCalls.at(-1)!.body.currency, 'XTR');
@@ -452,4 +452,29 @@ test('посты: админ публикует, игрок видит толь�
   assert.ok(!feed.some((x) => x.id === hidden.id), 'черновик не виден игроку');
   await admin('DELETE', `/posts/${shown.id}`);
   assert.ok(!(await ok<any[]>('GET', '/api/posts', { token: p.token })).some((x) => x.id === shown.id));
+});
+
+test('Stars: подписка пасса и пачка LAVE зачисляются один раз, подписка не понижается', async () => {
+  const p = await player();
+  const products = (await ok<any>('GET', '/api/shop', { token: p.token })).products as { id: number; slug?: string; title: string }[];
+  const [gold] = await db.query(`SELECT id FROM products WHERE slug='pass-gold'`);
+  const [silver] = await db.query(`SELECT id FROM products WHERE slug='pass-silver'`);
+  const [lave10k] = await db.query(`SELECT id FROM products WHERE slug='lave-10k'`);
+  assert.ok(products.length >= 4, 'товары видны в магазине');
+  const buy = async (productId: number) => {
+    const inv = await ok<any>('POST', '/api/shop/invoice', { token: p.token, body: { productId } });
+    await ok('POST', '/api/shop/test-pay', { token: p.token, body: { paymentId: inv.paymentId } });
+    return inv.paymentId as string;
+  };
+  const before = (await state(p)).profile.balance;
+  const payId = await buy(lave10k!.id);
+  await buy(lave10k!.id); // вторая отдельная покупка — ещё 10 000 LAVE
+  await buy(gold!.id);
+  await buy(silver!.id); // серебро после золота — не понижает
+  const [tier] = await db.query('SELECT pass_tier FROM users WHERE id=$1', [p.id]);
+  assert.equal(tier.pass_tier, 'gold');
+  const after = (await state(p)).profile.balance;
+  assert.equal(after - before, 2 * 10000 * UNIT, 'LAVE зачислены два раза (две отдельные покупки), не больше');
+  const [pm] = await db.query('SELECT status FROM payments WHERE id=$1', [payId]);
+  assert.equal(pm.status, 'paid');
 });

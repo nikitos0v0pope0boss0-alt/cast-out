@@ -162,6 +162,24 @@ CREATE TABLE IF NOT EXISTS products (
   enabled boolean NOT NULL DEFAULT true
 );
 
+-- Товары Stars: вещь, подписка пасса или пачка LAVE.
+ALTER TABLE products ADD COLUMN IF NOT EXISTS kind text NOT NULL DEFAULT 'item' CHECK (kind IN ('item','subscription','lave'));
+ALTER TABLE products ADD COLUMN IF NOT EXISTS tier text CHECK (tier IN ('silver','gold'));
+ALTER TABLE products ADD COLUMN IF NOT EXISTS lave bigint NOT NULL DEFAULT 0 CHECK (lave >= 0);
+ALTER TABLE products ALTER COLUMN item_id DROP NOT NULL;
+INSERT INTO products (slug, title, description, stars, item_id, kind, tier)
+  SELECT 'pass-silver', 'Outfit Pass · Серебро', 'Подписка: подарки пасса ×3', 15, NULL, 'subscription', 'silver'
+  WHERE NOT EXISTS (SELECT 1 FROM products WHERE slug = 'pass-silver');
+INSERT INTO products (slug, title, description, stars, item_id, kind, tier)
+  SELECT 'pass-gold', 'Outfit Pass · Золото', 'Подписка: подарки пасса ×10', 150, NULL, 'subscription', 'gold'
+  WHERE NOT EXISTS (SELECT 1 FROM products WHERE slug = 'pass-gold');
+INSERT INTO products (slug, title, description, stars, item_id, kind, lave)
+  SELECT 'lave-1k', '1 000 LAVE', 'Пачка LAVE за Stars', 10, NULL, 'lave', 1000000
+  WHERE NOT EXISTS (SELECT 1 FROM products WHERE slug = 'lave-1k');
+INSERT INTO products (slug, title, description, stars, item_id, kind, lave)
+  SELECT 'lave-10k', '10 000 LAVE', 'Пачка LAVE за Stars', 100, NULL, 'lave', 10000000
+  WHERE NOT EXISTS (SELECT 1 FROM products WHERE slug = 'lave-10k');
+
 CREATE TABLE IF NOT EXISTS payments (
   id text PRIMARY KEY,
   user_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
