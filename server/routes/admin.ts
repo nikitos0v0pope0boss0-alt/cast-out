@@ -1,3 +1,4 @@
+import { setPassTier } from '../services/pass.ts';
 import { z } from 'zod';
 import type { App } from '../app.ts';
 import * as admin from '../services/admin.ts';
@@ -28,6 +29,10 @@ export function adminRoutes({ router, db, env, bot }: App) {
   router.add('POST', '/api/admin/players/:id/grant', A, async ({ params, body }) => {
     const b = z.object({ lave: z.number().int().optional(), itemId: z.number().int().positive().optional(), freeCases: z.number().int().min(-10).max(100).optional() }).parse(body);
     await admin.grant(db, id.parse(params.id), b); return { ok: true };
+  });
+  router.add('POST', '/api/admin/players/:id/pass-tier', A, async ({ params, body }) => {
+    const b = z.object({ tier: z.enum(['free', 'silver', 'gold']) }).parse(body);
+    return setPassTier(db, id.parse(params.id), b.tier);
   });
   router.add('DELETE', '/api/admin/players/:id/items/:item', A, async ({ params }) => {
     await admin.revokeItem(db, id.parse(params.id), id.parse(params.item)); return { ok: true };

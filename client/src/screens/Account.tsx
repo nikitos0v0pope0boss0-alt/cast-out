@@ -89,32 +89,54 @@ function OutfitRatings() {
 
 function DailyWheel() {
   const { toast, refresh } = useStore();
-  const { data, error, load } = useRemote<{available:boolean;prize:number|null}>('/api/wheel');
+  const { data, error, load } = useRemote<{available:boolean;availableAt:string}>('/api/wheel');
   const [busy,setBusy]=useState(false);
-  const spin=async()=>{setBusy(true);try{const r=await request<{prize:number}>('POST','/api/wheel/spin');toast(r.prize>0?`Выпало ${lave(r.prize)} LAVE!`:'Сегодня без выигрыша — удача завтра!');await refresh();await load();}catch(e){toast((e as Error).message,'error');}finally{setBusy(false)}};
+  const spin=async()=>{setBusy(true);try{const r=await request<{prize:number}>('POST','/api/wheel/spin');toast(r.prize>0?`Выпало ${lave(r.prize)} LAVE!`:'Без выигрыша — следующая попытка через 12 часов');await refresh();await load();}catch(e){toast((e as Error).message,'error');}finally{setBusy(false)}};
   if(!data)return <Loading error={error} retry={load}/>;
   return <section className="panel daily-wheel">
     <div className="wheel-disc">🎡</div><h2>Колесо удачи</h2>
-    <p>Один бесплатный запуск каждый день. Можно выиграть от 0 до 50 LAVE.</p>
-    <div className="wheel-prizes">0 · 1 · 2 · 5 · 10 · 25 · 50 LAVE</div>
-    <button className="btn primary wide" disabled={!data.available||busy} onClick={()=>void spin()}>{busy?'Крутим…':data.available?'Крутить бесплатно':'Возвращайся завтра'}</button>
-    {!data.available&&<small className="hint">Сегодняшний результат: {data.prize===0?'0 LAVE':`${lave(data.prize??0)} LAVE`}</small>}
+    <p>Один запуск раз в 12 часов. Шанс на ноль — 50%, от 10 до 1000 LAVE — 30%, от 1000 до 10000 LAVE — 20%.</p>
+    <button className="btn primary wide" disabled={!data.available||busy} onClick={()=>void spin()}>{busy?'Крутим…':data.available?'Крутить бесплатно':`Следующая попытка: ${date(data.availableAt)}`}</button>
   </section>;
 }
 
-interface PassStatus { level:number; xp:number; maxLevel:number; claimedCount:number; tiers:{free:boolean;premium:boolean;vip:boolean;premiumStars:number;vipStars:number}; rewards:{level:number;lave:number;available:boolean;claimed:boolean}[] }
+interface PassLevel { level:number; lave:number; xp:number; shoes:boolean; gift:boolean; available:boolean; claimed:boolean }
+interface PassTrackView { track:'free'|'silver'|'gold'; locked:boolean; levels:PassLevel[] }
+interface PassStatus { level:number; xp:number; maxLevel:number; tier:'free'|'silver'|'gold'; tiers:{track:string;stars:number;multiplier:number;owned:boolean}[]; tracks:PassTrackView[] }
+const TRACK_NAME:Record<string,string> = { free:'FREE', silver:'СЕРЕБРО', gold:'ЗОЛОТО' };
+
 function OutfitPass() {
   const { toast, refresh } = useStore();
   const { data, error, load } = useRemote<PassStatus>('/api/pass');
-  const [busy,setBusy]=useState<number|null>(null);
-  const claim=async(level:number)=>{setBusy(level);try{const r=await request<{lave:number}>('POST','/api/pass/claim',{level});toast(r.lave>0?`Награда получена: ${lave(r.lave)} LAVE`:'Награда получена');await refresh();await load();}catch(e){toast((e as Error).message,'error');}finally{setBusy(null)}};
+  const [busy,setBusy]=useState<string|null>(null);
+  const [open,setOpen]=useState<{track:string;level:PassLevel}|null>(null);
+  const claim=async(track:string,level:number)=>{setBusy(`${track}:${level}`);try{const r=await request<{lave:number}>('POST','/api/pass/claim',{track,level});toast(r.lave>0?`Награда получена: ${lave(r.lave)} LAVE`:'Награда получена');setOpen(null);await refresh();await load();}catch(e){toast((e as Error).message,'error');}finally{setBusy(null)}};
   if(!data)return <Loading error={error} retry={load}/>;
   return <section className="pass-wrap">
-    <div className="panel pass-hero"><div className="pvp-title"><b>OUTFIT PASS · СЕЗОН 01</b><span>БЕСПЛАТНЫЙ</span></div><strong>Уровень {data.level} / {data.maxLevel}</strong><p>Уровень пропуска растёт вместе с уровнем твоего аккаунта.</p><div className="pass-progress"><i style={{width:`${Math.min(100,data.level/data.maxLevel*100)}%`}}/></div><small>Получено наград: {data.claimedCount}</small></div>
-    <div className="pass-tiers"><article className="panel"><b>FREE</b><strong>0 ⭐</strong><small>Доступен всем</small></article><article className="panel locked"><b>PREMIUM</b><strong>{data.tiers.premiumStars} ⭐</strong><small>Дополнительная ветка</small><span>Скоро</span></article><article className="panel locked"><b>VIP</b><strong>{data.tiers.vipStars} ⭐</strong><small>Максимальная ветка</small><span>Скоро</span></article></div>
-    <h3>Награды FREE</h3>
-    <div className="pass-rewards">{data.rewards.map(r=><article className={`panel pass-reward ${r.claimed?'claimed':''}`} key={r.level}><div><small>УРОВЕНЬ {r.level}</small><b>{r.lave>0?`${r.lave} LAVE`:'—'}</b></div>{r.claimed?<span>Получено ✓</span>:r.available?<button className="btn primary small" disabled={busy!==null} onClick={()=>void claim(r.level)}>{busy===r.level?'…':'Забрать'}</button>:<span>{r.level>data.level?'🔒':'—'}</span>}</article>)}</div>
-    <p className="hint">Premium и VIP пока отображаются как закрытые ветки. Покупку за Telegram Stars подключу отдельным этапом, чтобы не списывать Stars до корректной проверки оплаты.</p>
+    <div className="panel pass-hero"><div className="pvp-title"><b>OUTFIT PASS · СЕЗОН 01</b><span>{TRACK_NAME[data.tier]}</span></div><strong>Уровень {data.level} / {data.maxLevel}</strong><p>Уровень пасса растёт вместе с уровнем аккаунта.</p></div>
+    <div className="pass-tiers">{data.tiers.map(t=><article className={`panel ${t.owned?'':'locked'}`} key={t.track}><b>{TRACK_NAME[t.track]}</b><strong>{t.stars} ⭐</strong><small>{t.multiplier>1?`Подарки ×${t.multiplier}`:'Доступен всем'}</small></article>)}</div>
+    {data.tracks.map(tr=><div className="pass-track panel" key={tr.track}>
+      <div className="pvp-title"><b>{TRACK_NAME[tr.track]}</b><span>{tr.locked?'Нужна подписка':'Открыт'}</span></div>
+      <div className="pass-line">
+        {tr.levels.map((l)=><button type="button" key={l.level} className={`pass-point ${l.gift?'gift':''} ${l.claimed?'claimed':''} ${l.level<=data.level?'reached':''}`}
+          disabled={tr.locked} aria-label={`Уровень ${l.level}`} onClick={()=>setOpen({track:tr.track,level:l})}>
+          <span>{l.gift?'🧰':l.level}</span>
+        </button>)}
+      </div>
+    </div>)}
+    {open&&<div className="sheet-backdrop" role="dialog" aria-modal="true" onClick={()=>setOpen(null)}><section className="sheet" onClick={(e)=>e.stopPropagation()}>
+      <button className="sheet-close" onClick={()=>setOpen(null)}>✕</button>
+      <h2>Уровень {open.level.level} · {TRACK_NAME[open.track]}</h2>
+      <p>Внутри:</p>
+      <ul className="pass-contents">
+        <li>{lave(open.level.lave)} LAVE</li>
+        {open.level.xp>0&&<li>{open.level.xp} опыта</li>}
+        {open.level.shoes&&<li>Кроссовки до 300 LAVE</li>}
+      </ul>
+      {open.level.claimed?<p className="hint">Уже получено</p>:open.level.available
+        ?<button className="btn primary wide" disabled={busy!==null} onClick={()=>void claim(open.track,open.level.level)}>{busy?'…':'Забрать'}</button>
+        :<p className="hint">{open.level.level>data.level?'Откроется на уровне '+open.level.level:'Нужна подписка на этот трек'}</p>}
+    </section></div>}
   </section>;
 }
 

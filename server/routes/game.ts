@@ -67,8 +67,8 @@ export function gameRoutes({ router, db, env, bot, limits }: App) {
   router.add('GET', '/api/wheel', 'user', ({ userId }) => wheelStatus(db, userId));
   router.add('GET', '/api/pass', 'user', ({ userId }) => passStatus(db, userId));
   router.add('POST', '/api/pass/claim', 'user', ({ userId, body }) => {
-    const b = z.object({ level: z.number().int().min(1).max(10) }).parse(body);
-    return claimPassReward(db, userId, b.level);
+    const b = z.object({ track: z.enum(['free', 'silver', 'gold']), level: z.number().int() }).parse(body);
+    return claimPassReward(db, userId, b.track, b.level);
   });
   router.add('POST', '/api/wheel/spin', 'user', ({ userId }) => spinWheel(db, userId));
 

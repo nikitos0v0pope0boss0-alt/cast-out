@@ -251,11 +251,21 @@ CREATE TABLE IF NOT EXISTS daily_wheel_spins (
 -- Free Outfit Pass rewards: one claim per player and level.
 CREATE TABLE IF NOT EXISTS pass_claims (
   user_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  track text NOT NULL DEFAULT 'free' CHECK(track IN ('free','silver','gold')),
   level int NOT NULL CHECK(level BETWEEN 1 AND 10),
   reward bigint NOT NULL DEFAULT 0 CHECK(reward >= 0),
   claimed_at timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY(user_id, level)
+  PRIMARY KEY(user_id, track, level)
 );
+-- Миграция существующих баз: клеймы старого пасса попадают в бесплатный трек.
+ALTER TABLE pass_claims ADD COLUMN IF NOT EXISTS track text NOT NULL DEFAULT 'free';
+DO $$ BEGIN
+  IF EXISTS (SELECT 1 FROM pg_constraint WHERE conname='pass_claims_pkey' AND pg_get_constraintdef(oid) = 'PRIMARY KEY (user_id, level)') THEN
+    ALTER TABLE pass_claims DROP CONSTRAINT pass_claims_pkey;
+    ALTER TABLE pass_claims ADD PRIMARY KEY (user_id, track, level);
+  END IF;
+END $$;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS pass_tier text NOT NULL DEFAULT 'free' CHECK (pass_tier IN ('free','silver','gold'));
 
 -- Комнаты мини-игр на 2–6 игроков (кости и таппер). Старые pvp_rooms остаются как история.
 CREATE TABLE IF NOT EXISTS game_rooms (
@@ -287,3 +297,12 @@ CREATE TABLE IF NOT EXISTS game_room_players (
   PRIMARY KEY (room_id, user_id)
 );
 CREATE INDEX IF NOT EXISTS game_room_players_item_idx ON game_room_players(user_item_id);
+
+-- Колесо фортуны: одна попытка раз в 12 часов (замена daily_wheel_spins).
+CREATE TABLE IF NOT EXISTS wheel_spins (
+  id bigserial PRIMARY KEY,
+  user_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  prize bigint NOT NULL DEFAULT 0 CHECK (prize >= 0),
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS wheel_spins_user_idx ON wheel_spins (user_id, created_at DESC);

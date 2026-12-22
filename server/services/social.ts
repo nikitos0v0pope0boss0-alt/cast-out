@@ -51,21 +51,33 @@ export async function rateOutfit(db: Db, voterId: number, outfitId: number) {
   });
 }
 
-const WHEEL_PRIZES = [0,0,0,1_000,1_000,2_000,5_000,10_000,25_000,50_000];
+// Колесо раз в 12 часов. Призы в милли-LAVE (1000 = 1 LAVE).
+// 50% — ноль, 30% — от 10 до 1000 LAVE, 20% — от 1000 до 10000 LAVE.
+const WHEEL_COOLDOWN_MS = 12 * 60 * 60 * 1000;
+const UNIT_LAVE = 1000;
+export function rollWheelPrize(): number {
+  const r = randomInt(100);
+  if (r < 50) return 0;
+  if (r < 80) return (10 + randomInt(991)) * UNIT_LAVE;
+  return (1000 + randomInt(9001)) * UNIT_LAVE;
+}
+
 export async function wheelStatus(db: Db, userId: number) {
-  const [r] = await db.query(`SELECT prize,created_at FROM daily_wheel_spins WHERE user_id=$1 AND spin_date=CURRENT_DATE`,[userId]);
-  return { available:!r, prize:r ? Number(r.prize) : null, spunAt:r?.created_at?.toISOString?.() ?? null };
+  const [r] = await db.query(`SELECT prize, created_at FROM wheel_spins WHERE user_id=$1 ORDER BY created_at DESC LIMIT 1`, [userId]);
+  const last = r ? new Date(r.created_at).getTime() : 0;
+  const availableAt = last + WHEEL_COOLDOWN_MS;
+  return { available: Date.now() >= availableAt, prize: null, availableAt: new Date(availableAt).toISOString(), cooldownHours: 12 };
 }
 
 export async function spinWheel(db: Db, userId: number) {
   return db.tx(async q => {
-    const { user } = await lockUser(q,userId);
+    const { user } = await lockUser(q, userId);
     if (!user.character) throw bad('Сначала создай персонажа');
-    const prize = WHEEL_PRIZES[randomInt(WHEEL_PRIZES.length)];
-    const rows = await q.query(`INSERT INTO daily_wheel_spins(user_id,spin_date,prize)
-      VALUES($1,CURRENT_DATE,$2) ON CONFLICT(user_id,spin_date) DO NOTHING RETURNING prize`,[userId,prize]);
-    if (!rows.length) throw conflict('Сегодня ты уже крутил колесо','wheel_used');
-    if (prize > 0) await changeBalance(q,user,prize,'daily_wheel',{prize});
-    return { prize:Number(prize), available:false };
+    const [last] = await q.query(`SELECT created_at FROM wheel_spins WHERE user_id=$1 ORDER BY created_at DESC LIMIT 1 FOR UPDATE`, [userId]);
+    if (last && Date.now() < new Date(last.created_at).getTime() + WHEEL_COOLDOWN_MS) throw conflict('Колесо уже крутили — следующая попытка через 12 часов', 'wheel_used');
+    const prize = rollWheelPrize();
+    await q.query(`INSERT INTO wheel_spins(user_id,prize) VALUES($1,$2)`, [userId, prize]);
+    if (prize > 0) await changeBalance(q, user, prize, 'daily_wheel', { prize });
+    return { prize: Number(prize), available: false };
   });
 }

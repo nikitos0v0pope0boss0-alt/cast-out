@@ -418,3 +418,27 @@ test('комнаты: кости на троих с выбыванием при 
   assert.equal(tDone.winnerId, null, 'равные клики — ничья');
   assert.ok(tDone.target >= 20 && tDone.target <= 150, 'скрытое число открывается после игры');
 });
+
+test('пасс: треки и подписка, колесо раз в 12 часов', async () => {
+  const p = await player();
+  await rich(p.id, 0);
+  await db.query('UPDATE users SET xp = 10000 WHERE id=$1', [p.id]); // уровень пасса выше 10 — открыты все уровни
+  const before = (await state(p)).profile.balance;
+  const free1 = await ok('POST', '/api/pass/claim', { token: p.token, body: { track: 'free', level: 1 } });
+  assert.equal(free1.lave, 100 * UNIT, 'уровень 1 бесплатно: 100 LAVE');
+  assert.equal((await call('POST', '/api/pass/claim', { token: p.token, body: { track: 'free', level: 1 } })).status, 409, 'повторно нельзя');
+  assert.equal((await call('POST', '/api/pass/claim', { token: p.token, body: { track: 'silver', level: 1 } })).status, 409, 'серебро без подписки закрыто');
+
+  await admin('POST', `/players/${p.id}/pass-tier`, { tier: 'silver' });
+  const silver1 = await ok('POST', '/api/pass/claim', { token: p.token, body: { track: 'silver', level: 1 } });
+  assert.equal(silver1.lave, 300 * UNIT, 'серебро ×3');
+  assert.equal((await call('POST', '/api/pass/claim', { token: p.token, body: { track: 'gold', level: 1 } })).status, 409, 'золото серебряному закрыто');
+  assert.ok((await state(p)).profile.balance >= before + 400 * UNIT, 'балансы начислены');
+
+  // Колесо: одна попытка за 12 часов.
+  await ok('POST', '/api/wheel/spin', { token: p.token });
+  const again = await call('POST', '/api/wheel/spin', { token: p.token });
+  assert.equal(again.status, 409, 'второй раз в течение 12 часов нельзя');
+  const status = await ok('GET', '/api/wheel', { token: p.token });
+  assert.equal(status.available, false);
+});
