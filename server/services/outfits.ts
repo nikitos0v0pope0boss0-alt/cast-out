@@ -77,8 +77,8 @@ export const equip = (db: Db, userId: number, category: Category, userItemId: nu
     if (userItemId !== null) {
       const [owned] = await q.query('SELECT id FROM user_items WHERE id=$1 AND user_id=$2 FOR UPDATE', [userItemId,userId]);
       if (!owned) throw notFound('Этой вещи нет в инвентаре');
-      const [locked] = await q.query("SELECT 1 FROM pvp_rooms WHERE status IN ('waiting','playing') AND (creator_item_id=$1 OR opponent_item_id=$1)", [userItemId]);
-      if (locked) throw conflict('Эта вещь выставлена в PvP и временно недоступна', 'pvp_locked');
+      const [locked] = await q.query("SELECT 1 FROM game_room_players p JOIN game_rooms r ON r.id=p.room_id WHERE r.status IN ('waiting','playing') AND p.user_item_id=$1 LIMIT 1", [userItemId]);
+      if (locked) throw conflict('Эта вещь выставлена в комнате и временно недоступна', 'room_locked');
     }
     const slots: Record<string, number> = { ...o.slots };
     if (userItemId === null) delete slots[category]; else slots[category] = userItemId;
@@ -93,8 +93,8 @@ export const sellItem = (db: Db, userId: number, userItemId: number) =>
     if (!row) throw notFound('Этой вещи нет в инвентаре');
     if (row.bound) throw conflict('Купленные за Stars вещи нельзя продавать', 'bound');
     await q.query('SELECT id FROM user_items WHERE id=$1 AND user_id=$2 FOR UPDATE', [userItemId,userId]);
-    const [locked] = await q.query("SELECT 1 FROM pvp_rooms WHERE status IN ('waiting','playing') AND (creator_item_id=$1 OR opponent_item_id=$1)", [userItemId]);
-    if (locked) throw conflict('Эта вещь выставлена в PvP и временно недоступна', 'pvp_locked');
+    const [locked] = await q.query("SELECT 1 FROM game_room_players p JOIN game_rooms r ON r.id=p.room_id WHERE r.status IN ('waiting','playing') AND p.user_item_id=$1 LIMIT 1", [userItemId]);
+    if (locked) throw conflict('Эта вещь выставлена в комнате и временно недоступна', 'room_locked');
     const amount = Math.floor(row.base_value * cfg.economy.sellRate);
     await removeItem(q, userId, userItemId);
     await changeBalance(q, user, amount, 'sell', { item: row.name });

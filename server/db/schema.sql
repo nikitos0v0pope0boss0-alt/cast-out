@@ -256,3 +256,34 @@ CREATE TABLE IF NOT EXISTS pass_claims (
   claimed_at timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY(user_id, level)
 );
+
+-- Комнаты мини-игр на 2–6 игроков (кости и таппер). Старые pvp_rooms остаются как история.
+CREATE TABLE IF NOT EXISTS game_rooms (
+  id bigserial PRIMARY KEY,
+  game text NOT NULL CHECK (game IN ('dice','tapper')),
+  status text NOT NULL DEFAULT 'waiting' CHECK (status IN ('waiting','playing','finished','cancelled')),
+  max_players int NOT NULL DEFAULT 6 CHECK (max_players BETWEEN 2 AND 6),
+  stake bigint NOT NULL DEFAULT 0 CHECK (stake >= 0),
+  duration_sec int CHECK (duration_sec IN (15,30,60)),
+  target int,
+  creator_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  round int NOT NULL DEFAULT 1,
+  winner_id int REFERENCES users(id),
+  started_at timestamptz,
+  ends_at timestamptz,
+  finished_at timestamptz,
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS game_room_players (
+  room_id bigint NOT NULL REFERENCES game_rooms(id) ON DELETE CASCADE,
+  user_id int NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  user_item_id bigint NOT NULL REFERENCES user_items(id),
+  seat int NOT NULL,
+  stake bigint NOT NULL DEFAULT 0 CHECK (stake >= 0),
+  active boolean NOT NULL DEFAULT true,
+  roll int,
+  clicks int NOT NULL DEFAULT 0,
+  joined_at timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (room_id, user_id)
+);
+CREATE INDEX IF NOT EXISTS game_room_players_item_idx ON game_room_players(user_item_id);

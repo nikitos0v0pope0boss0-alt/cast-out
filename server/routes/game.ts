@@ -12,7 +12,7 @@ import { getState, readState, register, updateProfile, upsertTelegramUser } from
 import { leaderboard } from '../services/rating.ts';
 import { referralSummary } from '../services/referrals.ts';
 import { quote, upgrade } from '../services/upgrader.ts';
-import { cancelRoom, clickRoom, createRoom, finishClicker, joinRoom, listRooms, myRooms, rollDice } from '../services/pvp.ts';
+import { cancelRoom, createRoom, finishTapper, joinRoom, leaveRoom, listRooms, myRooms, rollDice, clickRoom, startGame } from '../services/rooms.ts';
 import { listRateableOutfits, rateOutfit, spinWheel, wheelStatus } from '../services/social.ts';
 import { claimPassReward, passStatus } from '../services/pass.ts';
 
@@ -40,23 +40,28 @@ export function gameRoutes({ router, db, env, bot, limits }: App) {
   router.add('GET', '/api/state', 'user', ({ userId }) => getState(db, userId));
 
   // PvP: вещи блокируются активной комнатой и передаются победителю транзакционно.
-  router.add('GET', '/api/pvp/rooms', 'user', ({ userId }) => listRooms(db, userId));
-  router.add('GET', '/api/pvp/mine', 'user', ({ userId }) => myRooms(db, userId));
-  router.add('POST', '/api/pvp/rooms', 'user', ({ userId, body }) => {
-    const b = z.object({ mode: z.enum(['dice','clicker']), userItemId: id }).parse(body);
-    return createRoom(db, userId, b.mode, b.userItemId);
+  router.add('GET', '/api/rooms', 'user', ({ userId }) => listRooms(db, userId));
+  router.add('GET', '/api/rooms/mine', 'user', ({ userId }) => myRooms(db, userId));
+  router.add('POST', '/api/rooms', 'user', ({ userId, body }) => {
+    const b = z.object({
+      game: z.enum(['dice', 'tapper']), maxPlayers: z.number().int().min(2).max(6), stake: z.number().int().min(0),
+      durationSec: z.number().int().optional(), userItemId: id,
+    }).parse(body);
+    return createRoom(db, userId, b);
   });
-  router.add('POST', '/api/pvp/rooms/:id/cancel', 'user', ({ userId, params }) => cancelRoom(db, userId, id.parse(params.id)));
-  router.add('POST', '/api/pvp/rooms/:id/join', 'user', ({ userId, params, body }) => {
+  router.add('POST', '/api/rooms/:id/join', 'user', ({ userId, params, body }) => {
     const b = z.object({ userItemId: id }).parse(body);
     return joinRoom(db, userId, id.parse(params.id), b.userItemId);
   });
-  router.add('POST', '/api/pvp/rooms/:id/roll', 'user', ({ userId, params }) => rollDice(db, userId, id.parse(params.id)));
-  router.add('POST', '/api/pvp/rooms/:id/click', 'user', ({ userId, params, body }) => {
+  router.add('POST', '/api/rooms/:id/start', 'user', ({ userId, params }) => startGame(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/rooms/:id/leave', 'user', ({ userId, params }) => leaveRoom(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/rooms/:id/cancel', 'user', ({ userId, params }) => cancelRoom(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/rooms/:id/roll', 'user', ({ userId, params }) => rollDice(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/rooms/:id/click', 'user', ({ userId, params, body }) => {
     const b = z.object({ count: z.number().int().min(1).max(8) }).parse(body);
     return clickRoom(db, userId, id.parse(params.id), b.count);
   });
-  router.add('POST', '/api/pvp/rooms/:id/finish', 'user', ({ userId, params }) => finishClicker(db, userId, id.parse(params.id)));
+  router.add('POST', '/api/rooms/:id/finish', 'user', ({ userId, params }) => finishTapper(db, userId, id.parse(params.id)));
   router.add('GET', '/api/outfit-ratings', 'user', ({ userId }) => listRateableOutfits(db, userId));
   router.add('POST', '/api/outfit-ratings/:id', 'user', ({ userId, params }) => rateOutfit(db, userId, id.parse(params.id)));
   router.add('GET', '/api/wheel', 'user', ({ userId }) => wheelStatus(db, userId));

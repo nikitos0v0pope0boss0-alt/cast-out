@@ -370,3 +370,51 @@ test('рейтинги, история и защита статики', async ()
     assert.notEqual((await fetch(base + path)).status, 200, path);
   assert.equal((await ok('GET', '/api/health')).ok, true);
 });
+
+test('комнаты: кости на троих с выбыванием при ничьей и таппер с ничьей', async () => {
+  const ps = [await player(), await player(), await player()];
+  const [itemRow] = await db.query('SELECT id FROM items ORDER BY id LIMIT 1');
+  const give = async (uid: number) => (await db.query('INSERT INTO user_items(user_id,item_id,source,source_label) VALUES($1,$2,$3,$4) RETURNING id', [uid, itemRow!.id, 'test', 'Тест']))[0].id as number;
+  const itemIds = await Promise.all(ps.map((p) => give(p.id)));
+  for (const p of ps) await rich(p.id, 100);
+
+  // Кости: создатель ставит 5 LAVE, двое входят — комната набирается и стартует сама.
+  const room = await ok('POST', '/api/rooms', { token: ps[0]!.token, body: { game: 'dice', maxPlayers: 3, stake: 5 * UNIT, userItemId: itemIds[0] } });
+  assert.equal(room.status, 'waiting');
+  await ok('POST', `/api/rooms/${room.id}/join`, { token: ps[1]!.token, body: { userItemId: itemIds[1] } });
+  const full = await ok('POST', `/api/rooms/${room.id}/join`, { token: ps[2]!.token, body: { userItemId: itemIds[2] } });
+  assert.equal(full.status, 'playing');
+  assert.equal(full.players.length, 3);
+
+  // Бросаем, пока не появится победитель. Ничья — только тем, у кого максимум.
+  let view = full;
+  for (let i = 0; i < 60 && view.status === 'playing'; i++) {
+    for (const p of ps) {
+      const mine = view.players.find((x: any) => x.userId === p.id);
+      if (view.status === 'playing' && mine?.active && mine.roll === null) view = await ok('POST', `/api/rooms/${room.id}/roll`, { token: p.token });
+    }
+  }
+  assert.equal(view.status, 'finished');
+  assert.ok(view.winnerId, 'у кости должен быть победитель');
+  const owners = await db.query('SELECT user_id FROM user_items WHERE id = ANY($1::bigint[])', [itemIds]);
+  assert.ok(owners.every((r: any) => Number(r.user_id) === view.winnerId), 'все вещи переходят победителю');
+
+  // Вещь, которая стоит в активной комнате, второй раз поставить нельзя.
+  // Победитель получил все вещи, поэтому его вещь можно выставить в новую комнату — значит, она свободна.
+  const winner = ps.find((p) => p.id === view.winnerId)!;
+  const [wItem] = await db.query('SELECT id FROM user_items WHERE user_id=$1 AND id = ANY($2::bigint[]) LIMIT 1', [winner.id, itemIds]);
+  const freed = await ok('POST', '/api/rooms', { token: winner.token, body: { game: 'dice', maxPlayers: 2, stake: 0, userItemId: wItem!.id } });
+  assert.equal(freed.status, 'waiting', 'после завершения комнаты вещь снова свободна');
+
+  // Таппер: два игрока без кликов — ничья, ставки и вещи остаются у владельцев.
+  const [t1, t2] = [ps[0]!, ps[1]!];
+  const tRoom = await ok('POST', '/api/rooms', { token: t1.token, body: { game: 'tapper', maxPlayers: 2, stake: 0, durationSec: 15, userItemId: (await give(t1.id)) } });
+  const tPlaying = await ok('POST', `/api/rooms/${tRoom.id}/join`, { token: t2.token, body: { userItemId: (await give(t2.id)) } });
+  assert.equal(tPlaying.status, 'playing');
+  assert.equal(tPlaying.target, null, 'скрытое число не видно во время игры');
+  await db.query(`UPDATE game_rooms SET ends_at = now() - interval '1 second' WHERE id=$1`, [tRoom.id]);
+  const tDone = await ok('POST', `/api/rooms/${tRoom.id}/finish`, { token: t1.token });
+  assert.equal(tDone.status, 'finished');
+  assert.equal(tDone.winnerId, null, 'равные клики — ничья');
+  assert.ok(tDone.target >= 20 && tDone.target <= 150, 'скрытое число открывается после игры');
+});
